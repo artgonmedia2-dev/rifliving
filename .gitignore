@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+vendor/
+.gemini/
+.agent/
+
+# Environment / Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Large Files & Archives
+backend.zip
+*.tar.gz
+*.rar
+*.7z
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+backend/storage/logs/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend Specific
+backend/public/storage
+backend/public/hot
+backend/storage/*.key
+backend/vendor/
+backend/node_modules/
+
+# Flutter / Mobile Specific
+mobile/.dart_tool/
+mobile/.packages
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
