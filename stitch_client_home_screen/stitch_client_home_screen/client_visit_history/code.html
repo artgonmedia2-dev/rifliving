@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Client Visit History</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1E2532",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto border-x border-gray-200 dark:border-gray-800">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center p-4 justify-between h-16">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">My Visits</h2>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6 flex flex-col gap-6">
+<!-- Segmented Control -->
+<div class="flex p-1 rounded-xl bg-gray-200 dark:bg-surface-dark">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="peer sr-only" name="visit-filter" type="radio" value="upcoming"/>
+<div class="flex items-center justify-center py-2 px-4 rounded-lg text-sm font-medium text-gray-500 dark:text-gray-400 transition-all peer-checked:bg-white dark:peer-checked:bg-primary peer-checked:text-primary dark:peer-checked:text-white peer-checked:shadow-sm">
+                        Upcoming
+                    </div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="peer sr-only" name="visit-filter" type="radio" value="past"/>
+<div class="flex items-center justify-center py-2 px-4 rounded-lg text-sm font-medium text-gray-500 dark:text-gray-400 transition-all peer-checked:bg-white dark:peer-checked:bg-primary peer-checked:text-primary dark:peer-checked:text-white peer-checked:shadow-sm">
+                        Past
+                    </div>
+</label>
+</div>
+<!-- Visits List -->
+<div class="flex flex-col gap-4">
+<!-- Card 1: Confirmed (Upcoming) -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-surface-light dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4">
+<!-- Image -->
+<div class="w-24 h-24 shrink-0 overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800 relative">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Modern luxury villa exterior with pool" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuArP1RY-5LlrhTTwzJS_2qEg9Wz6WF-oK7Rrb3T-gSzteDvEIVddcOSLXNQV9VR1OjNy58UIxn-lRwPoPjw5A-g1U4d88Z76Fyix0aeYzfCJ-Tod10NHuwUM93D8-u_83v3i5mQqgdV6a2gUJJO4W82kjkJQJ_5FvTPFWI6hjLiheIhARMljcW7k5LMjQMIRoERtlNBXQIvx-KfRBHwzX9EgVV0L26-XlQw03lZwH0Tr0RL0p4GAGv6I-OZI2oTi0d9JH-fqEuWxYDG');"></div>
+</div>
+<!-- Content -->
+<div class="flex flex-1 flex-col justify-between py-0.5">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-emerald-500/10 px-2 py-0.5 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+<span class="size-1.5 rounded-full bg-emerald-500"></span>
+                                        Confirmed
+                                    </span>
+</div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight line-clamp-1">Luxury Villa in Al Matar</h3>
+<div class="mt-1 flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span>Semsar Ahmed</span>
+</div>
+</div>
+<div class="mt-2 flex items-center gap-1.5 text-sm font-medium text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-primary text-[18px] icon-filled">event</span>
+<span>Oct 24, 10:00 AM</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<button class="flex w-full items-center justify-center gap-2 rounded-lg bg-primary py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-600 active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+                        Get Directions
+                    </button>
+</div>
+<!-- Card 2: Pending (Upcoming) -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-surface-light dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4">
+<!-- Image -->
+<div class="w-24 h-24 shrink-0 overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800 relative">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Interior of modern apartment living room" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCKWtESqwlWIo2H4aLswU9MGgaS05ZNoUdQM_2lW9BjpJ_eGQsXA1yd5r0MMChouZgR-HYp0pueZ6VPeyD1UO2Rl3QWXu3BIkHZWusPmSfTf4AUdyN81K5Cif70QtT-yOa7Azl5wkP6LHTd4Cg16vS3mtzDP2bSU63_3P_BOVqZxcSMwPufB_78BjwfQvpCLNK2soS2F38b2754UpMCXjnPg1Z1eicjIGmUpo55_8hUFJELP1YtUJBscNqWrUQCiTGlBhkAHcJjdHeV');"></div>
+</div>
+<!-- Content -->
+<div class="flex flex-1 flex-col justify-between py-0.5">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-amber-500/10 px-2 py-0.5 text-xs font-semibold text-amber-600 dark:text-amber-400">
+<span class="size-1.5 rounded-full bg-amber-500"></span>
+                                        Pending
+                                    </span>
+</div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight line-clamp-1">Modern Apartment in Nador</h3>
+<div class="mt-1 flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span>Semsar Khalid</span>
+</div>
+</div>
+<div class="mt-2 flex items-center gap-1.5 text-sm font-medium text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-amber-500 text-[18px]">schedule</span>
+<span>Oct 28, 02:00 PM</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="grid grid-cols-2 gap-3">
+<button class="flex items-center justify-center gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-transparent py-2.5 text-sm font-semibold text-slate-700 dark:text-gray-300 transition-colors hover:bg-gray-50 dark:hover:bg-gray-800">
+                           Cancel
+                        </button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-gray-100 dark:bg-[#2A3441] py-2.5 text-sm font-semibold text-slate-900 dark:text-white transition-colors hover:bg-gray-200 dark:hover:bg-[#344050]">
+                            Reschedule
+                         </button>
+</div>
+</div>
+<!-- Divider / Label for Demo Purposes -->
+<div class="flex items-center gap-4 py-2">
+<div class="h-px flex-1 bg-gray-200 dark:bg-gray-800"></div>
+<span class="text-xs font-medium text-gray-400 uppercase tracking-wider">Past Visits</span>
+<div class="h-px flex-1 bg-gray-200 dark:bg-gray-800"></div>
+</div>
+<!-- Card 3: Completed (Past) -->
+<div class="group flex flex-col gap-3 rounded-2xl bg-surface-light dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800 opacity-90">
+<div class="flex gap-4">
+<!-- Image -->
+<div class="w-24 h-24 shrink-0 overflow-hidden rounded-xl bg-gray-100 dark:bg-gray-800 relative">
+<div class="absolute inset-0 bg-cover bg-center grayscale transition-all duration-500 group-hover:grayscale-0" data-alt="Cozy studio apartment bedroom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDbPMxNEvHbEq3JB7gNnP9ir80G-qx31YB-Ek5at5lcQ-9bj4r0clelgsg1Ornha1sBQwkX8HQxNlhMzkCEXId2PAyB6tJYCrEBs308JNIC8Y4US_JBXjW4XeYB3j1C-NAtiPq4Y0m3wGDke1S5rV9VKmjBhBOxQ8yhbtzMT_wTlFr2zxf8VnyF0rqafEM34aVdVcqXHbULo8rykLYFZpuV9IXaHOJbZ-YD5oFR4IADKeikKJxC5uzE5HbFb8s49oMz7sKgw18CF3kz');"></div>
+</div>
+<!-- Content -->
+<div class="flex flex-1 flex-col justify-between py-0.5">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="inline-flex items-center gap-1 rounded-full bg-slate-100 dark:bg-slate-800 px-2 py-0.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+                                        Completed
+                                    </span>
+</div>
+<h3 class="text-base font-bold text-slate-900 dark:text-white leading-tight line-clamp-1">Studio near Corniche</h3>
+<div class="mt-1 flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span>Semsar Fatima</span>
+</div>
+</div>
+<div class="mt-2 flex items-center gap-1.5 text-sm font-medium text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>Sep 12, 02:30 PM</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<button class="flex w-full items-center justify-center gap-2 rounded-lg border border-primary/20 bg-primary/5 dark:bg-primary/10 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary/10 dark:hover:bg-primary/20">
+<span class="material-symbols-outlined text-[18px]">star</span>
+                        Leave a Review
+                    </button>
+</div>
+</div>
+<!-- Empty State Placeholder (Hidden by default, shown for structure) -->
+<!-- 
+            <div class="hidden flex-col items-center justify-center py-12 text-center">
+                <div class="flex h-16 w-16 items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 mb-4">
+                    <span class="material-symbols-outlined text-3xl text-gray-400">calendar_month</span>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 dark:text-white">No upcoming visits</h3>
+                <p class="mt-1 text-sm text-gray-500 dark:text-gray-400">You haven't scheduled any property visits yet.</p>
+                <button class="mt-6 text-primary font-semibold text-sm hover:underline">Browse Properties</button>
+            </div>
+            -->
+</main>
+</div>
+</body></html>

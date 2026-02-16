@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Management List</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Header -->
+<div class="flex items-center px-4 py-4 pt-6 justify-between bg-white dark:bg-[#151c2b] sticky top-0 z-10 border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-2xl font-bold leading-tight tracking-tight flex-1">Users</h2>
+<div class="flex items-center justify-end">
+<button class="flex items-center justify-center rounded-full size-10 bg-primary/10 dark:bg-primary/20 hover:bg-primary/20 text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">add</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 py-3 bg-white dark:bg-[#151c2b]">
+<div class="flex w-full items-center rounded-xl bg-slate-100 dark:bg-slate-800 px-3 h-12 transition-colors focus-within:ring-2 focus-within:ring-primary/50">
+<span class="material-symbols-outlined text-slate-400" style="font-size: 20px;">search</span>
+<input class="flex w-full min-w-0 flex-1 bg-transparent border-none focus:ring-0 text-slate-900 dark:text-white placeholder:text-slate-400 px-3 text-base font-medium" placeholder="Name, phone, or email..."/>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="bg-white dark:bg-[#151c2b] pb-4">
+<div class="flex gap-2 px-4 overflow-x-auto no-scrollbar pb-2">
+<!-- Active Chip -->
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-primary text-white shadow-sm shadow-primary/30 transition-transform active:scale-95">
+<p class="text-sm font-semibold">All</p>
+</button>
+<!-- Inactive Chips -->
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<p class="text-sm font-medium">Semsars</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<p class="text-sm font-medium">Owners</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<p class="text-sm font-medium">Clients</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<p class="text-sm font-medium">Pending</p>
+</button>
+</div>
+</div>
+<!-- Divider/Spacer -->
+<!-- <div class="h-px bg-slate-200 dark:bg-slate-700 mx-4 mb-2"></div> -->
+<!-- User List -->
+<div class="flex-1 overflow-y-auto px-4 pb-20 space-y-3 pt-2">
+<!-- List Item 1: Semsar (Pending) -->
+<div class="flex flex-col bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm border border-slate-100 dark:border-slate-800/50">
+<div class="flex gap-4 justify-between items-start">
+<div class="flex items-start gap-3 flex-1 min-w-0">
+<!-- Avatar -->
+<div class="shrink-0 relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 shadow-inner ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of Karim El Amrani, a middle-aged man smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOrLKr2H15yrOBGqCKjZvVpUsypODNElgYHh228722FnDS6OwgE_hp8QKba1Pp3ZAO7RfQcF41G19kdVKcSlz1T-rdPFgjbX1tR-SCS4fZ030sR6qnFshyz6RKkwy7nEbTY4u9UdMIycMIZGvRgxlHRG9eOjNvbQH0ztwxJPHyFFuar0ju_VsOYb2ENrnaL2MnLmbvYjcyhwGmKClHdjtx4RZ0_zZ9HXupbxvyqaW-VhNUtb50Tf-wkrtEA9N1q1-VRbZD37aEZ3rI");'></div>
+<div class="absolute -bottom-1 -right-1 bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 rounded-full p-0.5 border-2 border-white dark:border-[#1c2433]">
+<span class="material-symbols-outlined text-[12px] block">pending</span>
+</div>
+</div>
+<!-- Content -->
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate">Karim El Amrani</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide mb-1">Semsar (Broker)</p>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<p class="text-sm font-medium">+212 6 12 34 56 78</p>
+</div>
+</div>
+</div>
+<!-- Action -->
+<button class="shrink-0 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<!-- Status Bar -->
+<div class="mt-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-900/20 text-amber-700 dark:text-amber-400 text-xs font-bold border border-amber-100 dark:border-amber-800/30">
+                        Pending Verification
+                    </span>
+<span class="text-slate-400 text-xs">Joined 2 days ago</span>
+</div>
+</div>
+<!-- List Item 2: Owner (Verified) -->
+<div class="flex flex-col bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm border border-slate-100 dark:border-slate-800/50">
+<div class="flex gap-4 justify-between items-start">
+<div class="flex items-start gap-3 flex-1 min-w-0">
+<div class="shrink-0 relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 shadow-inner ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of Nadia Benali, a professional woman in business attire" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvbyQ1xgELy--5HzRp_eGunKOOcNF7Lxdk7_4qn2SRGud14iY6OObx6yeX90LfzuF_-O0qcyKIpCM9nAUhYreGMeFW9sKxjY74-lO6-7-UwfuOAks90J6_MYh9_lQev57lYzfs5yLz-stJfH295Vq4QsUfOva8aW_HpdRiFd8XiDQH8OcX5FrG5YUD0rH6f3EVwmhNL47BfIKmBKymtjy1Cu_hTvo4xjccmROIK7QTgRw4SSMYVo0XONuzv539EuuBPKLAjJ-zjig2");'></div>
+<div class="absolute -bottom-1 -right-1 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-full p-0.5 border-2 border-white dark:border-[#1c2433]">
+<span class="material-symbols-outlined text-[12px] block">check_circle</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate">Nadia Benali</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide mb-1">Owner</p>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">mail</span>
+<p class="text-sm font-medium truncate">n.benali@gmail.com</p>
+</div>
+</div>
+</div>
+<button class="shrink-0 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-green-50 dark:bg-green-900/20 text-green-700 dark:text-green-400 text-xs font-bold border border-green-100 dark:border-green-800/30">
+                        Verified
+                    </span>
+<span class="text-slate-400 text-xs">5 Listings</span>
+</div>
+</div>
+<!-- List Item 3: Client (Unverified) -->
+<div class="flex flex-col bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm border border-slate-100 dark:border-slate-800/50">
+<div class="flex gap-4 justify-between items-start">
+<div class="flex items-start gap-3 flex-1 min-w-0">
+<div class="shrink-0 relative">
+<!-- Initial Avatar -->
+<div class="flex items-center justify-center rounded-full h-12 w-12 bg-indigo-100 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-bold text-lg ring-2 ring-white dark:ring-slate-700">
+                                YT
+                            </div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate">Youssef Tazi</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide mb-1">Client</p>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<p class="text-sm font-medium">+212 6 99 88 77 66</p>
+</div>
+</div>
+</div>
+<button class="shrink-0 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-xs font-bold border border-slate-200 dark:border-slate-700">
+                        Unverified
+                    </span>
+<span class="text-slate-400 text-xs">Active now</span>
+</div>
+</div>
+<!-- List Item 4: Semsar (Verified) -->
+<div class="flex flex-col bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm border border-slate-100 dark:border-slate-800/50">
+<div class="flex gap-4 justify-between items-start">
+<div class="flex items-start gap-3 flex-1 min-w-0">
+<div class="shrink-0 relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 shadow-inner ring-2 ring-white dark:ring-slate-700" data-alt="Portrait of Amina Moussa, young woman with glasses" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA69WTT_Hlid-LbH9BYtUrvIp4fkvq8_jTF34dhDKOCH1swzAH0bHKFxbeWVNLEwGQq-jLdzykHBeAUMNA893dR4eAI6MiR-vLRnlS3FA_EqaYQNHSQBBtfheOhW1SdpZkwbIXoiW1KcTQrf8Ot4hlXXGDI8kFYpY7wWGofUxRWUbDetTdswsyKiN34sLcnddDFDsNuo49fwbBhxZLyyubh4ySOFahlDqAoqm6xbj42LWzSaabM8KLUI1ezseZ7uZUO7J0OiA_LEYOn");'></div>
+<div class="absolute -bottom-1 -right-1 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 rounded-full p-0.5 border-2 border-white dark:border-[#1c2433]">
+<span class="material-symbols-outlined text-[12px] block">check_circle</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate">Amina Moussa</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide mb-1">Semsar (Broker)</p>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<p class="text-sm font-medium">+212 6 45 67 89 01</p>
+</div>
+</div>
+</div>
+<button class="shrink-0 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-green-50 dark:bg-green-900/20 text-green-700 dark:text-green-400 text-xs font-bold border border-green-100 dark:border-green-800/30">
+                        Verified
+                    </span>
+<span class="text-slate-400 text-xs">Top Rated</span>
+</div>
+</div>
+<!-- List Item 5: Owner (Suspended) -->
+<div class="flex flex-col bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm border border-slate-100 dark:border-slate-800/50 opacity-75">
+<div class="flex gap-4 justify-between items-start">
+<div class="flex items-start gap-3 flex-1 min-w-0">
+<div class="shrink-0 relative">
+<div class="flex items-center justify-center rounded-full h-12 w-12 bg-slate-200 dark:bg-slate-700 text-slate-500 dark:text-slate-400 font-bold text-lg ring-2 ring-white dark:ring-slate-700 grayscale">
+                                HD
+                            </div>
+<div class="absolute -bottom-1 -right-1 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-full p-0.5 border-2 border-white dark:border-[#1c2433]">
+<span class="material-symbols-outlined text-[12px] block">block</span>
+</div>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate line-through decoration-slate-400">Hassan Drissi</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wide mb-1">Owner</p>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-[14px]">call</span>
+<p class="text-sm font-medium">+212 6 11 22 33 44</p>
+</div>
+</div>
+</div>
+<button class="shrink-0 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-red-50 dark:bg-red-900/20 text-red-700 dark:text-red-400 text-xs font-bold border border-red-100 dark:border-red-800/30">
+                        Suspended
+                    </span>
+<span class="text-red-400 text-xs italic">Violated Terms</span>
+</div>
+</div>
+<!-- Loading Skeletons (Hidden by default but good for structure) -->
+<!-- <div class="animate-pulse flex gap-4 bg-white dark:bg-[#1c2433] rounded-2xl p-4 shadow-sm">
+                <div class="rounded-full bg-slate-200 dark:bg-slate-700 h-12 w-12"></div>
+                <div class="flex-1 space-y-2 py-1">
+                    <div class="h-4 bg-slate-200 dark:bg-slate-700 rounded w-3/4"></div>
+                    <div class="h-3 bg-slate-200 dark:bg-slate-700 rounded w-1/2"></div>
+                </div>
+            </div> -->
+</div>
+</div>
+</body></html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Visit Details View</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-filled { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24 font-display">
+<!-- Header -->
+<div class="sticky top-0 z-20 flex items-center bg-white dark:bg-[#1a202c] p-4 pb-3 justify-between shadow-sm border-b border-gray-100 dark:border-gray-800">
+<button class="text-[#111318] dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Visit Details</h2>
+</div>
+<div class="flex flex-col gap-4 p-4 max-w-md mx-auto w-full">
+<!-- Property & Location Card -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-[#1a202c] p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none border border-transparent dark:border-gray-800">
+<!-- Property Summary -->
+<div class="flex items-start gap-4 mb-4">
+<div class="w-20 h-20 bg-center bg-no-repeat bg-cover rounded-lg shrink-0 shadow-sm" data-alt="Modern white apartment exterior in Nador" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC65YNIYkBXGLAwUgnqvytK9hnMq12Ig6OaYPQQbDHTx59aFB_-clcoOf4u4umEa8VdJqM4jlDVh30OobtMYn8PLUqGlyvT7OsPZ5oIBk-GsDzII3gyLxYwNtZcw0h2MQcAv3nNXG0oTgkmuO595arVXi9CUMMDX29HL-me3a1VhO7wefu-Kg2Wosob0K68-ScFZGNm2BjbnG3IM8S-t1ICvNbIQ2FZCPhALlCfG6-O9Mx_uh-cnyLkSUv8GfBBomUA32B7ssJTT1HP");'></div>
+<div class="flex flex-col gap-1 flex-1">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight line-clamp-2">Modern Apartment in Nador</p>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-normal leading-normal truncate">Av. Hassan II, Apt 4B, Nador</p>
+<button class="text-primary text-sm font-semibold mt-auto flex items-center gap-1 w-fit hover:underline">
+                            View Listing <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Mini Map -->
+<div class="relative w-full h-32 rounded-lg overflow-hidden group cursor-pointer border border-gray-100 dark:border-gray-700">
+<div class="w-full h-full bg-center bg-cover bg-no-repeat transition-transform duration-700 group-hover:scale-105" data-alt="Stylized map view of Nador streets" data-location="Nador" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCerlBC7Vme8sNCfTKZI3zABzhUYgMKzCRP7kQYjkXoPC-bu-GIyvJz3qU_dhf63-vT4176f0wGLeNzE6q92SRaKdRnk9puyU1FWDlpAvBUs2Elz6KZ8OzOn7u88e8rcadRLCwleszpJCk-XYBKMOmveZ4lqYNTO1PpJaJD5f2PNbf1d_2kbwtT3ZWdNIUT9SjVuOyROvSfpI33NYOUZi25wimFPWEXINXYpzZHYGq1Zm3Hwaq9l1dHEE9psQY_Ktul2XhE45rb2LvT");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-center justify-center">
+<div class="bg-white/95 dark:bg-gray-800/95 backdrop-blur-sm py-2 px-3 rounded-full shadow-lg flex items-center gap-2 transform transition-transform group-hover:-translate-y-1">
+<span class="material-symbols-filled text-primary text-[18px]">location_on</span>
+<span class="text-xs font-bold text-gray-900 dark:text-white">Get Directions</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Schedule Info -->
+<div class="rounded-xl bg-white dark:bg-[#1a202c] shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none border border-transparent dark:border-gray-800 overflow-hidden">
+<div class="px-4 py-3 border-b border-gray-50 dark:border-gray-800 flex justify-between items-center bg-gray-50/50 dark:bg-white/5">
+<h3 class="text-sm font-bold text-[#111318] dark:text-white uppercase tracking-wide opacity-80">Schedule</h3>
+<span class="inline-flex items-center gap-1.5 rounded-full bg-green-50 dark:bg-green-900/30 px-2.5 py-1 text-xs font-semibold text-green-700 dark:text-green-400 ring-1 ring-inset ring-green-600/20">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600 dark:bg-green-400"></span>
+                        Confirmed
+                    </span>
+</div>
+<div class="grid grid-cols-[auto_1fr] gap-x-4 p-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-medium uppercase tracking-wide">Date</p>
+<p class="text-[#111318] dark:text-white text-base font-bold">Friday, Oct 24</p>
+</div>
+</div>
+<div class="w-full h-px bg-gray-100 dark:bg-gray-800 ml-16"></div>
+<div class="grid grid-cols-[auto_1fr] gap-x-4 p-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+<div class="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-medium uppercase tracking-wide">Time</p>
+<p class="text-[#111318] dark:text-white text-base font-bold">14:30 PM</p>
+</div>
+</div>
+</div>
+<!-- Agent Contact -->
+<div class="rounded-xl bg-white dark:bg-[#1a202c] shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none border border-transparent dark:border-gray-800">
+<div class="px-4 py-3 border-b border-gray-50 dark:border-gray-800 bg-gray-50/50 dark:bg-white/5">
+<h3 class="text-sm font-bold text-[#111318] dark:text-white uppercase tracking-wide opacity-80">Your Semsar</h3>
+</div>
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 ring-2 ring-gray-100 dark:ring-gray-700" data-alt="Portrait of Karim El-Fassi in a suit" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCiK7HZMv5pIY2xNCIK_VpW-1d3sld2-SDJrmxjD-jqDkwJ8L9a-WdI11xkH0A4liF2zYQjB2ObUcaC74gmQEz0ti8OuVu7ZJnjcwjK0kergf98HQ-woudb4XgNHlEoW-sKB4R6YqAnptOA_DSPzYRBEhOM6K_AvXtBbvj3e-dosikFKeqiEn9LFQ5m_QGmri3sp_yKl96Cmd3KWtuWHIz_k--GAqlrXy939SaeFjAmkdE9AFtzASI7z6fYcwVZrYYg0srh1IcYUAFU");'></div>
+<div class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-green-500 border-2 border-white dark:border-[#1a202c] rounded-full"></div>
+</div>
+<div class="flex flex-col">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight">Karim El-Fassi</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-medium">Licensed Broker</p>
+</div>
+</div>
+<button class="flex shrink-0 cursor-pointer items-center justify-center rounded-lg h-9 px-4 bg-primary text-white text-sm font-semibold gap-2 shadow-sm shadow-blue-500/30 hover:bg-blue-700 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+                        WhatsApp
+                    </button>
+</div>
+</div>
+<!-- Instructions / Notes -->
+<div class="rounded-xl bg-white dark:bg-[#1a202c] p-4 shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none border border-transparent dark:border-gray-800">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary">info</span>
+<h3 class="text-base font-bold text-[#111318] dark:text-white">Instructions</h3>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800/50 p-4 rounded-lg border border-gray-100 dark:border-gray-700 text-[#111318] dark:text-gray-300 text-sm font-medium leading-relaxed">
+                    "Please park near the pharmacy. I will be waiting at the main gate. Call me if you have any trouble finding the entrance."
+                 </div>
+</div>
+</div>
+<!-- Sticky Footer -->
+<div class="fixed bottom-0 left-0 right-0 bg-white/90 dark:bg-[#1a202c]/90 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 p-4 pb-8 flex flex-col items-center justify-center z-50">
+<button class="flex w-full max-w-md cursor-pointer items-center justify-center rounded-xl h-12 px-4 bg-red-50 dark:bg-red-500/10 text-red-600 dark:text-red-400 text-base font-bold gap-2 hover:bg-red-100 dark:hover:bg-red-500/20 active:scale-[0.98] transition-all">
+                Cancel Visit
+            </button>
+</div>
+</div>
+</body></html>

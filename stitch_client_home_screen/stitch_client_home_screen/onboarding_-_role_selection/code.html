@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding - Role Selection</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#111318] dark:text-white antialiased overflow-x-hidden selection:bg-primary/20">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl">
+<!-- Main Content Area with Scroll -->
+<div class="flex-1 overflow-y-auto no-scrollbar pb-24">
+<!-- Header Section -->
+<div class="pt-8 pb-2 px-6">
+<!-- Decorative element / Back button placeholder -->
+<div class="mb-6 flex items-center">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<!-- Progress Bar -->
+<div class="flex-1 ml-4 h-1.5 bg-gray-100 dark:bg-gray-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4 rounded-full"></div>
+</div>
+</div>
+<h1 class="text-[#111318] dark:text-white tracking-tight text-[28px] md:text-[32px] font-bold leading-tight text-left mb-3">
+                    Comment souhaitez-vous utiliser l'app ?
+                </h1>
+<p class="text-[#616f89] dark:text-gray-400 text-base font-normal leading-normal text-left">
+                    Sélectionnez votre profil pour continuer l'aventure à Nador.
+                </p>
+</div>
+<!-- Role Selection Cards -->
+<div class="px-6 py-4 flex flex-col gap-4">
+<!-- Client Card -->
+<label class="group relative cursor-pointer">
+<input checked="" class="peer sr-only" name="user_role" type="radio" value="client"/>
+<div class="relative flex items-start gap-4 p-5 rounded-xl border-2 border-transparent bg-background-light dark:bg-gray-800/50 transition-all duration-200 ease-in-out peer-checked:bg-white dark:peer-checked:bg-gray-800 peer-checked:border-primary peer-checked:shadow-lg peer-checked:shadow-primary/5 hover:bg-gray-100 dark:hover:bg-gray-800">
+<!-- Icon -->
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[28px]">cottage</span>
+</div>
+<!-- Text -->
+<div class="flex flex-col flex-1">
+<span class="text-base font-bold text-[#111318] dark:text-white mb-1">Je suis un Client</span>
+<span class="text-sm font-medium text-[#616f89] dark:text-gray-400 leading-relaxed">
+                                À la recherche de la maison de vos rêves à Nador.
+                            </span>
+</div>
+<!-- Checkmark -->
+<div class="absolute top-5 right-5 text-primary opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100">
+<span class="material-symbols-outlined fill-current">check_circle</span>
+</div>
+</div>
+</label>
+<!-- Owner Card -->
+<label class="group relative cursor-pointer">
+<input class="peer sr-only" name="user_role" type="radio" value="owner"/>
+<div class="relative flex items-start gap-4 p-5 rounded-xl border-2 border-transparent bg-background-light dark:bg-gray-800/50 transition-all duration-200 ease-in-out peer-checked:bg-white dark:peer-checked:bg-gray-800 peer-checked:border-primary peer-checked:shadow-lg peer-checked:shadow-primary/5 hover:bg-gray-100 dark:hover:bg-gray-800">
+<!-- Icon -->
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[28px]">vpn_key</span>
+</div>
+<!-- Text -->
+<div class="flex flex-col flex-1">
+<span class="text-base font-bold text-[#111318] dark:text-white mb-1">Je suis un Propriétaire</span>
+<span class="text-sm font-medium text-[#616f89] dark:text-gray-400 leading-relaxed">
+                                Publiez vos biens et trouvez des locataires rapidement.
+                            </span>
+</div>
+<!-- Checkmark -->
+<div class="absolute top-5 right-5 text-primary opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100">
+<span class="material-symbols-outlined fill-current">check_circle</span>
+</div>
+</div>
+</label>
+<!-- Semsar Card -->
+<label class="group relative cursor-pointer">
+<input class="peer sr-only" name="user_role" type="radio" value="semsar"/>
+<div class="relative flex items-start gap-4 p-5 rounded-xl border-2 border-transparent bg-background-light dark:bg-gray-800/50 transition-all duration-200 ease-in-out peer-checked:bg-white dark:peer-checked:bg-gray-800 peer-checked:border-primary peer-checked:shadow-lg peer-checked:shadow-primary/5 hover:bg-gray-100 dark:hover:bg-gray-800">
+<!-- Icon -->
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-[28px]">work</span>
+</div>
+<!-- Text -->
+<div class="flex flex-col flex-1">
+<span class="text-base font-bold text-[#111318] dark:text-white mb-1">Je suis un Semsar</span>
+<span class="text-sm font-medium text-[#616f89] dark:text-gray-400 leading-relaxed">
+                                Gérez votre portefeuille et vos clients efficacement.
+                            </span>
+</div>
+<!-- Checkmark -->
+<div class="absolute top-5 right-5 text-primary opacity-0 scale-50 transition-all duration-300 peer-checked:opacity-100 peer-checked:scale-100">
+<span class="material-symbols-outlined fill-current">check_circle</span>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- Sticky Footer -->
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-white via-white to-white/0 dark:from-background-dark dark:via-background-dark dark:to-background-dark/0 pt-10">
+<button class="w-full cursor-pointer flex items-center justify-center overflow-hidden rounded-lg h-14 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/30 hover:bg-primary/90 hover:shadow-primary/40 transition-all active:scale-[0.98]">
+<span class="truncate">Commencer</span>
+<span class="material-symbols-outlined ml-2 text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

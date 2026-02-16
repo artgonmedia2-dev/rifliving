@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Registration Step 1</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for cleaner mobile look if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white relative flex h-full min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Bar -->
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark sticky top-0 z-20">
+<button class="text-[#111318] dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<span class="text-sm font-semibold text-gray-500 dark:text-gray-400 tracking-wide">Step 1 of 2</span>
+<div class="size-10"></div> <!-- Spacer for center alignment -->
+</div>
+<!-- Progress Bar -->
+<div class="w-full px-6 pb-2">
+<div class="flex w-full gap-2">
+<div class="h-1.5 flex-1 rounded-full bg-primary transition-all duration-300"></div>
+<div class="h-1.5 flex-1 rounded-full bg-[#dbdfe6] dark:bg-gray-700"></div>
+</div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col px-6 py-4 pb-32">
+<!-- Header Section -->
+<div class="mb-8 animate-fade-in-up">
+<h1 class="text-[#111318] dark:text-white text-[28px] md:text-[32px] font-extrabold leading-tight tracking-tight mb-2">
+                Become a Partner Semsar
+            </h1>
+<p class="text-[#616f89] dark:text-gray-400 text-base font-normal leading-relaxed">
+                Join the leading real estate network in Nador and start connecting with clients.
+            </p>
+</div>
+<!-- Form Fields -->
+<div class="flex flex-col gap-5">
+<!-- Full Name -->
+<label class="flex flex-col w-full">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-semibold leading-normal pb-2">Full Name</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#111318] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 focus:border-primary border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] h-14 placeholder:text-[#939db0] p-[15px] text-base font-normal leading-normal transition-all" placeholder="e.g. Karim El Amrani" type="text" value=""/>
+</label>
+<!-- Email Address -->
+<label class="flex flex-col w-full">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-semibold leading-normal pb-2">Email Address</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#111318] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 focus:border-primary border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] h-14 placeholder:text-[#939db0] p-[15px] text-base font-normal leading-normal transition-all" placeholder="name@example.com" type="email" value=""/>
+</label>
+<!-- Phone Number -->
+<label class="flex flex-col w-full">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-semibold leading-normal pb-2">Phone Number</span>
+<div class="flex gap-3">
+<div class="h-14 w-[110px] flex items-center justify-center gap-2 rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] text-[#111318] dark:text-white">
+<img alt="Morocco Flag" class="h-4 w-6 object-cover rounded-sm" data-alt="Flag of Morocco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZf-z23G0WGWWRJ_aKg5QR0z0Iq0hzylWdhL1QMolU4ugHnqdm3mU1_uFFkkg9Shi59_o_9BiDdFnn5JS19bKssGLM5lO-9vrFfOai3K9ZKUFxXJxUa_y2R4pd2cUYMCK_-yutY14VWr-OnRv75YaDH4OaFesJ9yolPoPFbWnQyvOR4-uYRD_b2HlJN87o1kOMyFZByQFlW_JajDNDGTKxW-4HxJiOSd8P2dznVVdB5XiHg0aG1he_uOvns9YRW5xUYIK9-zlbuELj"/>
+<span class="font-medium">+212</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#111318] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/20 focus:border-primary border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] h-14 placeholder:text-[#939db0] p-[15px] text-base font-normal leading-normal transition-all" placeholder="6 00 00 00 00" type="tel" value=""/>
+</div>
+</label>
+<!-- Years of Experience -->
+<div class="flex flex-col w-full">
+<span class="text-[#111318] dark:text-gray-200 text-sm font-semibold leading-normal pb-3">Years of Experience</span>
+<div class="grid grid-cols-2 gap-3">
+<!-- Option 1 -->
+<label class="cursor-pointer group relative">
+<input class="peer sr-only" name="experience" type="radio" value="0-2"/>
+<div class="h-12 flex items-center justify-center rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] text-[#616f89] dark:text-gray-400 font-medium peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary transition-all group-hover:border-primary/50">
+                            0-2 Years
+                        </div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 text-primary transition-opacity">
+<span class="material-symbols-outlined text-[16px] font-bold">check_circle</span>
+</div>
+</label>
+<!-- Option 2 -->
+<label class="cursor-pointer group relative">
+<input class="peer sr-only" name="experience" type="radio" value="3-5"/>
+<div class="h-12 flex items-center justify-center rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] text-[#616f89] dark:text-gray-400 font-medium peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary transition-all group-hover:border-primary/50">
+                            3-5 Years
+                        </div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 text-primary transition-opacity">
+<span class="material-symbols-outlined text-[16px] font-bold">check_circle</span>
+</div>
+</label>
+<!-- Option 3 -->
+<label class="cursor-pointer group relative">
+<input class="peer sr-only" name="experience" type="radio" value="5-10"/>
+<div class="h-12 flex items-center justify-center rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] text-[#616f89] dark:text-gray-400 font-medium peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary transition-all group-hover:border-primary/50">
+                            5-10 Years
+                        </div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 text-primary transition-opacity">
+<span class="material-symbols-outlined text-[16px] font-bold">check_circle</span>
+</div>
+</label>
+<!-- Option 4 -->
+<label class="cursor-pointer group relative">
+<input class="peer sr-only" name="experience" type="radio" value="10+"/>
+<div class="h-12 flex items-center justify-center rounded-xl border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a2230] text-[#616f89] dark:text-gray-400 font-medium peer-checked:border-primary peer-checked:bg-primary/5 peer-checked:text-primary transition-all group-hover:border-primary/50">
+                            10+ Years
+                        </div>
+<div class="absolute top-2 right-2 opacity-0 peer-checked:opacity-100 text-primary transition-opacity">
+<span class="material-symbols-outlined text-[16px] font-bold">check_circle</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Sticky Footer -->
+<div class="fixed bottom-0 left-0 w-full bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-t border-[#dbdfe6]/50 dark:border-gray-800 p-4 pb-8 z-30 flex flex-col items-center gap-4">
+<button class="w-full h-14 bg-primary hover:bg-primary/90 text-white text-base font-bold rounded-xl flex items-center justify-center gap-2 transition-transform active:scale-[0.98] shadow-lg shadow-primary/20">
+<span>Continue</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<p class="text-sm text-[#616f89] dark:text-gray-400">
+            Already have an account? 
+            <a class="text-primary font-bold hover:underline" href="#">Log in</a>
+</p>
+</div>
+</body></html>

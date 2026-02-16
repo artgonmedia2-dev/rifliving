@@ -1,0 +1,1902 @@
+Initialized native services in: C:\Users\LENOVO\.gradle\native
+Initialized jansi services in: C:\Users\LENOVO\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.12/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Received JVM installation metadata from 'C:\jdk-17.0.10': {JAVA_HOME=C:\jdk-17.0.10, JAVA_VERSION=17.0.10, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=17.0.10+11-LTS-240, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=17.0.10+11-LTS-240, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Starting process 'Gradle build daemon'. Working directory: C:\Users\LENOVO\.gradle\daemon\8.12 Command: C:\jdk-17.0.10\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED -XX:MaxMetaspaceSize=512m -XX:+HeapDumpOnOutOfMemoryError -Xmx2G -Dfile.encoding=windows-1252 -Duser.country=US -Duser.language=en -Duser.variant -cp C:\Users\LENOVO\.gradle\wrapper\dists\gradle-8.12-all\ejduaidbjup3bmmkhw3rie4zb\gradle-8.12\lib\gradle-daemon-main-8.12.jar -javaagent:C:\Users\LENOVO\.gradle\wrapper\dists\gradle-8.12-all\ejduaidbjup3bmmkhw3rie4zb\gradle-8.12\lib\agents\gradle-instrumentation-agent-8.12.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.12
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 5.108 secs.
+The client will now receive all logging from the daemon (pid: 31116). The daemon log file: C:\Users\LENOVO\.gradle\daemon\8.12\daemon-31116.out.log
+Daemon will be stopped at the end of the build 
+Using 8 worker leases.
+Received JVM installation metadata from 'C:\jdk-17.0.10': {JAVA_HOME=C:\jdk-17.0.10, JAVA_VERSION=17.0.10, JAVA_VENDOR=Oracle Corporation, RUNTIME_NAME=Java(TM) SE Runtime Environment, RUNTIME_VERSION=17.0.10+11-LTS-240, VM_NAME=Java HotSpot(TM) 64-Bit Server VM, VM_VERSION=17.0.10+11-LTS-240, VM_VENDOR=Oracle Corporation, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android] as hierarchies to watch
+File system watching is active
+Starting Build
+Now considering [C:\flutter\packages\flutter_tools\gradle, C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android] as hierarchies to watch
+
+> Configure project :gradle
+Evaluating project ':gradle' using build file 'C:\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+Resolved plugin [id: 'org.gradle.groovy']
+Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.1.2']
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+file or directory 'C:\flutter\packages\flutter_tools\gradle\src\main\java', not found
+Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+Resolved plugin [id: 'com.android.application', version: '8.9.1', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.1.0', apply: false]
+Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 2,5,main]) started.
+:gradle:checkKotlinGradlePluginConfigurationErrors (Thread[included builds,5,main]) started.
+
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :gradle:compileKotlin (Thread[included builds,5,main]) started.
+:gradle:compileKotlin (Thread[included builds,5,main]) started.
+
+> Task :gradle:compileKotlin UP-TO-DATE
+Caching disabled for task ':gradle:compileKotlin' because:
+  Build cache is disabled
+Skipping task ':gradle:compileKotlin' as it is up-to-date.
+Resolve mutations for :gradle:compileJava (Thread[included builds,5,main]) started.
+:gradle:compileJava (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:compileJava NO-SOURCE
+Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+Resolve mutations for :gradle:compileGroovy (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:compileGroovy (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:compileGroovy NO-SOURCE
+Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+Resolve mutations for :gradle:pluginDescriptors (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:pluginDescriptors (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':gradle:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :gradle:processResources (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:processResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:processResources UP-TO-DATE
+Caching disabled for task ':gradle:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:processResources' as it is up-to-date.
+Resolve mutations for :gradle:classes (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:classes (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:classes UP-TO-DATE
+Skipping task ':gradle:classes' as it has no actions.
+Resolve mutations for :gradle:jar (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:jar (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:jar UP-TO-DATE
+Caching disabled for task ':gradle:jar' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:jar' as it is up-to-date.
+Settings evaluated using settings file 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android\build.gradle.kts'.
+Included projects: [root project 'android', project ':app', project ':flutter_image_compress_common', project ':flutter_local_notifications', project ':flutter_plugin_android_lifecycle', project ':google_maps_flutter_android', project ':image_picker_android', project ':path_provider_android', project ':shared_preferences_android', project ':sqflite_android', project ':url_launcher_android']
+
+> Configure project :
+Evaluating root project 'android' using build file 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android\build.gradle.kts'.
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\android\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'kotlin-android']
+Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+C/C++: android.ndkVersion from module build.gradle is [27.0.12077973]
+C/C++: android.ndkPath from module build.gradle is not set
+C/C++: ndk.dir in local.properties is not set
+C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+C/C++: sdkFolder is C:\Users\LENOVO\AppData\Local\Android\Sdk
+
+> Configure project :flutter_image_compress_common
+Evaluating project ':flutter_image_compress_common' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_image_compress_common-1.0.6\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+
+> Configure project :flutter_local_notifications
+Evaluating project ':flutter_local_notifications' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_local_notifications-17.2.4\android\build.gradle'.
+Using default execution profile
+
+> Configure project :flutter_plugin_android_lifecycle
+Evaluating project ':flutter_plugin_android_lifecycle' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.33\android\build.gradle'.
+Using default execution profile
+
+> Configure project :google_maps_flutter_android
+Evaluating project ':google_maps_flutter_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\google_maps_flutter_android-2.18.12\android\build.gradle'.
+Using default execution profile
+
+> Configure project :image_picker_android
+Evaluating project ':image_picker_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+13\android\build.gradle'.
+Using default execution profile
+
+> Configure project :path_provider_android
+Evaluating project ':path_provider_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.22\android\build.gradle'.
+Using default execution profile
+
+> Configure project :shared_preferences_android
+Evaluating project ':shared_preferences_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\android\build.gradle'.
+Using default execution profile
+Using Kotlin Gradle Plugin gradle85 variant
+
+> Configure project :sqflite_android
+Evaluating project ':sqflite_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\sqflite_android-2.4.2+2\android\build.gradle'.
+Using default execution profile
+
+> Configure project :url_launcher_android
+Evaluating project ':url_launcher_android' using build file 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\url_launcher_android-6.3.28\android\build.gradle'.
+Using default execution profile
+All projects evaluated.
+Task name matched 'assembleRelease'
+Selected primary task 'assembleRelease' from project :
+Tasks to be executed: [task ':app:ReleaseMinSdkCheck', task ':app:compileFlutterBuildRelease', task ':app:packJniLibsflutterBuildRelease', task ':app:preBuild', task ':app:preReleaseBuild', task ':app:configureCMakeRelease[arm64-v8a]', task ':app:buildCMakeRelease[arm64-v8a]', task ':app:configureCMakeRelease[armeabi-v7a]', task ':app:buildCMakeRelease[armeabi-v7a]', task ':app:configureCMakeRelease[x86_64]', task ':app:buildCMakeRelease[x86_64]', task ':app:mergeReleaseJniLibFolders', task ':flutter_image_compress_common:preBuild', task ':flutter_image_compress_common:preReleaseBuild', task ':flutter_image_compress_common:mergeReleaseJniLibFolders', task ':flutter_image_compress_common:mergeReleaseNativeLibs', task ':flutter_image_compress_common:copyReleaseJniLibsProjectOnly', task ':flutter_local_notifications:preBuild', task ':flutter_local_notifications:preReleaseBuild', task ':flutter_local_notifications:mergeReleaseJniLibFolders', task ':flutter_local_notifications:mergeReleaseNativeLibs', task ':flutter_local_notifications:copyReleaseJniLibsProjectOnly', task ':flutter_plugin_android_lifecycle:preBuild', task ':flutter_plugin_android_lifecycle:preReleaseBuild', task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders', task ':flutter_plugin_android_lifecycle:mergeReleaseNativeLibs', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly', task ':google_maps_flutter_android:preBuild', task ':google_maps_flutter_android:preReleaseBuild', task ':google_maps_flutter_android:mergeReleaseJniLibFolders', task ':google_maps_flutter_android:mergeReleaseNativeLibs', task ':google_maps_flutter_android:copyReleaseJniLibsProjectOnly', task ':image_picker_android:preBuild', task ':image_picker_android:preReleaseBuild', task ':image_picker_android:mergeReleaseJniLibFolders', task ':image_picker_android:mergeReleaseNativeLibs', task ':image_picker_android:copyReleaseJniLibsProjectOnly', task ':path_provider_android:preBuild', task ':path_provider_android:preReleaseBuild', task ':path_provider_android:mergeReleaseJniLibFolders', task ':path_provider_android:mergeReleaseNativeLibs', task ':path_provider_android:copyReleaseJniLibsProjectOnly', task ':shared_preferences_android:preBuild', task ':shared_preferences_android:preReleaseBuild', task ':shared_preferences_android:mergeReleaseJniLibFolders', task ':shared_preferences_android:mergeReleaseNativeLibs', task ':shared_preferences_android:copyReleaseJniLibsProjectOnly', task ':sqflite_android:preBuild', task ':sqflite_android:preReleaseBuild', task ':sqflite_android:mergeReleaseJniLibFolders', task ':sqflite_android:mergeReleaseNativeLibs', task ':sqflite_android:copyReleaseJniLibsProjectOnly', task ':url_launcher_android:preBuild', task ':url_launcher_android:preReleaseBuild', task ':url_launcher_android:mergeReleaseJniLibFolders', task ':url_launcher_android:mergeReleaseNativeLibs', task ':url_launcher_android:copyReleaseJniLibsProjectOnly', task ':app:mergeReleaseNativeLibs', task ':app:stripReleaseDebugSymbols', task ':app:extractReleaseNativeSymbolTables', task ':app:mergeReleaseNativeDebugMetadata', task ':flutter_image_compress_common:checkKotlinGradlePluginConfigurationErrors', task ':flutter_image_compress_common:generateReleaseResValues', task ':flutter_image_compress_common:generateReleaseResources', task ':flutter_image_compress_common:packageReleaseResources', task ':flutter_image_compress_common:parseReleaseLocalResources', task ':flutter_image_compress_common:generateReleaseRFile', task ':flutter_image_compress_common:compileReleaseKotlin', task ':flutter_image_compress_common:javaPreCompileRelease', task ':flutter_image_compress_common:compileReleaseJavaWithJavac', task ':flutter_image_compress_common:mergeReleaseGeneratedProguardFiles', task ':flutter_image_compress_common:exportReleaseConsumerProguardFiles', task ':flutter_local_notifications:generateReleaseResValues', task ':flutter_local_notifications:generateReleaseResources', task ':flutter_local_notifications:packageReleaseResources', task ':flutter_local_notifications:parseReleaseLocalResources', task ':flutter_local_notifications:generateReleaseRFile', task ':flutter_local_notifications:javaPreCompileRelease', task ':flutter_local_notifications:compileReleaseJavaWithJavac', task ':flutter_local_notifications:mergeReleaseGeneratedProguardFiles', task ':flutter_local_notifications:exportReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:generateReleaseResValues', task ':flutter_plugin_android_lifecycle:generateReleaseResources', task ':flutter_plugin_android_lifecycle:packageReleaseResources', task ':flutter_plugin_android_lifecycle:parseReleaseLocalResources', task ':flutter_plugin_android_lifecycle:generateReleaseRFile', task ':flutter_plugin_android_lifecycle:javaPreCompileRelease', task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac', task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease', task ':google_maps_flutter_android:generateReleaseResValues', task ':google_maps_flutter_android:generateReleaseResources', task ':google_maps_flutter_android:packageReleaseResources', task ':google_maps_flutter_android:parseReleaseLocalResources', task ':google_maps_flutter_android:generateReleaseRFile', task ':google_maps_flutter_android:javaPreCompileRelease', task ':google_maps_flutter_android:compileReleaseJavaWithJavac', task ':google_maps_flutter_android:mergeReleaseGeneratedProguardFiles', task ':google_maps_flutter_android:exportReleaseConsumerProguardFiles', task ':image_picker_android:generateReleaseResValues', task ':image_picker_android:generateReleaseResources', task ':image_picker_android:packageReleaseResources', task ':image_picker_android:parseReleaseLocalResources', task ':image_picker_android:generateReleaseRFile', task ':image_picker_android:javaPreCompileRelease', task ':image_picker_android:compileReleaseJavaWithJavac', task ':image_picker_android:mergeReleaseGeneratedProguardFiles', task ':image_picker_android:exportReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles', task ':flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles', task ':path_provider_android:generateReleaseResValues', task ':path_provider_android:generateReleaseResources', task ':path_provider_android:packageReleaseResources', task ':path_provider_android:parseReleaseLocalResources', task ':path_provider_android:generateReleaseRFile', task ':path_provider_android:javaPreCompileRelease', task ':path_provider_android:compileReleaseJavaWithJavac', task ':path_provider_android:mergeReleaseGeneratedProguardFiles', task ':path_provider_android:exportReleaseConsumerProguardFiles', task ':shared_preferences_android:checkKotlinGradlePluginConfigurationErrors', task ':shared_preferences_android:generateReleaseResValues', task ':shared_preferences_android:generateReleaseResources', task ':shared_preferences_android:packageReleaseResources', task ':shared_preferences_android:parseReleaseLocalResources', task ':shared_preferences_android:generateReleaseRFile', task ':shared_preferences_android:compileReleaseKotlin', task ':shared_preferences_android:javaPreCompileRelease', task ':shared_preferences_android:compileReleaseJavaWithJavac', task ':shared_preferences_android:mergeReleaseGeneratedProguardFiles', task ':shared_preferences_android:exportReleaseConsumerProguardFiles', task ':sqflite_android:generateReleaseResValues', task ':sqflite_android:generateReleaseResources', task ':sqflite_android:packageReleaseResources', task ':sqflite_android:parseReleaseLocalResources', task ':sqflite_android:generateReleaseRFile', task ':sqflite_android:javaPreCompileRelease', task ':sqflite_android:compileReleaseJavaWithJavac', task ':sqflite_android:mergeReleaseGeneratedProguardFiles', task ':sqflite_android:exportReleaseConsumerProguardFiles', task ':url_launcher_android:generateReleaseBuildConfig', task ':url_launcher_android:generateReleaseResValues', task ':url_launcher_android:generateReleaseResources', task ':url_launcher_android:packageReleaseResources', task ':url_launcher_android:parseReleaseLocalResources', task ':url_launcher_android:generateReleaseRFile', task ':url_launcher_android:javaPreCompileRelease', task ':url_launcher_android:compileReleaseJavaWithJavac', task ':url_launcher_android:mergeReleaseGeneratedProguardFiles', task ':url_launcher_android:exportReleaseConsumerProguardFiles', task ':app:buildKotlinToolingMetadata', task ':app:checkReleaseDuplicateClasses', task ':app:checkKotlinGradlePluginConfigurationErrors', task ':flutter_image_compress_common:writeReleaseAarMetadata', task ':flutter_local_notifications:writeReleaseAarMetadata', task ':flutter_plugin_android_lifecycle:writeReleaseAarMetadata', task ':google_maps_flutter_android:writeReleaseAarMetadata', task ':image_picker_android:writeReleaseAarMetadata', task ':path_provider_android:writeReleaseAarMetadata', task ':shared_preferences_android:writeReleaseAarMetadata', task ':sqflite_android:writeReleaseAarMetadata', task ':url_launcher_android:writeReleaseAarMetadata', task ':app:checkReleaseAarMetadata', task ':app:cleanMergeReleaseAssets', task ':app:mergeReleaseShaders', task ':app:compileReleaseShaders', task ':app:generateReleaseAssets', task ':flutter_image_compress_common:mergeReleaseShaders', task ':flutter_image_compress_common:compileReleaseShaders', task ':flutter_image_compress_common:generateReleaseAssets', task ':flutter_image_compress_common:mergeReleaseAssets', task ':flutter_local_notifications:mergeReleaseShaders', task ':flutter_local_notifications:compileReleaseShaders', task ':flutter_local_notifications:generateReleaseAssets', task ':flutter_local_notifications:mergeReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseShaders', task ':flutter_plugin_android_lifecycle:compileReleaseShaders', task ':flutter_plugin_android_lifecycle:generateReleaseAssets', task ':flutter_plugin_android_lifecycle:mergeReleaseAssets', task ':google_maps_flutter_android:mergeReleaseShaders', task ':google_maps_flutter_android:compileReleaseShaders', task ':google_maps_flutter_android:generateReleaseAssets', task ':google_maps_flutter_android:mergeReleaseAssets', task ':image_picker_android:mergeReleaseShaders', task ':image_picker_android:compileReleaseShaders', task ':image_picker_android:generateReleaseAssets', task ':image_picker_android:mergeReleaseAssets', task ':path_provider_android:mergeReleaseShaders', task ':path_provider_android:compileReleaseShaders', task ':path_provider_android:generateReleaseAssets', task ':path_provider_android:mergeReleaseAssets', task ':shared_preferences_android:mergeReleaseShaders', task ':shared_preferences_android:compileReleaseShaders', task ':shared_preferences_android:generateReleaseAssets', task ':shared_preferences_android:mergeReleaseAssets', task ':sqflite_android:mergeReleaseShaders', task ':sqflite_android:compileReleaseShaders', task ':sqflite_android:generateReleaseAssets', task ':sqflite_android:mergeReleaseAssets', task ':url_launcher_android:mergeReleaseShaders', task ':url_launcher_android:compileReleaseShaders', task ':url_launcher_android:generateReleaseAssets', task ':url_launcher_android:mergeReleaseAssets', task ':app:mergeReleaseAssets', task ':app:copyFlutterAssetsRelease', task ':app:generateReleaseResValues', task ':app:mapReleaseSourceSetPaths', task ':app:generateReleaseResources', task ':app:mergeReleaseResources', task ':app:packageReleaseResources', task ':app:parseReleaseLocalResources', task ':app:createReleaseCompatibleScreenManifests', task ':app:extractDeepLinksRelease', task ':flutter_image_compress_common:extractDeepLinksRelease', task ':flutter_image_compress_common:processReleaseManifest', task ':flutter_local_notifications:extractDeepLinksRelease', task ':flutter_local_notifications:processReleaseManifest', task ':flutter_plugin_android_lifecycle:extractDeepLinksRelease', task ':flutter_plugin_android_lifecycle:processReleaseManifest', task ':google_maps_flutter_android:extractDeepLinksRelease', task ':google_maps_flutter_android:processReleaseManifest', task ':image_picker_android:extractDeepLinksRelease', task ':image_picker_android:processReleaseManifest', task ':path_provider_android:extractDeepLinksRelease', task ':path_provider_android:processReleaseManifest', task ':shared_preferences_android:extractDeepLinksRelease', task ':shared_preferences_android:processReleaseManifest', task ':sqflite_android:extractDeepLinksRelease', task ':sqflite_android:processReleaseManifest', task ':url_launcher_android:extractDeepLinksRelease', task ':url_launcher_android:processReleaseManifest', task ':app:processReleaseMainManifest', task ':app:processReleaseManifest', task ':app:processReleaseManifestForPackage', task ':app:processReleaseResources', task ':flutter_image_compress_common:bundleLibCompileToJarRelease', task ':flutter_local_notifications:bundleLibCompileToJarRelease', task ':google_maps_flutter_android:bundleLibCompileToJarRelease', task ':image_picker_android:bundleLibCompileToJarRelease', task ':path_provider_android:bundleLibCompileToJarRelease', task ':shared_preferences_android:bundleLibCompileToJarRelease', task ':sqflite_android:bundleLibCompileToJarRelease', task ':url_launcher_android:bundleLibCompileToJarRelease', task ':app:compileReleaseKotlin', task ':app:javaPreCompileRelease', task ':app:compileReleaseJavaWithJavac', task ':flutter_image_compress_common:prepareReleaseArtProfile', task ':flutter_local_notifications:prepareReleaseArtProfile', task ':flutter_plugin_android_lifecycle:prepareReleaseArtProfile', task ':google_maps_flutter_android:prepareReleaseArtProfile', task ':image_picker_android:prepareReleaseArtProfile', task ':path_provider_android:prepareReleaseArtProfile', task ':shared_preferences_android:prepareReleaseArtProfile', task ':sqflite_android:prepareReleaseArtProfile', task ':url_launcher_android:prepareReleaseArtProfile', task ':app:mergeReleaseArtProfile', task ':flutter_image_compress_common:bundleLibRuntimeToJarRelease', task ':flutter_local_notifications:bundleLibRuntimeToJarRelease', task ':flutter_plugin_android_lifecycle:bundleLibRuntimeToJarRelease', task ':google_maps_flutter_android:bundleLibRuntimeToJarRelease', task ':image_picker_android:bundleLibRuntimeToJarRelease', task ':path_provider_android:bundleLibRuntimeToJarRelease', task ':shared_preferences_android:bundleLibRuntimeToJarRelease', task ':sqflite_android:bundleLibRuntimeToJarRelease', task ':url_launcher_android:bundleLibRuntimeToJarRelease', task ':app:expandReleaseArtProfileWildcards', task ':app:extractProguardFiles', task ':app:mergeReleaseGeneratedProguardFiles', task ':app:processReleaseJavaRes', task ':flutter_image_compress_common:processReleaseJavaRes', task ':flutter_local_notifications:processReleaseJavaRes', task ':flutter_plugin_android_lifecycle:processReleaseJavaRes', task ':google_maps_flutter_android:processReleaseJavaRes', task ':image_picker_android:processReleaseJavaRes', task ':path_provider_android:processReleaseJavaRes', task ':shared_preferences_android:processReleaseJavaRes', task ':sqflite_android:processReleaseJavaRes', task ':url_launcher_android:processReleaseJavaRes', task ':app:mergeReleaseJavaResource', task ':app:mergeReleaseStartupProfile', task ':app:minifyReleaseWithR8', task ':app:compileReleaseArtProfile', task ':app:compressReleaseAssets', task ':app:extractReleaseVersionControlInfo', task ':flutter_image_compress_common:createFullJarRelease', task ':flutter_image_compress_common:extractProguardFiles', task ':flutter_image_compress_common:generateReleaseLintModel', task ':flutter_image_compress_common:prepareLintJarForPublish', task ':flutter_local_notifications:createFullJarRelease', task ':flutter_local_notifications:extractProguardFiles', task ':flutter_local_notifications:generateReleaseLintModel', task ':flutter_local_notifications:prepareLintJarForPublish', task ':flutter_plugin_android_lifecycle:createFullJarRelease', task ':flutter_plugin_android_lifecycle:extractProguardFiles', task ':flutter_plugin_android_lifecycle:generateReleaseLintModel', task ':flutter_plugin_android_lifecycle:prepareLintJarForPublish', task ':google_maps_flutter_android:createFullJarRelease', task ':google_maps_flutter_android:extractProguardFiles', task ':google_maps_flutter_android:generateReleaseLintModel', task ':google_maps_flutter_android:prepareLintJarForPublish', task ':image_picker_android:createFullJarRelease', task ':image_picker_android:extractProguardFiles', task ':image_picker_android:generateReleaseLintModel', task ':image_picker_android:prepareLintJarForPublish', task ':path_provider_android:createFullJarRelease', task ':path_provider_android:extractProguardFiles', task ':path_provider_android:generateReleaseLintModel', task ':path_provider_android:prepareLintJarForPublish', task ':shared_preferences_android:createFullJarRelease', task ':shared_preferences_android:extractProguardFiles', task ':shared_preferences_android:generateReleaseLintModel', task ':shared_preferences_android:prepareLintJarForPublish', task ':sqflite_android:createFullJarRelease', task ':sqflite_android:extractProguardFiles', task ':sqflite_android:generateReleaseLintModel', task ':sqflite_android:prepareLintJarForPublish', task ':url_launcher_android:createFullJarRelease', task ':url_launcher_android:extractProguardFiles', task ':url_launcher_android:generateReleaseLintModel', task ':url_launcher_android:prepareLintJarForPublish', task ':app:generateReleaseLintVitalReportModel', task ':flutter_image_compress_common:stripReleaseDebugSymbols', task ':flutter_image_compress_common:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_image_compress_common:extractDeepLinksForAarRelease', task ':flutter_image_compress_common:extractReleaseAnnotations', task ':flutter_image_compress_common:mergeReleaseConsumerProguardFiles', task ':flutter_image_compress_common:mergeReleaseJavaResource', task ':flutter_image_compress_common:syncReleaseLibJars', task ':flutter_image_compress_common:bundleReleaseLocalLintAar', task ':flutter_local_notifications:stripReleaseDebugSymbols', task ':flutter_local_notifications:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_local_notifications:extractDeepLinksForAarRelease', task ':flutter_local_notifications:extractReleaseAnnotations', task ':flutter_local_notifications:mergeReleaseConsumerProguardFiles', task ':flutter_local_notifications:mergeReleaseJavaResource', task ':flutter_local_notifications:syncReleaseLibJars', task ':flutter_local_notifications:bundleReleaseLocalLintAar', task ':google_maps_flutter_android:stripReleaseDebugSymbols', task ':google_maps_flutter_android:copyReleaseJniLibsProjectAndLocalJars', task ':google_maps_flutter_android:extractDeepLinksForAarRelease', task ':google_maps_flutter_android:extractReleaseAnnotations', task ':google_maps_flutter_android:mergeReleaseConsumerProguardFiles', task ':google_maps_flutter_android:mergeReleaseJavaResource', task ':google_maps_flutter_android:syncReleaseLibJars', task ':google_maps_flutter_android:bundleReleaseLocalLintAar', task ':image_picker_android:stripReleaseDebugSymbols', task ':image_picker_android:copyReleaseJniLibsProjectAndLocalJars', task ':image_picker_android:extractDeepLinksForAarRelease', task ':image_picker_android:extractReleaseAnnotations', task ':image_picker_android:mergeReleaseConsumerProguardFiles', task ':image_picker_android:mergeReleaseJavaResource', task ':image_picker_android:syncReleaseLibJars', task ':image_picker_android:bundleReleaseLocalLintAar', task ':flutter_plugin_android_lifecycle:stripReleaseDebugSymbols', task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectAndLocalJars', task ':flutter_plugin_android_lifecycle:extractDeepLinksForAarRelease', task ':flutter_plugin_android_lifecycle:extractReleaseAnnotations', task ':flutter_plugin_android_lifecycle:mergeReleaseConsumerProguardFiles', task ':flutter_plugin_android_lifecycle:mergeReleaseJavaResource', task ':flutter_plugin_android_lifecycle:syncReleaseLibJars', task ':flutter_plugin_android_lifecycle:bundleReleaseLocalLintAar', task ':path_provider_android:stripReleaseDebugSymbols', task ':path_provider_android:copyReleaseJniLibsProjectAndLocalJars', task ':path_provider_android:extractDeepLinksForAarRelease', task ':path_provider_android:extractReleaseAnnotations', task ':path_provider_android:mergeReleaseConsumerProguardFiles', task ':path_provider_android:mergeReleaseJavaResource', task ':path_provider_android:syncReleaseLibJars', task ':path_provider_android:bundleReleaseLocalLintAar', task ':shared_preferences_android:stripReleaseDebugSymbols', task ':shared_preferences_android:copyReleaseJniLibsProjectAndLocalJars', task ':shared_preferences_android:extractDeepLinksForAarRelease', task ':shared_preferences_android:extractReleaseAnnotations', task ':shared_preferences_android:mergeReleaseConsumerProguardFiles', task ':shared_preferences_android:mergeReleaseJavaResource', task ':shared_preferences_android:syncReleaseLibJars', task ':shared_preferences_android:bundleReleaseLocalLintAar', task ':sqflite_android:stripReleaseDebugSymbols', task ':sqflite_android:copyReleaseJniLibsProjectAndLocalJars', task ':sqflite_android:extractDeepLinksForAarRelease', task ':sqflite_android:extractReleaseAnnotations', task ':sqflite_android:mergeReleaseConsumerProguardFiles', task ':sqflite_android:mergeReleaseJavaResource', task ':sqflite_android:syncReleaseLibJars', task ':sqflite_android:bundleReleaseLocalLintAar', task ':url_launcher_android:stripReleaseDebugSymbols', task ':url_launcher_android:copyReleaseJniLibsProjectAndLocalJars', task ':url_launcher_android:extractDeepLinksForAarRelease', task ':url_launcher_android:extractReleaseAnnotations', task ':url_launcher_android:mergeReleaseConsumerProguardFiles', task ':url_launcher_android:mergeReleaseJavaResource', task ':url_launcher_android:syncReleaseLibJars', task ':url_launcher_android:bundleReleaseLocalLintAar', task ':flutter_image_compress_common:lintVitalAnalyzeRelease', task ':flutter_image_compress_common:writeReleaseLintModelMetadata', task ':flutter_local_notifications:lintVitalAnalyzeRelease', task ':flutter_local_notifications:writeReleaseLintModelMetadata', task ':flutter_plugin_android_lifecycle:lintVitalAnalyzeRelease', task ':flutter_plugin_android_lifecycle:writeReleaseLintModelMetadata', task ':google_maps_flutter_android:lintVitalAnalyzeRelease', task ':google_maps_flutter_android:writeReleaseLintModelMetadata', task ':image_picker_android:lintVitalAnalyzeRelease', task ':image_picker_android:writeReleaseLintModelMetadata', task ':path_provider_android:lintVitalAnalyzeRelease', task ':path_provider_android:writeReleaseLintModelMetadata', task ':shared_preferences_android:lintVitalAnalyzeRelease', task ':shared_preferences_android:writeReleaseLintModelMetadata', task ':sqflite_android:lintVitalAnalyzeRelease', task ':sqflite_android:writeReleaseLintModelMetadata', task ':url_launcher_android:lintVitalAnalyzeRelease', task ':url_launcher_android:writeReleaseLintModelMetadata', task ':app:lintVitalAnalyzeRelease', task ':flutter_image_compress_common:generateReleaseLintVitalModel', task ':flutter_local_notifications:generateReleaseLintVitalModel', task ':flutter_plugin_android_lifecycle:generateReleaseLintVitalModel', task ':google_maps_flutter_android:generateReleaseLintVitalModel', task ':image_picker_android:generateReleaseLintVitalModel', task ':path_provider_android:generateReleaseLintVitalModel', task ':shared_preferences_android:generateReleaseLintVitalModel', task ':sqflite_android:generateReleaseLintVitalModel', task ':url_launcher_android:generateReleaseLintVitalModel', task ':app:lintVitalReportRelease', task ':app:lintVitalRelease', task ':app:convertShrunkResourcesToBinaryRelease', task ':app:optimizeReleaseResources', task ':app:collectReleaseDependencies', task ':app:sdkReleaseDependencyData', task ':app:validateSigningRelease', task ':app:writeReleaseAppMetadata', task ':app:writeReleaseSigningConfigVersions', task ':app:packageRelease', task ':app:createReleaseApkListingFileRedirect', task ':app:assembleRelease', task ':flutter_image_compress_common:bundleReleaseAar', task ':flutter_image_compress_common:mapReleaseSourceSetPaths', task ':flutter_image_compress_common:mergeReleaseResources', task ':flutter_image_compress_common:verifyReleaseResources', task ':flutter_image_compress_common:assembleRelease', task ':flutter_local_notifications:bundleReleaseAar', task ':flutter_local_notifications:mapReleaseSourceSetPaths', task ':flutter_local_notifications:mergeReleaseResources', task ':flutter_local_notifications:verifyReleaseResources', task ':flutter_local_notifications:assembleRelease', task ':flutter_plugin_android_lifecycle:bundleReleaseAar', task ':flutter_plugin_android_lifecycle:mapReleaseSourceSetPaths', task ':flutter_plugin_android_lifecycle:mergeReleaseResources', task ':flutter_plugin_android_lifecycle:verifyReleaseResources', task ':flutter_plugin_android_lifecycle:assembleRelease', task ':google_maps_flutter_android:bundleReleaseAar', task ':flutter_plugin_android_lifecycle:compileReleaseLibraryResources', task ':google_maps_flutter_android:mapReleaseSourceSetPaths', task ':google_maps_flutter_android:mergeReleaseResources', task ':google_maps_flutter_android:verifyReleaseResources', task ':google_maps_flutter_android:assembleRelease', task ':image_picker_android:bundleReleaseAar', task ':image_picker_android:mapReleaseSourceSetPaths', task ':image_picker_android:mergeReleaseResources', task ':image_picker_android:verifyReleaseResources', task ':image_picker_android:assembleRelease', task ':path_provider_android:bundleReleaseAar', task ':path_provider_android:mapReleaseSourceSetPaths', task ':path_provider_android:mergeReleaseResources', task ':path_provider_android:verifyReleaseResources', task ':path_provider_android:assembleRelease', task ':shared_preferences_android:bundleReleaseAar', task ':shared_preferences_android:mapReleaseSourceSetPaths', task ':shared_preferences_android:mergeReleaseResources', task ':shared_preferences_android:verifyReleaseResources', task ':shared_preferences_android:assembleRelease', task ':sqflite_android:bundleReleaseAar', task ':sqflite_android:mapReleaseSourceSetPaths', task ':sqflite_android:mergeReleaseResources', task ':sqflite_android:verifyReleaseResources', task ':sqflite_android:assembleRelease', task ':url_launcher_android:bundleReleaseAar', task ':url_launcher_android:mapReleaseSourceSetPaths', task ':url_launcher_android:mergeReleaseResources', task ':url_launcher_android:verifyReleaseResources', task ':url_launcher_android:assembleRelease']
+Tasks that were excluded: []
+work action Parameters of FilterShrinkerRulesTransform (Thread[Execution worker Thread 2,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[Execution worker Thread 2,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[Execution worker Thread 2,5,main]) started.
+work action Parameters of ExtractAarTransform (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :app:ReleaseMinSdkCheck (Thread[Execution worker Thread 2,5,main]) started.
+:app:ReleaseMinSdkCheck (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:ReleaseMinSdkCheck
+Caching disabled for task ':app:ReleaseMinSdkCheck' because:
+  Build cache is disabled
+Task ':app:ReleaseMinSdkCheck' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:compileFlutterBuildRelease (Thread[Execution worker Thread 2,5,main]) started.
+:app:compileFlutterBuildRelease (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:compileFlutterBuildRelease
+Caching disabled for task ':app:compileFlutterBuildRelease' because:
+  Build cache is disabled
+  Caching has not been enabled for the task
+Task ':app:compileFlutterBuildRelease' is not up-to-date because:
+  Value of input property 'dartDefines' has changed for task ':app:compileFlutterBuildRelease'
+  Value of input property 'targetPath' has changed for task ':app:compileFlutterBuildRelease'
+  Value of input property 'treeShakeIcons' has changed for task ':app:compileFlutterBuildRelease'
+Starting process 'command 'C:\flutter\bin\flutter.bat''. Working directory: C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile Command: C:\flutter\bin\flutter.bat --quiet assemble --no-version-check --depfile C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\app\intermediates\flutter\release/flutter_build.d --output C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\app\intermediates\flutter\release -dTargetFile=lib/main.dart -dTargetPlatform=android -dBuildMode=release -dTrackWidgetCreation=true -dFlavor= -dAndroidArchs=android-arm android-arm64 android-x64 -dMinSdkVersion=24 android_aot_bundle_release_android-arm android_aot_bundle_release_android-arm64 android_aot_bundle_release_android-x64
+Successfully started process 'command 'C:\flutter\bin\flutter.bat''
+Resolve mutations for :app:packJniLibsflutterBuildRelease (Thread[Execution worker Thread 2,5,main]) started.
+:app:packJniLibsflutterBuildRelease (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:packJniLibsflutterBuildRelease UP-TO-DATE
+Caching disabled for task ':app:packJniLibsflutterBuildRelease' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':app:packJniLibsflutterBuildRelease' as it is up-to-date.
+Resolve mutations for :app:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+:app:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preReleaseBuild (Thread[Execution worker Thread 2,5,main]) started.
+:app:preReleaseBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:preReleaseBuild UP-TO-DATE
+Skipping task ':app:preReleaseBuild' as it has no actions.
+Resolve mutations for :app:configureCMakeRelease[arm64-v8a] (Thread[Execution worker Thread 2,5,main]) started.
+:app:configureCMakeRelease[arm64-v8a] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:configureCMakeRelease[arm64-v8a]
+Caching disabled for task ':app:configureCMakeRelease[arm64-v8a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[arm64-v8a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\build-tools\34.0.0\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\build-tools\35.0.0\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\build-tools\35.0.1\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\build-tools\36.0.0\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\build-tools\36.1.0\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\cmake\3.22.1\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\cmdline-tools\latest\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\emulator\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\Android_Emulator_Hypervisor_Driver\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\google_play_services\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\m2repository\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\simulators\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\usb_driver\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\extras\google\webdriver\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\ndk\27.0.12077973\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools.backup\package.xml
+[CXX5304] Observed package id 'platform-tools' in inconsistent location 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools.backup' (Expected 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools')
+[CXX5304] Observed package id 'platform-tools' in inconsistent location 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools.backup' (Expected 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools')
+[CXX5304] Already observed package id 'platform-tools' in 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools'. Skipping duplicate at 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools.backup'
+[CXX5304] Already observed package id 'platform-tools' in 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools'. Skipping duplicate at 'C:\Users\LENOVO\AppData\Local\Android\Sdk\platform-tools.backup'
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-29\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-31\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-32\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-33\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-34\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-35\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-36\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\platforms\android-36.1\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\sources\android-35\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\sources\android-36.1\package.xml
+C/C++: Parsing C:\Users\LENOVO\AppData\Local\Android\Sdk\system-images\android-36.1\google_apis_playstore\x86_64\package.xml
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Start JSON generation. Platform version: 24 min SDK version: arm64-v8a
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : JSON 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\.cxx\release\6l6752p3\arm64-v8a\android_gradle_build.json' was up-to-date
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|arm64-v8a : Writing build model to C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\app\intermediates\cxx\release\6l6752p3\logs\arm64-v8a\build_model.json
+Resolve mutations for :app:buildCMakeRelease[arm64-v8a] (Thread[Execution worker Thread 2,5,main]) started.
+:app:buildCMakeRelease[arm64-v8a] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:buildCMakeRelease[arm64-v8a]
+Caching disabled for task ':app:buildCMakeRelease[arm64-v8a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[arm64-v8a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:configureCMakeRelease[armeabi-v7a] (Thread[Execution worker Thread 2,5,main]) started.
+:app:configureCMakeRelease[armeabi-v7a] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:configureCMakeRelease[armeabi-v7a]
+Caching disabled for task ':app:configureCMakeRelease[armeabi-v7a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[armeabi-v7a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Start JSON generation. Platform version: 24 min SDK version: armeabi-v7a
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\.cxx\release\6l6752p3\armeabi-v7a\android_gradle_build.json' was up-to-date
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|armeabi-v7a : Writing build model to C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\app\intermediates\cxx\release\6l6752p3\logs\armeabi-v7a\build_model.json
+Resolve mutations for :app:buildCMakeRelease[armeabi-v7a] (Thread[Execution worker Thread 2,5,main]) started.
+:app:buildCMakeRelease[armeabi-v7a] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:buildCMakeRelease[armeabi-v7a]
+Caching disabled for task ':app:buildCMakeRelease[armeabi-v7a]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[armeabi-v7a]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:configureCMakeRelease[x86_64] (Thread[Execution worker Thread 2,5,main]) started.
+:app:configureCMakeRelease[x86_64] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:configureCMakeRelease[x86_64]
+Caching disabled for task ':app:configureCMakeRelease[x86_64]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:configureCMakeRelease[x86_64]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Start JSON generation. Platform version: 24 min SDK version: x86_64
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON 'C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\.cxx\release\6l6752p3\x86_64\android_gradle_build.json' was up-to-date
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : JSON generation completed without problems
+C/C++: C:\flutter\packages\flutter_tools\gradle\src\main\scripts\CMakeLists.txt release|x86_64 : Writing build model to C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\app\intermediates\cxx\release\6l6752p3\logs\x86_64\build_model.json
+Resolve mutations for :app:buildCMakeRelease[x86_64] (Thread[Execution worker Thread 2,5,main]) started.
+:app:buildCMakeRelease[x86_64] (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:buildCMakeRelease[x86_64]
+Caching disabled for task ':app:buildCMakeRelease[x86_64]' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:buildCMakeRelease[x86_64]' is not up-to-date because:
+  Task.upToDateWhen is false.
+C/C++: starting build
+C/C++: reading expected JSONs
+C/C++: done reading expected JSONs
+C/C++: executing build commands for targets that produce .so files or executables
+C/C++: evaluate miniconfig
+C/C++: no libraries
+Resolve mutations for :app:mergeReleaseJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+:app:mergeReleaseJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':app:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_image_compress_common:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_image_compress_common:preBuild UP-TO-DATE
+Skipping task ':flutter_image_compress_common:preBuild' as it has no actions.
+Resolve mutations for :flutter_image_compress_common:preReleaseBuild (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_image_compress_common:preReleaseBuild (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_image_compress_common:preReleaseBuild UP-TO-DATE
+Skipping task ':flutter_image_compress_common:preReleaseBuild' as it has no actions.
+Resolve mutations for :flutter_image_compress_common:mergeReleaseJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_image_compress_common:mergeReleaseJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_image_compress_common:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_image_compress_common:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:mergeReleaseNativeLibs (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_image_compress_common:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':flutter_image_compress_common:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :flutter_image_compress_common:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_image_compress_common:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_image_compress_common:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :flutter_image_compress_common) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :flutter_local_notifications:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_local_notifications:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_local_notifications:preBuild UP-TO-DATE
+Skipping task ':flutter_local_notifications:preBuild' as it has no actions.
+Resolve mutations for :flutter_local_notifications:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_local_notifications:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_local_notifications:preReleaseBuild UP-TO-DATE
+Skipping task ':flutter_local_notifications:preReleaseBuild' as it has no actions.
+Resolve mutations for :flutter_local_notifications:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_local_notifications:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_local_notifications:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_local_notifications:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_local_notifications:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_local_notifications:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':flutter_local_notifications:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :flutter_local_notifications:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_local_notifications:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_local_notifications:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_local_notifications:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :flutter_local_notifications) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_plugin_android_lifecycle:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:preBuild UP-TO-DATE
+Skipping task ':flutter_plugin_android_lifecycle:preBuild' as it has no actions.
+Resolve mutations for :flutter_plugin_android_lifecycle:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_plugin_android_lifecycle:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:preReleaseBuild UP-TO-DATE
+Skipping task ':flutter_plugin_android_lifecycle:preReleaseBuild' as it has no actions.
+Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_plugin_android_lifecycle:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_plugin_android_lifecycle:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':flutter_plugin_android_lifecycle:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_plugin_android_lifecycle:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :google_maps_flutter_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:preBuild UP-TO-DATE
+Skipping task ':google_maps_flutter_android:preBuild' as it has no actions.
+Resolve mutations for :google_maps_flutter_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:preReleaseBuild UP-TO-DATE
+Skipping task ':google_maps_flutter_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :google_maps_flutter_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':google_maps_flutter_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':google_maps_flutter_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :google_maps_flutter_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':google_maps_flutter_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :google_maps_flutter_android) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :image_picker_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:image_picker_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :image_picker_android:preBuild UP-TO-DATE
+Skipping task ':image_picker_android:preBuild' as it has no actions.
+Resolve mutations for :image_picker_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:image_picker_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :image_picker_android:preReleaseBuild UP-TO-DATE
+Skipping task ':image_picker_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :image_picker_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:image_picker_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :image_picker_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':image_picker_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':image_picker_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :image_picker_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+:image_picker_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :image_picker_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':image_picker_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :image_picker_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:image_picker_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :image_picker_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':image_picker_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':image_picker_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :image_picker_android) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :path_provider_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:path_provider_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :path_provider_android:preBuild UP-TO-DATE
+Skipping task ':path_provider_android:preBuild' as it has no actions.
+Resolve mutations for :path_provider_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:path_provider_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :path_provider_android:preReleaseBuild UP-TO-DATE
+Skipping task ':path_provider_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :path_provider_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:path_provider_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :path_provider_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':path_provider_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':path_provider_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :path_provider_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+:path_provider_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :path_provider_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':path_provider_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :path_provider_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+:path_provider_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :path_provider_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':path_provider_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':path_provider_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :path_provider_android) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :shared_preferences_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+:shared_preferences_android:preBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :shared_preferences_android:preBuild UP-TO-DATE
+Skipping task ':shared_preferences_android:preBuild' as it has no actions.
+Resolve mutations for :shared_preferences_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+:shared_preferences_android:preReleaseBuild (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :shared_preferences_android:preReleaseBuild UP-TO-DATE
+Skipping task ':shared_preferences_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :shared_preferences_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 3,5,main]) started.
+:shared_preferences_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':shared_preferences_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':shared_preferences_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :shared_preferences_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':shared_preferences_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :shared_preferences_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :sqflite_android:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+:sqflite_android:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :sqflite_android:preBuild UP-TO-DATE
+Skipping task ':sqflite_android:preBuild' as it has no actions.
+Resolve mutations for :sqflite_android:preReleaseBuild (Thread[Execution worker Thread 5,5,main]) started.
+:sqflite_android:preReleaseBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :sqflite_android:preReleaseBuild UP-TO-DATE
+Skipping task ':sqflite_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :sqflite_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 5,5,main]) started.
+:sqflite_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :sqflite_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':sqflite_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':sqflite_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :sqflite_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+:sqflite_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :sqflite_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':sqflite_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :sqflite_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+:sqflite_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :sqflite_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':sqflite_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':sqflite_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :sqflite_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :url_launcher_android:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:preBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:preBuild UP-TO-DATE
+Skipping task ':url_launcher_android:preBuild' as it has no actions.
+Resolve mutations for :url_launcher_android:preReleaseBuild (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:preReleaseBuild (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:preReleaseBuild UP-TO-DATE
+Skipping task ':url_launcher_android:preReleaseBuild' as it has no actions.
+Resolve mutations for :url_launcher_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:mergeReleaseJniLibFolders (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:mergeReleaseJniLibFolders UP-TO-DATE
+Caching disabled for task ':url_launcher_android:mergeReleaseJniLibFolders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':url_launcher_android:mergeReleaseJniLibFolders' as it is up-to-date.
+Resolve mutations for :url_launcher_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:mergeReleaseNativeLibs NO-SOURCE
+Skipping task ':url_launcher_android:mergeReleaseNativeLibs' as it has no source files and no previous output files.
+Resolve mutations for :url_launcher_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:copyReleaseJniLibsProjectOnly (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:copyReleaseJniLibsProjectOnly UP-TO-DATE
+Caching disabled for task ':url_launcher_android:copyReleaseJniLibsProjectOnly' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':url_launcher_android:copyReleaseJniLibsProjectOnly' as it is up-to-date.
+work action resolve jni (project :url_launcher_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :app:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+:app:mergeReleaseNativeLibs (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeReleaseNativeLibs UP-TO-DATE
+Caching disabled for task ':app:mergeReleaseNativeLibs' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mergeReleaseNativeLibs' as it is up-to-date.
+Resolve mutations for :app:stripReleaseDebugSymbols (Thread[Execution worker Thread 5,5,main]) started.
+:app:stripReleaseDebugSymbols (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:stripReleaseDebugSymbols UP-TO-DATE
+Caching disabled for task ':app:stripReleaseDebugSymbols' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:stripReleaseDebugSymbols' as it is up-to-date.
+Resolve mutations for :app:extractReleaseNativeSymbolTables (Thread[Execution worker Thread 5,5,main]) started.
+:app:extractReleaseNativeSymbolTables (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:extractReleaseNativeSymbolTables UP-TO-DATE
+Caching disabled for task ':app:extractReleaseNativeSymbolTables' because:
+  Build cache is disabled
+Skipping task ':app:extractReleaseNativeSymbolTables' as it is up-to-date.
+Resolve mutations for :app:mergeReleaseNativeDebugMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:app:mergeReleaseNativeDebugMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:mergeReleaseNativeDebugMetadata UP-TO-DATE
+Caching disabled for task ':app:mergeReleaseNativeDebugMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mergeReleaseNativeDebugMetadata' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':flutter_image_compress_common:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :flutter_image_compress_common:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :flutter_image_compress_common) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_image_compress_common:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :flutter_image_compress_common) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_image_compress_common:compileReleaseKotlin (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:compileReleaseKotlin (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:compileReleaseKotlin UP-TO-DATE
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :flutter_image_compress_common:compileDebugAndroidTestKotlin
+Caching disabled for task ':flutter_image_compress_common:compileReleaseKotlin' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:compileReleaseKotlin' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':flutter_image_compress_common:compileReleaseJavaWithJavac'.
+Caching disabled for task ':flutter_image_compress_common:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':flutter_image_compress_common:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :flutter_image_compress_common:compileReleaseJavaWithJavac
+No compile result for :flutter_image_compress_common:compileReleaseJavaWithJavac
+Resolve mutations for :flutter_image_compress_common:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_image_compress_common:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_image_compress_common:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :flutter_image_compress_common) (Thread[Execution worker Thread 5,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_local_notifications:generateReleaseResValues (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:generateReleaseResValues (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:generateReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:generateReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :flutter_local_notifications) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :flutter_local_notifications:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:generateReleaseRFile (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:generateReleaseRFile (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :flutter_local_notifications) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :flutter_local_notifications:javaPreCompileRelease (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:javaPreCompileRelease (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:compileReleaseJavaWithJavac (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:compileReleaseJavaWithJavac (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':flutter_local_notifications:compileReleaseJavaWithJavac'.
+Caching disabled for task ':flutter_local_notifications:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':flutter_local_notifications:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :flutter_local_notifications:compileReleaseJavaWithJavac
+No compile result for :flutter_local_notifications:compileReleaseJavaWithJavac
+Resolve mutations for :flutter_local_notifications:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_local_notifications:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+:flutter_local_notifications:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :flutter_local_notifications:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_local_notifications:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :flutter_local_notifications) (Thread[Execution worker Thread 2,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:generateReleaseResValues (Thread[Execution worker Thread 6,5,main]) started.
+:flutter_plugin_android_lifecycle:generateReleaseResValues (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:generateReleaseResources (Thread[Execution worker Thread 6,5,main]) started.
+:flutter_plugin_android_lifecycle:generateReleaseResources (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:packageReleaseResources (Thread[Execution worker Thread 6,5,main]) started.
+:flutter_plugin_android_lifecycle:packageReleaseResources (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 6,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:parseReleaseLocalResources (Thread[Execution worker Thread 6,5,main]) started.
+:flutter_plugin_android_lifecycle:parseReleaseLocalResources (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:generateReleaseRFile (Thread[Execution worker Thread 6,5,main]) started.
+:flutter_plugin_android_lifecycle:generateReleaseRFile (Thread[Execution worker Thread 6,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:javaPreCompileRelease (Thread[Execution worker Thread 7,5,main]) started.
+:flutter_plugin_android_lifecycle:javaPreCompileRelease (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac (Thread[Execution worker Thread 7,5,main]) started.
+:flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac'.
+Caching disabled for task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac
+No compile result for :flutter_plugin_android_lifecycle:compileReleaseJavaWithJavac
+Resolve mutations for :flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease (Thread[Execution worker Thread 7,5,main]) started.
+:flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_plugin_android_lifecycle:bundleLibCompileToJarRelease' as it is up-to-date.
+work action resolve classes.jar (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :google_maps_flutter_android:generateReleaseResValues (Thread[Execution worker Thread 7,5,main]) started.
+:google_maps_flutter_android:generateReleaseResValues (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :google_maps_flutter_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:generateReleaseResources (Thread[Execution worker Thread 7,5,main]) started.
+:google_maps_flutter_android:generateReleaseResources (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :google_maps_flutter_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:packageReleaseResources (Thread[Execution worker Thread 7,5,main]) started.
+:google_maps_flutter_android:packageReleaseResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :google_maps_flutter_android) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :google_maps_flutter_android:parseReleaseLocalResources (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:parseReleaseLocalResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:generateReleaseRFile (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:generateReleaseRFile (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :google_maps_flutter_android) (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :google_maps_flutter_android:javaPreCompileRelease (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:javaPreCompileRelease (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':google_maps_flutter_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':google_maps_flutter_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':google_maps_flutter_android:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :google_maps_flutter_android:compileReleaseJavaWithJavac
+No compile result for :google_maps_flutter_android:compileReleaseJavaWithJavac
+Resolve mutations for :google_maps_flutter_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':google_maps_flutter_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :google_maps_flutter_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+:google_maps_flutter_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :google_maps_flutter_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':google_maps_flutter_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :google_maps_flutter_android) (Thread[Execution worker Thread 3,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 3,5,main]) started.
+Resolve mutations for :image_picker_android:generateReleaseResValues (Thread[Execution worker Thread 2,5,main]) started.
+:image_picker_android:generateReleaseResValues (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :image_picker_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':image_picker_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :image_picker_android:generateReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+:image_picker_android:generateReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :image_picker_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':image_picker_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :image_picker_android:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+:image_picker_android:packageReleaseResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :image_picker_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':image_picker_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :image_picker_android) (Thread[Execution worker Thread 2,5,main]) started.
+Resolve mutations for :image_picker_android:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+:image_picker_android:parseReleaseLocalResources (Thread[Execution worker Thread 2,5,main]) started.
+
+> Task :image_picker_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':image_picker_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :image_picker_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':image_picker_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :image_picker_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :image_picker_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':image_picker_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :image_picker_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':image_picker_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':image_picker_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':image_picker_android:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :image_picker_android:compileReleaseJavaWithJavac
+No compile result for :image_picker_android:compileReleaseJavaWithJavac
+Resolve mutations for :image_picker_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':image_picker_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':image_picker_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :image_picker_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':image_picker_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':image_picker_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :image_picker_android) (Thread[Execution worker Thread 5,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 7,5,main]) started.
+:flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_plugin_android_lifecycle:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 7,5,main]) started.
+:flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 7,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_plugin_android_lifecycle:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 7,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :path_provider_android:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+:path_provider_android:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':path_provider_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :path_provider_android:generateReleaseResources (Thread[Execution worker,5,main]) started.
+:path_provider_android:generateReleaseResources (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':path_provider_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :path_provider_android:packageReleaseResources (Thread[Execution worker,5,main]) started.
+:path_provider_android:packageReleaseResources (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':path_provider_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :path_provider_android) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :path_provider_android:parseReleaseLocalResources (Thread[Execution worker,5,main]) started.
+:path_provider_android:parseReleaseLocalResources (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':path_provider_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :path_provider_android:generateReleaseRFile (Thread[Execution worker,5,main]) started.
+:path_provider_android:generateReleaseRFile (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':path_provider_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :path_provider_android) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :path_provider_android:javaPreCompileRelease (Thread[Execution worker,5,main]) started.
+:path_provider_android:javaPreCompileRelease (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':path_provider_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :path_provider_android:compileReleaseJavaWithJavac (Thread[Execution worker,5,main]) started.
+:path_provider_android:compileReleaseJavaWithJavac (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':path_provider_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':path_provider_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':path_provider_android:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :path_provider_android:compileReleaseJavaWithJavac
+No compile result for :path_provider_android:compileReleaseJavaWithJavac
+Resolve mutations for :path_provider_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker,5,main]) started.
+:path_provider_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':path_provider_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':path_provider_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :path_provider_android:exportReleaseConsumerProguardFiles (Thread[Execution worker,5,main]) started.
+:path_provider_android:exportReleaseConsumerProguardFiles (Thread[Execution worker,5,main]) started.
+
+> Task :path_provider_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':path_provider_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':path_provider_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :path_provider_android) (Thread[Execution worker,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker,5,main]) started.
+Resolve mutations for :shared_preferences_android:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':shared_preferences_android:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :shared_preferences_android:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :shared_preferences_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :shared_preferences_android:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :shared_preferences_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :shared_preferences_android:compileReleaseKotlin (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:compileReleaseKotlin (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:compileReleaseKotlin UP-TO-DATE
+Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :shared_preferences_android:compileDebugAndroidTestKotlin
+Caching disabled for task ':shared_preferences_android:compileReleaseKotlin' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:compileReleaseKotlin' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':shared_preferences_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:compileReleaseJavaWithJavac
+Custom actions are attached to task ':shared_preferences_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':shared_preferences_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Task ':shared_preferences_android:compileReleaseJavaWithJavac' is not up-to-date because:
+  Output property 'destinationDirectory' file C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\shared_preferences_android\intermediates\javac\release\compileReleaseJavaWithJavac\classes has been removed.
+  Output property 'destinationDirectory' file C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\shared_preferences_android\intermediates\javac\release\compileReleaseJavaWithJavac\classes\io has been removed.
+  Output property 'destinationDirectory' file C:\Users\LENOVO\Desktop\RIF LIVING\Rifliving_projet\mobile\build\shared_preferences_android\intermediates\javac\release\compileReleaseJavaWithJavac\classes\io\flutter has been removed.
+  and more...
+The input changes require a full rebuild for incremental task ':shared_preferences_android:compileReleaseJavaWithJavac'.
+Compilation mode: in-process compilation
+Full recompilation is required because no incremental change information is available. This is usually caused by clean builds or changing compiler arguments.
+Compiling with toolchain 'C:\jdk-17.0.10'.
+file or directory 'C:\Users\LENOVO\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.20\android\src\release\java', not found
+Compiling with JDK Java compiler API.
+Class dependency analysis for incremental compilation took 0.027 secs.
+Created classpath snapshot for incremental compilation in 0.201 secs.
+Resolve mutations for :shared_preferences_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':shared_preferences_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :shared_preferences_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:shared_preferences_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :shared_preferences_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':shared_preferences_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :shared_preferences_android) (Thread[Execution worker Thread 5,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :sqflite_android:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+:sqflite_android:generateReleaseResValues (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':sqflite_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :sqflite_android:generateReleaseResources (Thread[Execution worker,5,main]) started.
+:sqflite_android:generateReleaseResources (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':sqflite_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :sqflite_android:packageReleaseResources (Thread[Execution worker,5,main]) started.
+:sqflite_android:packageReleaseResources (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':sqflite_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :sqflite_android) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :sqflite_android:parseReleaseLocalResources (Thread[Execution worker,5,main]) started.
+:sqflite_android:parseReleaseLocalResources (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':sqflite_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :sqflite_android:generateReleaseRFile (Thread[Execution worker,5,main]) started.
+:sqflite_android:generateReleaseRFile (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':sqflite_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :sqflite_android) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :sqflite_android:javaPreCompileRelease (Thread[Execution worker,5,main]) started.
+:sqflite_android:javaPreCompileRelease (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':sqflite_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :sqflite_android:compileReleaseJavaWithJavac (Thread[Execution worker,5,main]) started.
+:sqflite_android:compileReleaseJavaWithJavac (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':sqflite_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':sqflite_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':sqflite_android:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :sqflite_android:compileReleaseJavaWithJavac
+No compile result for :sqflite_android:compileReleaseJavaWithJavac
+Resolve mutations for :sqflite_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker,5,main]) started.
+:sqflite_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':sqflite_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':sqflite_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :sqflite_android:exportReleaseConsumerProguardFiles (Thread[Execution worker,5,main]) started.
+:sqflite_android:exportReleaseConsumerProguardFiles (Thread[Execution worker,5,main]) started.
+
+> Task :sqflite_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':sqflite_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':sqflite_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :sqflite_android) (Thread[Execution worker,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker,5,main]) started.
+Resolve mutations for :url_launcher_android:generateReleaseBuildConfig (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:generateReleaseBuildConfig (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:generateReleaseBuildConfig UP-TO-DATE
+Caching disabled for task ':url_launcher_android:generateReleaseBuildConfig' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:generateReleaseBuildConfig' as it is up-to-date.
+Resolve mutations for :url_launcher_android:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:generateReleaseResValues (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:generateReleaseResValues UP-TO-DATE
+Caching disabled for task ':url_launcher_android:generateReleaseResValues' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:generateReleaseResValues' as it is up-to-date.
+Resolve mutations for :url_launcher_android:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:generateReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:generateReleaseResources UP-TO-DATE
+Caching disabled for task ':url_launcher_android:generateReleaseResources' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:generateReleaseResources' as it is up-to-date.
+Resolve mutations for :url_launcher_android:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:packageReleaseResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:packageReleaseResources UP-TO-DATE
+Caching disabled for task ':url_launcher_android:packageReleaseResources' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:packageReleaseResources' as it is up-to-date.
+work action resolve packageReleaseResources (project :url_launcher_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :url_launcher_android:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:parseReleaseLocalResources (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:parseReleaseLocalResources UP-TO-DATE
+Caching disabled for task ':url_launcher_android:parseReleaseLocalResources' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:parseReleaseLocalResources' as it is up-to-date.
+Resolve mutations for :url_launcher_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:generateReleaseRFile (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:generateReleaseRFile UP-TO-DATE
+Caching disabled for task ':url_launcher_android:generateReleaseRFile' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:generateReleaseRFile' as it is up-to-date.
+work action resolve package-aware-r.txt (project :url_launcher_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :url_launcher_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:javaPreCompileRelease (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:javaPreCompileRelease UP-TO-DATE
+Caching disabled for task ':url_launcher_android:javaPreCompileRelease' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:javaPreCompileRelease' as it is up-to-date.
+Resolve mutations for :url_launcher_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:compileReleaseJavaWithJavac (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:compileReleaseJavaWithJavac UP-TO-DATE
+Custom actions are attached to task ':url_launcher_android:compileReleaseJavaWithJavac'.
+Caching disabled for task ':url_launcher_android:compileReleaseJavaWithJavac' because:
+  Build cache is disabled
+Skipping task ':url_launcher_android:compileReleaseJavaWithJavac' as it is up-to-date.
+No compile result for :url_launcher_android:compileReleaseJavaWithJavac
+No compile result for :url_launcher_android:compileReleaseJavaWithJavac
+Resolve mutations for :url_launcher_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:mergeReleaseGeneratedProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+Caching disabled for task ':url_launcher_android:mergeReleaseGeneratedProguardFiles' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':url_launcher_android:mergeReleaseGeneratedProguardFiles' as it is up-to-date.
+Resolve mutations for :url_launcher_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+:url_launcher_android:exportReleaseConsumerProguardFiles (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :url_launcher_android:exportReleaseConsumerProguardFiles UP-TO-DATE
+Caching disabled for task ':url_launcher_android:exportReleaseConsumerProguardFiles' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':url_launcher_android:exportReleaseConsumerProguardFiles' as it is up-to-date.
+work action resolve exportReleaseConsumerProguardFiles (project :url_launcher_android) (Thread[Execution worker Thread 4,5,main]) started.
+FilterShrinkerRulesTransform (Thread[Execution worker Thread 4,5,main]) started.
+Resolve mutations for :app:buildKotlinToolingMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:app:buildKotlinToolingMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+Caching disabled for task ':app:buildKotlinToolingMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:buildKotlinToolingMetadata' as it is up-to-date.
+Resolve mutations for :app:checkReleaseDuplicateClasses (Thread[Execution worker Thread 5,5,main]) started.
+:app:checkReleaseDuplicateClasses (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+Caching disabled for task ':app:checkReleaseDuplicateClasses' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkReleaseDuplicateClasses' as it is up-to-date.
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':app:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :flutter_image_compress_common:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_image_compress_common:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_image_compress_common:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_image_compress_common:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :flutter_image_compress_common) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_local_notifications:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_local_notifications:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_local_notifications:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_local_notifications:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :flutter_local_notifications) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:flutter_plugin_android_lifecycle:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':flutter_plugin_android_lifecycle:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :flutter_plugin_android_lifecycle) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :google_maps_flutter_android:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:google_maps_flutter_android:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :google_maps_flutter_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':google_maps_flutter_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':google_maps_flutter_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :google_maps_flutter_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :image_picker_android:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:image_picker_android:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+
+> Task :image_picker_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':image_picker_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':image_picker_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :image_picker_android) (Thread[Execution worker Thread 5,5,main]) started.
+Resolve mutations for :path_provider_android:writeReleaseAarMetadata (Thread[Execution worker Thread 5,5,main]) started.
+:path_provider_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :path_provider_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':path_provider_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':path_provider_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :path_provider_android) (Thread[included builds,5,main]) started.
+Resolve mutations for :shared_preferences_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+:shared_preferences_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :shared_preferences_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':shared_preferences_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':shared_preferences_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :shared_preferences_android) (Thread[included builds,5,main]) started.
+Resolve mutations for :sqflite_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+:sqflite_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :sqflite_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':sqflite_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':sqflite_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :sqflite_android) (Thread[included builds,5,main]) started.
+Resolve mutations for :url_launcher_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+:url_launcher_android:writeReleaseAarMetadata (Thread[included builds,5,main]) started.
+
+> Task :url_launcher_android:writeReleaseAarMetadata UP-TO-DATE
+Caching disabled for task ':url_launcher_android:writeReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':url_launcher_android:writeReleaseAarMetadata' as it is up-to-date.
+work action resolve aar-metadata.properties (project :url_launcher_android) (Thread[included builds,5,main]) started.
+Resolve mutations for :app:checkReleaseAarMetadata (Thread[included builds,5,main]) started.
+:app:checkReleaseAarMetadata (Thread[included builds,5,main]) started.
+Resolve mutations for :app:cleanMergeReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+:app:cleanMergeReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:cleanMergeReleaseAssets
+Caching disabled for task ':app:cleanMergeReleaseAssets' because:
+  Build cache is disabled
+Task ':app:cleanMergeReleaseAssets' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:mergeReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+:app:mergeReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:mergeReleaseShaders UP-TO-DATE
+Caching disabled for task ':app:mergeReleaseShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':app:mergeReleaseShaders' as it is up-to-date.
+Resolve mutations for :app:compileReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+:app:compileReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:compileReleaseShaders NO-SOURCE
+Skipping task ':app:compileReleaseShaders' as it has no source files and no previous output files.
+Resolve mutations for :app:generateReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+:app:generateReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :app:generateReleaseAssets UP-TO-DATE
+Skipping task ':app:generateReleaseAssets' as it has no actions.
+Resolve mutations for :flutter_image_compress_common:mergeReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_image_compress_common:mergeReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:mergeReleaseShaders UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:mergeReleaseShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_image_compress_common:mergeReleaseShaders' as it is up-to-date.
+Resolve mutations for :flutter_image_compress_common:compileReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_image_compress_common:compileReleaseShaders (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:compileReleaseShaders NO-SOURCE
+Skipping task ':flutter_image_compress_common:compileReleaseShaders' as it has no source files and no previous output files.
+Resolve mutations for :flutter_image_compress_common:generateReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_image_compress_common:generateReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:generateReleaseAssets UP-TO-DATE
+Skipping task ':flutter_image_compress_common:generateReleaseAssets' as it has no actions.
+Resolve mutations for :flutter_image_compress_common:mergeReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+:flutter_image_compress_common:mergeReleaseAssets (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :flutter_image_compress_common:mergeReleaseAssets UP-TO-DATE
+Caching disabled for task ':flutter_image_compress_common:mergeReleaseAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_image_compress_common:mergeReleaseAssets' as it is up-to-date.
+work action resolve mergeReleaseAssets (project :flutter_image_compress_common) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :flutter_local_notifications:mergeReleaseShaders (Thread[Execution worker,5,main]) started.
+:flutter_local_notifications:mergeReleaseShaders (Thread[Execution worker,5,main]) started.
+
+> Task :flutter_local_notifications:mergeReleaseShaders UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:mergeReleaseShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_local_notifications:mergeReleaseShaders' as it is up-to-date.
+Resolve mutations for :flutter_local_notifications:compileReleaseShaders (Thread[Execution worker,5,main]) started.
+:flutter_local_notifications:compileReleaseShaders (Thread[Execution worker,5,main]) started.
+
+> Task :flutter_local_notifications:compileReleaseShaders NO-SOURCE
+Skipping task ':flutter_local_notifications:compileReleaseShaders' as it has no source files and no previous output files.
+Resolve mutations for :flutter_local_notifications:generateReleaseAssets (Thread[Execution worker,5,main]) started.
+
+> Task :app:checkReleaseAarMetadata FAILED
+Caching disabled for task ':app:checkReleaseAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':app:checkReleaseAarMetadata' is not up-to-date because:
+  Task has failed previously.
+:flutter_local_notifications:generateReleaseAssets (Thread[Execution worker,5,main]) started.
+
+> Task :flutter_local_notifications:generateReleaseAssets UP-TO-DATE
+Skipping task ':flutter_local_notifications:generateReleaseAssets' as it has no actions.
+Resolve mutations for :flutter_local_notifications:mergeReleaseAssets (Thread[Execution worker,5,main]) started.
+:flutter_local_notifications:mergeReleaseAssets (Thread[Execution worker,5,main]) started.
+
+> Task :flutter_local_notifications:mergeReleaseAssets UP-TO-DATE
+Caching disabled for task ':flutter_local_notifications:mergeReleaseAssets' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_local_notifications:mergeReleaseAssets' as it is up-to-date.
+work action resolve mergeReleaseAssets (project :flutter_local_notifications) (Thread[Execution worker,5,main]) started.
+Resolve mutations for :flutter_plugin_android_lifecycle:mergeReleaseShaders (Thread[Execution worker,5,main]) started.
+:flutter_plugin_android_lifecycle:mergeReleaseShaders (Thread[Execution worker,5,main]) started.
+
+> Task :flutter_plugin_android_lifecycle:mergeReleaseShaders UP-TO-DATE
+Caching disabled for task ':flutter_plugin_android_lifecycle:mergeReleaseShaders' because:
+  Build cache is disabled
+  Simple merging task
+Skipping task ':flutter_plugin_android_lifecycle:mergeReleaseShaders' as it is up-to-date.
+
+[Incubating] Problems report is available at: file:///C:/Users/LENOVO/Desktop/RIF%20LIVING/Rifliving_projet/mobile/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:checkReleaseAarMetadata'.
+> A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+   > An issue was found when checking AAR metadata:
+     
+       1.  Dependency ':flutter_local_notifications' requires core library desugaring to be enabled
+           for :app.
+     
+           See https://developer.android.com/studio/write/java8-support.html for more
+           details.
+
+* Try:
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:checkReleaseAarMetadata'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:40)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:46)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction
+	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:287)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+	at org.gradle.internal.Factories$1.create(Factories.java:31)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:335)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:318)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:323)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:92)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:40)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.execution.plan.DefaultPlanExecutor.process(DefaultPlanExecutor.java:111)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.executeWithServices(DefaultTaskExecutionGraph.java:138)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph.execute(DefaultTaskExecutionGraph.java:123)
+	at org.gradle.execution.SelectedTaskExecutionAction.execute(SelectedTaskExecutionAction.java:35)
+	at org.gradle.execution.DryRunBuildExecutionAction.execute(DryRunBuildExecutionAction.java:51)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:54)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor$ExecuteTasks.call(BuildOperationFiringBuildWorkerExecutor.java:43)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.execution.BuildOperationFiringBuildWorkerExecutor.execute(BuildOperationFiringBuildWorkerExecutor.java:40)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$executeTasks$10(DefaultBuildLifecycleController.java:313)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$tryTransition$8(StateTransitionController.java:177)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:46)
+	at org.gradle.internal.model.StateTransitionController.tryTransition(StateTransitionController.java:177)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.executeTasks(DefaultBuildLifecycleController.java:304)
+	at org.gradle.internal.build.DefaultBuildWorkGraphController$DefaultBuildWorkGraph.runWork(DefaultBuildWorkGraphController.java:220)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.composite.internal.DefaultBuildController.doRun(DefaultBuildController.java:181)
+	at org.gradle.composite.internal.DefaultBuildController.access$000(DefaultBuildController.java:50)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.lambda$run$0(DefaultBuildController.java:198)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.composite.internal.DefaultBuildController$BuildOpRunnable.run(DefaultBuildController.java:198)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+Caused by: java.lang.RuntimeException: An issue was found when checking AAR metadata:
+
+  1.  Dependency ':flutter_local_notifications' requires core library desugaring to be enabled
+      for :app.
+
+      See https://developer.android.com/studio/write/java8-support.html for more
+      details.
+	at com.android.build.gradle.internal.tasks.CheckAarMetadataWorkAction.execute(CheckAarMetadataTask.kt:288)
+	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:63)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:66)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:62)
+	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:100)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:62)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:59)
+	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:174)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+	at org.gradle.internal.Factories$1.create(Factories.java:31)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:132)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+	... 2 more
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 2m 43s
+140 actionable tasks: 11 executed, 129 up-to-date
+Watched directory hierarchies: [C:\flutter\packages\flutter_tools\gradle]

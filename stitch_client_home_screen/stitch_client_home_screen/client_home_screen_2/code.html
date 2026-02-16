@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Real Estate Nador Client Home</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e2430",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white overflow-x-hidden antialiased pb-24">
+<!-- Header Section -->
+<div class="px-4 pt-6 pb-2 flex items-center justify-between sticky top-0 z-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<div class="flex flex-col">
+<p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Welcome back,</p>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white leading-tight">Find your home in Nador</h1>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-white dark:bg-surface-dark shadow-sm border border-gray-100 dark:border-gray-800 text-gray-700 dark:text-gray-200">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="absolute top-6 right-5 w-2.5 h-2.5 bg-red-500 rounded-full border-2 border-background-light dark:border-background-dark"></span>
+</button>
+</div>
+<!-- Search Section -->
+<div class="px-4 py-2 sticky top-20 z-10">
+<div class="relative flex items-center w-full h-14 rounded-xl shadow-[0_4px_20px_-10px_rgba(19,91,236,0.2)] bg-white dark:bg-surface-dark overflow-hidden transition-all duration-300">
+<div class="grid place-items-center h-full w-12 text-primary">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="peer h-full w-full outline-none text-sm text-gray-700 dark:text-gray-200 pr-2 bg-transparent placeholder-gray-400" id="search" placeholder="Search by location, price..." type="text"/>
+<div class="grid place-items-center h-full w-12 text-gray-400 hover:text-primary cursor-pointer border-l border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined">tune</span>
+</div>
+</div>
+</div>
+<!-- Categories / Chips -->
+<div class="flex gap-3 px-4 py-2 overflow-x-auto no-scrollbar w-full">
+<button class="flex shrink-0 items-center justify-center gap-2 rounded-full bg-primary text-white px-5 py-2.5 shadow-md shadow-primary/25 transition-transform active:scale-95">
+<span class="text-sm font-semibold">All</span>
+</button>
+<button class="flex shrink-0 items-center justify-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-700 px-5 py-2.5 shadow-sm transition-transform active:scale-95">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Buy</span>
+</button>
+<button class="flex shrink-0 items-center justify-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-700 px-5 py-2.5 shadow-sm transition-transform active:scale-95">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Rent</span>
+</button>
+<button class="flex shrink-0 items-center justify-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-700 px-5 py-2.5 shadow-sm transition-transform active:scale-95">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Commercial</span>
+</button>
+<button class="flex shrink-0 items-center justify-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-700 px-5 py-2.5 shadow-sm transition-transform active:scale-95">
+<span class="text-sm font-medium text-gray-700 dark:text-gray-200">Land</span>
+</button>
+</div>
+<!-- Featured Properties Section -->
+<div class="flex flex-col mt-6">
+<div class="flex items-center justify-between px-4 pb-4">
+<h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Featured in Nador</h2>
+<button class="text-primary text-sm font-bold">View all</button>
+</div>
+<!-- Horizontal Scroll Container -->
+<div class="flex overflow-x-auto gap-4 px-4 pb-8 no-scrollbar snap-x snap-mandatory">
+<!-- Card 1 -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_12px_rgba(0,0,0,0.08)] overflow-hidden group">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Modern white apartment exterior with blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJ3r7C4aUWnsQoUROhMPRsXHqh3HWMp6NPRz0ijR3oPPuQ80_D5ui3_CqC8TtL7TwSKKGIaHoJPaOQwrjDRhiSysc4SOhnAkM79PTht9IAJqr5bm8XitYrStocOki0woSoxtOI5QhPxJdYUDk1b300nORjmu9Wdku6dOYkSJqTgrcBeJqRk5_Tm7r004xhqWG5JDGmlUYGZvYdsKuGKZ4tyfEL1zWo1S3zqcZLwVH1IVjRC9n8pTRxQ5fEziJCrqjidxHuXXU6uA1r");'>
+</div>
+<div class="absolute top-3 right-3 flex items-center justify-center w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm text-gray-600 shadow-sm cursor-pointer hover:text-red-500 hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3 bg-primary/90 backdrop-blur-md px-3 py-1 rounded-lg">
+<p class="text-white text-xs font-bold">1,200,000 MAD</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight truncate">Modern Apt. in Al Matar</p>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Hay Al Matar, Nador</span>
+</div>
+<div class="flex items-center gap-3 mt-1 text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+<span class="text-sm font-medium">3</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bathtub</span>
+<span class="text-sm font-medium">2</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">square_foot</span>
+<span class="text-sm font-medium">120m²</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_12px_rgba(0,0,0,0.08)] overflow-hidden group">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Luxury villa with pool and large windows" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOm3GrgyVmrLzbRBpcJVfANLHD1VhwX3T7czTAG3LSEALg4e5H8ZRENatd_Ilas6piuNtNICuhojleGw47Cj3iCohbtlz4N-TAGfssBa9BonHqORqTcjhRvjT9SUTuS4Wl-LYMV6BGTIlKm080oSf92K-XhnyiZPpnNpQ262YzajxafGq7oXga4aWm8YOkKKpdCT-MNKoNRDvH4RiMdVM-ByM5gGUjGw-A6N1j0-aaezYTbpyzHYpLTTo6_L7uKL_ZqSiJcBdEfBFn");'>
+</div>
+<div class="absolute top-3 right-3 flex items-center justify-center w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm text-gray-600 shadow-sm cursor-pointer hover:text-red-500 hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3 bg-primary/90 backdrop-blur-md px-3 py-1 rounded-lg">
+<p class="text-white text-xs font-bold">3,500,000 MAD</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight truncate">Villa near Corniche</p>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Corniche, Nador</span>
+</div>
+<div class="flex items-center gap-3 mt-1 text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+<span class="text-sm font-medium">5</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bathtub</span>
+<span class="text-sm font-medium">4</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">square_foot</span>
+<span class="text-sm font-medium">250m²</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_12px_rgba(0,0,0,0.08)] overflow-hidden group">
+<div class="relative h-48 w-full overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="Bright living room interior with modern furniture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5MJJ4MUSQeMRy2RFJtT5aCOVJDGaJCN4gxQ_De8WUBXsp4Nr8B5VYCOtWKDyBUX1A-jpBOkShPhmpTuCW2_X-Ucu3ViHCeE508d0f5HZl94v8mwcgV-FEIIVmU7DofXJ5EwXnGmkeVEU2Iyt8zZitaEJCjXAFyG11iKBr_DezOuTIPG5ribbfWTaMrEgKeMkxG-zh_Cdfc5JPd9XX7GJFK0XD0hhiw-utp1Zor7lRswYkM9KZ5kyps8gNPwtBuQ29_WhXCdy9Nilf");'>
+</div>
+<div class="absolute top-3 right-3 flex items-center justify-center w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm text-gray-600 shadow-sm cursor-pointer hover:text-red-500 hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</div>
+<div class="absolute bottom-3 left-3 bg-purple-600/90 backdrop-blur-md px-3 py-1 rounded-lg">
+<p class="text-white text-xs font-bold">4,500 MAD/m</p>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-tight truncate">Studio in Ouled Mimoun</p>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Ouled Mimoun, Nador</span>
+</div>
+<div class="flex items-center gap-3 mt-1 text-gray-600 dark:text-gray-300">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bed</span>
+<span class="text-sm font-medium">1</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">bathtub</span>
+<span class="text-sm font-medium">1</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">square_foot</span>
+<span class="text-sm font-medium">55m²</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Verified Semsars Section -->
+<div class="flex flex-col mt-2">
+<div class="flex items-center justify-between px-4 pb-4">
+<h2 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Top Verified Semsars</h2>
+</div>
+<div class="flex overflow-x-auto gap-5 px-4 pb-4 no-scrollbar">
+<!-- Semsar 1 -->
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative w-16 h-16 rounded-full p-0.5 border-2 border-primary bg-white">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Portrait of a professional man in a suit" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAt5DL9KnQYfRN_OCqGqXuSmjoxCqdWa0y-LMBco7fIc8SYR1KvstntBR_cRW3NZ2o6uMVMIBB8-0w6t40m90RAnA9medFzJVFG8qJ481l3budonXrQNedeFV2HEdlXyv90fpZ1oHmKE0FmEj3s70gyygTVMvAL7xEXNvlN4mbfjFlHJjXs32VsyMJnmB_PgM4q6Yh2_XQ2rz8T_G1_l4QUyUFIBL_-k9AzIrGcsq_98LSOeLSSmNuuvd_mIvzipDQjtxyh8FJ4KCP3");'></div>
+<div class="absolute bottom-0 right-0 bg-blue-500 rounded-full p-0.5 border-2 border-white dark:border-surface-dark">
+<span class="material-symbols-outlined text-white text-[12px] block">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-xs font-bold text-gray-900 dark:text-white">Ahmed B.</p>
+<div class="flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined filled text-yellow-400 text-[12px]">star</span>
+<span>4.9</span>
+</div>
+</div>
+</div>
+<!-- Semsar 2 -->
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative w-16 h-16 rounded-full p-0.5 border-2 border-gray-200 dark:border-gray-700 bg-white">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Portrait of a professional woman smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDqg9VeLjcwQi2XSpEu4n449ECzDvoWG9Bbzf4gpjtcEJQt6FUTrzzUZXJQ6xgfTnJRCYnASy89GpZ_bCZHD7iivW8VCPAQpmHhvI0mm7miQNfek9MwqGHnHepEDcROW56S68LTxaDtd7vcKnCkPfHxuXiKpEdevRAcD6m38FLuEbw-j3JafNOLceP6NX1UGSH7vJErhwuk2yULX9eTuDR1KdiA-oyUQwnTjqyyL9iuUNgRjTS_x-OdTR47pl4ntKYOb8Oya-iGqojK");'></div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-xs font-bold text-gray-900 dark:text-white">Fatima Z.</p>
+<div class="flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined filled text-yellow-400 text-[12px]">star</span>
+<span>4.8</span>
+</div>
+</div>
+</div>
+<!-- Semsar 3 -->
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative w-16 h-16 rounded-full p-0.5 border-2 border-gray-200 dark:border-gray-700 bg-white">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Portrait of a man outdoors smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDRart5Ptv-pZx8GHHeEkVeq5JQUx7Et7lJSR1EW2-luQcJZU8mrWaqSIY9SwHgSXcxw5gerhM5scVl-ebkiv5amKk_spzVK9seoRO_z4bQODLdbdxW9IDN0frb_neoKkhOr1vpln3QHJ-KxffBLts3i0hA01D60dKmnOiVhKHRB2sf9kW_Xg-A8NloNljKsbuXSQ2rwf2XrpS_zSycVbVRBkqiZHM6DMGu4XdPC-JV_1f3kSbNCzBSSKF7rtXCEBQCJZLfzCJP0I7b");'></div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-xs font-bold text-gray-900 dark:text-white">Karim R.</p>
+<div class="flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined filled text-yellow-400 text-[12px]">star</span>
+<span>4.7</span>
+</div>
+</div>
+</div>
+<!-- Semsar 4 -->
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative w-16 h-16 rounded-full p-0.5 border-2 border-gray-200 dark:border-gray-700 bg-white">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Portrait of a woman with curly hair" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDzVmQjRXMh1Nauxft-QbQ2xCWCdApsKwzIx559F9kE-FeVvzXGHYZrKnOAuKyvud2zxNHI-H0CXFzeCgIilCMKlPvYsKYTjjs3R8tkYWieCZiZXtzfJXlNF0Gez_TTqXRwdr5ccmh5VUfyPICZ3lCV84XIL6c9ssknnB_yZUPwCAdeXV1hBqRprXCKdztL9hjxNfSS50vwAJreNyCVkVxm6JZbPF_NloR89W4avpqGev_Iu78KA0SxhGn82wn7U2TKRnY_xeZ3dM5N");'></div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-xs font-bold text-gray-900 dark:text-white">Salma K.</p>
+<div class="flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined filled text-yellow-400 text-[12px]">star</span>
+<span>4.9</span>
+</div>
+</div>
+</div>
+<!-- Semsar 5 -->
+<div class="flex flex-col items-center gap-2 shrink-0">
+<div class="relative w-16 h-16 rounded-full p-0.5 border-2 border-gray-200 dark:border-gray-700 bg-white">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Portrait of a young man smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9Il3vMCaUOTT0I_GvYkj4V_0QgXJgx46Rm4gR1w4eMmqXalsWyKd0iotplbI7XzXVDoAF1KywT2fZMAEvMXknHkI9shPWd6Nip8GYEn3EWxqDno9Hz-wjev_Zw5M5KJYWtqq4w3QwM4s5Vc0972kghfNQcPzchZZCysgkc5FllLosiw6amf2woonmW-ppugX8i1wS1yCby_WE-h03XIGkeDhCYRYTpxTNQp8nQRvsiwFCm4ofaVo51ikc4smlJZVX0zIfzs3D5YNA");'></div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-xs font-bold text-gray-900 dark:text-white">Omar T.</p>
+<div class="flex items-center gap-0.5 text-xs text-gray-500 dark:text-gray-400">
+<span class="material-symbols-outlined filled text-yellow-400 text-[12px]">star</span>
+<span>4.5</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Promo Banner (Optional filler for design completeness) -->
+<div class="px-4 mt-2 mb-6">
+<div class="w-full rounded-2xl bg-gradient-to-r from-primary to-blue-400 p-6 flex flex-col items-start gap-3 relative overflow-hidden shadow-lg shadow-primary/20">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+<h3 class="text-white text-lg font-bold relative z-10 w-2/3 leading-tight">Are you a property owner?</h3>
+<p class="text-blue-50 text-sm relative z-10 w-3/4">List your property today and reach thousands of clients in Nador.</p>
+<button class="mt-1 bg-white text-primary px-4 py-2 rounded-lg text-sm font-bold shadow-sm relative z-10">List Now</button>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 w-full bg-white dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-2 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-50 h-20">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<button class="flex flex-col items-center justify-center w-full gap-1 group">
+<div class="w-10 h-8 rounded-full bg-primary/10 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined filled text-primary text-[24px]">home</span>
+</div>
+<span class="text-[10px] font-bold text-primary">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full gap-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300">
+<div class="w-10 h-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<span class="text-[10px] font-medium">Search</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full gap-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300">
+<div class="w-10 h-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+</div>
+<span class="text-[10px] font-medium">Saved</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full gap-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300">
+<div class="w-10 h-8 flex items-center justify-center relative">
+<span class="material-symbols-outlined text-[24px]">chat_bubble</span>
+<span class="absolute top-0 right-1 w-2 h-2 bg-red-500 rounded-full"></span>
+</div>
+<span class="text-[10px] font-medium">Messages</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full gap-1 text-gray-400 dark:text-gray-500 hover:text-gray-600 dark:hover:text-gray-300">
+<div class="w-10 h-8 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">person</span>
+</div>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+</div>
+</body></html>

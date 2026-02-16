@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Activity Logs</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1e2229",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for horizontal scroll areas */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto border-x border-gray-800 shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-dark/95 backdrop-blur-md border-b border-gray-800">
+<div class="flex items-center justify-between p-4 pb-2">
+<button class="text-white flex size-10 items-center justify-center rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Activity Logs</h2>
+<div class="flex items-center justify-end gap-2">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-white/10 transition-colors text-white">
+<span class="material-symbols-outlined text-[24px]">ios_share</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-white/10 transition-colors text-white">
+<span class="material-symbols-outlined text-[24px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Search Bar -->
+<div class="px-4 pb-3 pt-1">
+<div class="relative flex w-full items-center">
+<span class="absolute left-4 text-[#9da6b9] material-symbols-outlined">search</span>
+<input class="h-12 w-full rounded-lg border-none bg-surface-dark pl-12 pr-4 text-base text-white placeholder:text-[#9da6b9] focus:ring-1 focus:ring-primary focus:bg-[#252a33] transition-all" placeholder="Search user, action, or ID..." type="text"/>
+</div>
+</div>
+<!-- Chips / Filters -->
+<div class="flex gap-2 px-4 pb-4 overflow-x-auto no-scrollbar mask-linear-fade">
+<button class="flex h-8 shrink-0 items-center justify-center rounded-full bg-primary px-4 transition-transform active:scale-95">
+<p class="text-white text-sm font-semibold leading-normal">All</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-full bg-surface-dark border border-white/5 hover:border-white/10 px-4 transition-all active:scale-95">
+<p class="text-[#9da6b9] text-sm font-medium leading-normal">Security</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-full bg-surface-dark border border-white/5 hover:border-white/10 px-4 transition-all active:scale-95">
+<p class="text-[#9da6b9] text-sm font-medium leading-normal">Validation</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-full bg-surface-dark border border-white/5 hover:border-white/10 px-4 transition-all active:scale-95">
+<p class="text-[#9da6b9] text-sm font-medium leading-normal">Content</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-full bg-surface-dark border border-white/5 hover:border-white/10 px-4 transition-all active:scale-95">
+<p class="text-[#9da6b9] text-sm font-medium leading-normal">System</p>
+</button>
+</div>
+</header>
+<!-- Main Content List -->
+<main class="flex-1 flex flex-col pb-20">
+<!-- Date Header -->
+<div class="px-4 py-3">
+<p class="text-xs font-bold uppercase tracking-wider text-gray-500">Today</p>
+</div>
+<!-- Log Entry 1: Validation (Success) -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50">
+<!-- Avatar -->
+<div class="relative shrink-0">
+<div class="h-10 w-10 rounded-full bg-center bg-cover border border-white/10" data-alt="Portrait of a male admin user" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDBNGA_613nnTNZJ7aNw5V6wdDFmkjSg8Yj9AQWouOLUHTkBr1obg4hTKvUSBowVZdYWIxsL_tLWq1R_IvkEF-Ib3VIBece5REmGVKPWJBrdyGSfD7PUrBvUiF_wDOK2i2NoArY6oPodogI4Q37lKvmZb18AZuUfXcx6gJwx8jI27GpytL9EOqO3Zy5YkNjFSa6FgfxDwHHG2nRpzMtzDJjZlWf6K9f10DXZcBM3I5CeAAJ7LYhnKos_CR75mjgtGM-7e1OISYGqq4y");'></div>
+<div class="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-background-dark ring-2 ring-background-dark">
+<span class="material-symbols-outlined text-[10px] text-green-500 font-bold">check</span>
+</div>
+</div>
+<!-- Content -->
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-white">Validated Semsar ID</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">10:42 AM</span>
+</div>
+<p class="truncate text-xs text-gray-400">Admin: Karim M. • Semsar: Youssef Real Estate</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-green-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-green-400 ring-1 ring-inset ring-green-500/20">
+                            Validation
+                        </span>
+<span class="text-[10px] text-gray-500">ID: #8832-B</span>
+</div>
+</div>
+</div>
+<!-- Log Entry 2: Content (Warning/Delete) -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50">
+<div class="relative shrink-0">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-900/50 border border-indigo-500/30">
+<span class="material-symbols-outlined text-indigo-300">smart_toy</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-white">Deleted Reported Ad</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">09:15 AM</span>
+</div>
+<p class="truncate text-xs text-gray-400">Auto-Mod Bot • Villa in Nador</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-red-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-400 ring-1 ring-inset ring-red-500/20">
+                            Content
+                        </span>
+<span class="text-[10px] text-gray-500">Ref: #9921</span>
+</div>
+</div>
+</div>
+<!-- Log Entry 3: Finance (Info) -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-10 w-10 rounded-full bg-center bg-cover border border-white/10" data-alt="Portrait of a female finance admin" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDydJ3_X5oRKk3Z0_t5URchF32Qbe9aF4yGwODFaVvb5-VaHpOrpHrBfV1_OyaACO2cf4FjGn4wbEm1LVqv0niSyx_QminOIlPI83VDZdIihmvtmT2-F8HpcdWFzM4BsGv7KKjrrSLX3pcrPSI1ZIpbTWThA7nq2YWEKs8Alz9Qzjb3B8rlBUzc5NvDjkN8iH2VKwAA9eVzwaqMJgC3IzuGMLGMs016NGOH2yQASxyP7LnPLLr67EOtAwS0oBz--ioIddAiuCxIX85z");'></div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-white">Approved Bank Transfer</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">08:30 AM</span>
+</div>
+<p class="truncate text-xs text-gray-400">Admin: Layla B. • Client: H. Amrani</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-blue-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-blue-400 ring-1 ring-inset ring-blue-500/20">
+                            Finance
+                        </span>
+<span class="text-[10px] text-gray-500">Amount: 2,500 MAD</span>
+</div>
+</div>
+</div>
+<!-- Date Header -->
+<div class="px-4 py-3 mt-2">
+<p class="text-xs font-bold uppercase tracking-wider text-gray-500">Yesterday</p>
+</div>
+<!-- Log Entry 4: Security (Alert) -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50 bg-red-950/10">
+<div class="relative shrink-0">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-red-900/30 border border-red-500/30">
+<span class="material-symbols-outlined text-red-400">lock_person</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-red-100">Failed Login Attempt</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">11:58 PM</span>
+</div>
+<p class="truncate text-xs text-red-300/70">Unknown IP: 192.168.1.X • Admin Panel</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-red-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-red-400 ring-1 ring-inset ring-red-500/20">
+                            Security
+                        </span>
+<span class="text-[10px] text-gray-500">Flagged</span>
+</div>
+</div>
+</div>
+<!-- Log Entry 5: System (Neutral) -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50">
+<div class="relative shrink-0">
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-surface-dark border border-gray-700">
+<span class="material-symbols-outlined text-gray-400">dns</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-white">System Backup Complete</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">03:00 AM</span>
+</div>
+<p class="truncate text-xs text-gray-400">System Job • Database Snapshot</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-gray-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-gray-400 ring-1 ring-inset ring-gray-500/20">
+                            System
+                        </span>
+<span class="text-[10px] text-gray-500">Size: 4.2 GB</span>
+</div>
+</div>
+</div>
+<!-- Log Entry 6: User Update -->
+<div class="group flex items-start gap-3 px-4 py-3 hover:bg-surface-dark/50 active:bg-surface-dark transition-colors cursor-pointer border-b border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-10 w-10 rounded-full bg-center bg-cover border border-white/10" data-alt="Portrait of a male manager" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAt66hr1Q_fA_ETBh-p-FNH1av0-zj_m9nTh48eULOoRHeqFQPiP9GCU2vjRsLtALryvZt8FngBc3NidsyCJDg31IHnujr4_h5khQA7fN8bvggzkZ-xRtyZRah7KFtGUCnYtDOjm1uU5jq-Uu8AMo4g2e1s9pU_J7R5zMIfd3ZUiKqbruSUzJ5kLWLo_CS_Jy_1scR767dqhSRH8rtyIx2UG0LswS0ww7SPL_59K-m3rj2KkyMOT7tHBJTTHmRRnM8aAMyhNH6YgmP-");'></div>
+</div>
+<div class="flex flex-1 flex-col gap-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<p class="truncate text-sm font-bold text-white">Updated Broker Commission</p>
+<span class="shrink-0 text-xs font-medium text-gray-500">02:15 PM</span>
+</div>
+<p class="truncate text-xs text-gray-400">Admin: Omar Z. • Broker: Urban Living</p>
+<div class="mt-1 flex items-center gap-2">
+<span class="inline-flex items-center rounded-md bg-purple-500/10 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-purple-400 ring-1 ring-inset ring-purple-500/20">
+                           Config
+                       </span>
+<span class="text-[10px] text-gray-500">Tier: Gold</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 z-20 w-full max-w-md bg-background-dark/95 backdrop-blur-xl border-t border-gray-800 pb-safe">
+<div class="flex items-center justify-around h-16">
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">grid_view</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-primary">
+<span class="material-symbols-outlined text-[24px] fill-current">receipt_long</span>
+<span class="text-[10px] font-medium">Logs</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">group</span>
+<span class="text-[10px] font-medium">Users</span>
+</button>
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</button>
+</div>
+<!-- Home Bar Indicator for iOS -->
+<div class="h-1 w-full flex justify-center pb-2">
+<div class="h-1 w-32 bg-white/20 rounded-full"></div>
+</div>
+</nav>
+</div>
+</body></html>

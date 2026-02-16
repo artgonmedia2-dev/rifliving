@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Support &amp; Help Center</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1c232e", 
+                        "text-main-light": "#111318",
+                        "text-main-dark": "#ffffff",
+                        "text-sec-light": "#616f89",
+                        "text-sec-dark": "#9ca3af",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Smooth scrolling for nice feeling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="light bg-background-light dark:bg-background-dark text-text-main-light dark:text-text-main-dark font-display antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-xl">
+<!-- TopAppBar -->
+<div class="flex items-center bg-surface-light dark:bg-surface-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-gray-100 dark:border-gray-800">
+<div class="text-text-main-light dark:text-text-main-dark flex size-12 shrink-0 items-center justify-start cursor-pointer hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-text-main-light dark:text-text-main-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Support &amp; Help</h2>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto">
+<!-- HeadlineText -->
+<div class="bg-surface-light dark:bg-surface-dark pb-2">
+<h2 class="text-text-main-light dark:text-text-main-dark tracking-tight text-[26px] font-bold leading-tight px-4 text-left pt-6 pb-2">
+                    Hello! <br/>How can we help you today?
+                </h2>
+</div>
+<!-- SearchBar -->
+<div class="bg-surface-light dark:bg-surface-dark px-4 py-4 pb-6">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 shadow-sm">
+<div class="text-text-sec-light dark:text-text-sec-dark flex border-none bg-[#f0f2f4] dark:bg-[#2A3441] items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-text-main-light dark:text-text-main-dark focus:outline-0 focus:ring-0 border-none bg-[#f0f2f4] dark:bg-[#2A3441] focus:border-none h-full placeholder:text-text-sec-light dark:placeholder:text-text-sec-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search for articles, guides..." value=""/>
+</div>
+</label>
+</div>
+<!-- Categories Section -->
+<div class="mt-2">
+<!-- SectionHeader -->
+<div class="bg-transparent px-4 pb-2 pt-6 flex justify-between items-end">
+<h3 class="text-text-main-light dark:text-text-main-dark text-lg font-bold leading-tight tracking-tight">Help Categories</h3>
+<span class="text-primary text-sm font-semibold cursor-pointer">View all</span>
+</div>
+<!-- TextGrid -->
+<div class="grid grid-cols-2 gap-3 p-4 pt-2">
+<!-- Item 1 -->
+<div class="flex flex-col gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-surface-light dark:bg-surface-dark p-4 items-start shadow-sm hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<h2 class="text-text-main-light dark:text-text-main-dark text-base font-bold leading-tight">Using the App</h2>
+</div>
+<!-- Item 2 -->
+<div class="flex flex-col gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-surface-light dark:bg-surface-dark p-4 items-start shadow-sm hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h2 class="text-text-main-light dark:text-text-main-dark text-base font-bold leading-tight">Payments &amp; Billing</h2>
+</div>
+<!-- Item 3 -->
+<div class="flex flex-col gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-surface-light dark:bg-surface-dark p-4 items-start shadow-sm hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<h2 class="text-text-main-light dark:text-text-main-dark text-base font-bold leading-tight">Visit Scheduling</h2>
+</div>
+<!-- Item 4 -->
+<div class="flex flex-col gap-3 rounded-xl border border-gray-200 dark:border-gray-700 bg-surface-light dark:bg-surface-dark p-4 items-start shadow-sm hover:border-primary/50 transition-colors cursor-pointer group">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">security</span>
+</div>
+<h2 class="text-text-main-light dark:text-text-main-dark text-base font-bold leading-tight">Account Security</h2>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="mt-2 mb-4">
+<h3 class="text-text-main-light dark:text-text-main-dark text-lg font-bold leading-tight tracking-tight px-4 pb-3 pt-4">Frequently Asked Questions</h3>
+<div class="flex flex-col px-4 gap-3">
+<!-- FAQ Item 1 -->
+<div class="rounded-xl bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm">
+<div class="p-4 flex justify-between items-center cursor-pointer">
+<span class="text-text-main-light dark:text-text-main-dark font-semibold text-sm">How do I schedule a visit in Nador?</span>
+<span class="material-symbols-outlined text-text-sec-light dark:text-text-sec-dark">expand_more</span>
+</div>
+</div>
+<!-- FAQ Item 2 (Expanded Look) -->
+<div class="rounded-xl bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm">
+<div class="p-4 flex justify-between items-center cursor-pointer border-b border-gray-100 dark:border-gray-800">
+<span class="text-text-main-light dark:text-text-main-dark font-semibold text-sm">Can I refund a subscription payment?</span>
+<span class="material-symbols-outlined text-primary transform rotate-180">expand_less</span>
+</div>
+<div class="p-4 pt-3 bg-gray-50 dark:bg-white/5">
+<p class="text-text-sec-light dark:text-text-sec-dark text-sm leading-relaxed">
+                                Yes, subscription refunds are available within the first 7 days of purchase. Go to 'Billing' in your settings to request one.
+                            </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="rounded-xl bg-surface-light dark:bg-surface-dark border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm">
+<div class="p-4 flex justify-between items-center cursor-pointer">
+<span class="text-text-main-light dark:text-text-main-dark font-semibold text-sm">How to verify my broker account?</span>
+<span class="material-symbols-outlined text-text-sec-light dark:text-text-sec-dark">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Section -->
+<div class="mt-4 pb-12 bg-surface-light dark:bg-surface-dark rounded-t-[32px] shadow-[0_-4px_20px_rgba(0,0,0,0.02)]">
+<div class="w-12 h-1 bg-gray-200 dark:bg-gray-700 rounded-full mx-auto mt-4 mb-2"></div>
+<h3 class="text-text-main-light dark:text-text-main-dark text-lg font-bold leading-tight tracking-tight px-6 pt-4 pb-2 text-center">Still need help?</h3>
+<p class="text-text-sec-light dark:text-text-sec-dark text-sm text-center px-6 mb-6">Our support team is available 24/7 to assist you with any issues.</p>
+<div class="px-6 flex flex-col gap-3">
+<!-- Primary Action -->
+<button class="flex w-full items-center justify-center gap-2 rounded-xl h-12 bg-primary px-6 text-white text-base font-bold shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+                        Start Live Chat
+                    </button>
+<!-- Secondary Action (WhatsApp) -->
+<button class="flex w-full items-center justify-center gap-2 rounded-xl h-12 bg-green-500/10 dark:bg-green-500/20 text-green-700 dark:text-green-400 border border-green-500/20 dark:border-green-500/30 px-6 text-base font-bold hover:bg-green-500/20 transition-all active:scale-[0.98]">
+<!-- Using material symbol as generic chat icon for Whatsapp context -->
+<span class="material-symbols-outlined text-[20px]">forum</span>
+                        WhatsApp Us
+                    </button>
+<!-- Tertiary Action -->
+<button class="flex w-full items-center justify-center gap-2 rounded-xl h-12 bg-transparent text-text-sec-light dark:text-text-sec-dark px-6 text-sm font-semibold hover:text-text-main-light dark:hover:text-text-main-dark transition-colors">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+                        Send an Email
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</body></html>

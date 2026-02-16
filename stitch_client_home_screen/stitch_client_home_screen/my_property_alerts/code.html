@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Property Alerts</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "card-light": "#ffffff",
+                        "card-dark": "#1A2230",
+                        "text-main": "#111318",
+                        "text-sub": "#616f89",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', "Noto Sans", sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-gray-100 antialiased min-h-screen">
+<div class="relative flex flex-col h-full min-h-screen w-full max-w-md mx-auto bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800 transition-colors duration-300">
+<div class="flex items-center justify-between px-4 py-3">
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-text-main dark:text-white group">
+<span class="material-symbols-outlined group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold text-text-main dark:text-white tracking-tight">My Alerts</h1>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors text-primary">
+<span class="material-symbols-outlined filled">add_circle</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6 space-y-6">
+<!-- Primary Action -->
+<button class="w-full group relative flex items-center justify-center gap-3 bg-primary hover:bg-blue-600 active:scale-[0.98] text-white p-4 rounded-xl shadow-lg shadow-blue-500/20 transition-all duration-200 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"></div>
+<span class="material-symbols-outlined">add_location_alt</span>
+<span class="font-bold text-base">Create New Alert</span>
+</button>
+<!-- Alerts List -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between px-1">
+<h2 class="text-sm font-bold uppercase tracking-wider text-text-sub dark:text-gray-400">Active Alerts</h2>
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-full">3 Active</span>
+</div>
+<!-- Alert Card 1: Daily -->
+<article class="group bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow duration-200">
+<div class="flex gap-4">
+<!-- Map Thumbnail -->
+<div class="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
+<div class="w-full h-full bg-cover bg-center opacity-80" data-alt="Map view of Selouane area showing streets and plots" data-location="Selouane" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCb7yp3U0vW6R2ePX5q2OEM5qeDRWCDVXEGa4vbUAABC2rV8B5Fw1OFb2M34Nmp0J7sWCDre3yfMCALBLqpRcFLqiJBdB6gueKQXyQskR7ikvTaaegk6MCUaekNN7KKMDlsJK5kxp1NMP7HrckKKiKAG9VRL-WexLh_inQ6Q0Hbay8Mc_3ZMlZZBYKHDIgB2dqzcE4sOc-2PPT3t9gvy5P5WwlUD9kerZtKEDAo8YWm7Tcgvp1TnpUQG_ZquumrnmB1UoBs0ulkLRhQ');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-1 left-1 bg-white/90 dark:bg-black/80 px-1.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider text-black dark:text-white shadow-sm">
+                                Map
+                            </div>
+</div>
+<!-- Content -->
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex justify-between items-start gap-2">
+<div>
+<h3 class="font-bold text-text-main dark:text-white leading-tight truncate pr-2">Budget Villas</h3>
+<p class="text-xs text-text-sub dark:text-gray-400 truncate mt-0.5">Selouane • &lt; 2M MAD</p>
+</div>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-end justify-between mt-3">
+<!-- Frequency Badge -->
+<div class="flex items-center gap-1.5 bg-background-light dark:bg-background-dark px-2 py-1 rounded-lg border border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined text-[16px] text-orange-500 filled">notifications_active</span>
+<span class="text-[11px] font-semibold text-text-main dark:text-gray-200">Daily</span>
+</div>
+<!-- Edit Button -->
+<button aria-label="Edit alert" class="p-1.5 rounded-lg text-text-sub dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Detailed Filters as chips -->
+<div class="mt-3 flex flex-wrap gap-2 pt-3 border-t border-dashed border-gray-100 dark:border-gray-700">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                            3 Beds
+                        </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                            2 Baths
+                        </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                            Villa
+                        </span>
+</div>
+</article>
+<!-- Alert Card 2: Instant -->
+<article class="group bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 hover:shadow-md transition-shadow duration-200">
+<div class="flex gap-4">
+<div class="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800">
+<div class="w-full h-full bg-cover bg-center" data-alt="Abstract map pattern representing Centre Ville district" data-location="Centre Ville" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAfoNFLV6-ERUdK47I2082dO6Xtj2nNgfphPPLvB1f4it8IExijUnnTgkqQ7_s0x88WZFTsGtxyB2ApBb4jrkfguKwxb8BFZsWO8g7odc_LzblN1eApP4gJ-HK5PtN9IhcgtgAJutl76JvRk_tN9q4kB9t7ECMApUj8qGHfa9gZUbP3jQTlmiRHrYg9xZ7mFxTH5o3RR0qERos4d9DsE5e8Yg_O9FBCK2JZgJnDN-tAJpa2cOBLylJhcGiOF4dyBnRNfyvz8P61-jvk');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex justify-between items-start gap-2">
+<div>
+<h3 class="font-bold text-text-main dark:text-white leading-tight truncate pr-2">Centre Ville Apts</h3>
+<p class="text-xs text-text-sub dark:text-gray-400 truncate mt-0.5">Nador • Rent</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-end justify-between mt-3">
+<div class="flex items-center gap-1.5 bg-background-light dark:bg-background-dark px-2 py-1 rounded-lg border border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined text-[16px] text-red-500 filled">bolt</span>
+<span class="text-[11px] font-semibold text-text-main dark:text-gray-200">Instant</span>
+</div>
+<button class="p-1.5 rounded-lg text-text-sub dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+<div class="mt-3 flex flex-wrap gap-2 pt-3 border-t border-dashed border-gray-100 dark:border-gray-700">
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                            Furnished
+                        </span>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium bg-gray-50 dark:bg-gray-800 text-gray-600 dark:text-gray-300">
+                            Balcony
+                        </span>
+</div>
+</article>
+<!-- Alert Card 3: Paused -->
+<article class="group bg-card-light dark:bg-card-dark rounded-2xl p-4 shadow-sm border border-gray-100 dark:border-gray-800 opacity-75 hover:opacity-100 transition-opacity duration-200">
+<div class="flex gap-4">
+<div class="relative shrink-0 w-20 h-20 rounded-xl overflow-hidden bg-gray-100 dark:bg-gray-800 grayscale">
+<div class="w-full h-full bg-cover bg-center" data-alt="Satellite view of Airport Area land plots" data-location="Airport Area" style="background-image: url('https://placeholder.pics/svg/300');">
+</div>
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div class="flex justify-between items-start gap-2">
+<div>
+<h3 class="font-bold text-text-main dark:text-white leading-tight truncate pr-2">Airport Land</h3>
+<p class="text-xs text-text-sub dark:text-gray-400 truncate mt-0.5">Commercial • &gt; 500m²</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-gray-200 peer-focus:outline-none rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-end justify-between mt-3">
+<div class="flex items-center gap-1.5 bg-background-light dark:bg-background-dark px-2 py-1 rounded-lg border border-gray-100 dark:border-gray-700">
+<span class="material-symbols-outlined text-[16px] text-gray-400">calendar_today</span>
+<span class="text-[11px] font-semibold text-text-sub dark:text-gray-400">Weekly</span>
+</div>
+<div class="flex gap-1">
+<button class="p-1.5 rounded-lg text-text-sub dark:text-gray-400 hover:bg-red-50 dark:hover:bg-red-900/20 hover:text-red-500 transition-colors" title="Delete">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+<button class="p-1.5 rounded-lg text-text-sub dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State Illustration (Hidden, but ready for logic) -->
+<!-- 
+            <div class="hidden flex-col items-center justify-center py-12 text-center opacity-60">
+                <div class="w-24 h-24 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center mb-4">
+                    <span class="material-symbols-outlined text-4xl text-gray-400">search_off</span>
+                </div>
+                <p class="text-base font-bold text-text-main dark:text-white">No alerts yet</p>
+                <p class="text-sm text-text-sub max-w-[200px] mt-1">Create an alert to get notified when properties hit the market.</p>
+            </div> 
+            -->
+</main>
+<!-- Bottom Safe Area Spacer -->
+<div class="h-6 w-full bg-background-light dark:bg-background-dark"></div>
+</div>
+<!-- Mobile Navigation Mockup (Optional context) -->
+<div class="fixed bottom-0 left-0 right-0 z-40 max-w-md mx-auto pointer-events-none">
+<!-- This represents the tab bar area usually found on iOS apps -->
+<div class="h-1 bg-gradient-to-t from-black/5 to-transparent"></div>
+</div>
+</body></html>

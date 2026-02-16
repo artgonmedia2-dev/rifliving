@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>App Maintenance Screen</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white overflow-x-hidden min-h-screen flex flex-col items-center justify-center">
+<div class="relative flex w-full max-w-md mx-auto flex-col min-h-screen bg-background-light dark:bg-background-dark group/design-root overflow-hidden justify-between">
+<!-- Header / Logo Area -->
+<div class="w-full flex justify-center items-center py-6 pt-12">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">apartment</span>
+</div>
+<span class="text-lg font-bold tracking-tight text-[#111318] dark:text-white">Nador Immo</span>
+</div>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col items-center justify-center w-full px-4">
+<!-- Illustration Container -->
+<div class="@container w-full max-w-[320px] mx-auto mb-6 relative">
+<!-- Glow Effect -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-primary/20 rounded-full blur-[60px] pointer-events-none"></div>
+<div class="@[480px]:px-4 @[480px]:py-3 relative z-10">
+<div class="w-full bg-center bg-no-repeat bg-contain flex flex-col justify-end overflow-hidden aspect-[4/3]" data-alt="Modern house under construction illustration with blue accents" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQCPzhqlDcQJTxg0k5I2Z9pCN-eWqWFgQ3pQzO7LcNcqIJNTNXCZcBQv5GinmA31xZ9H0rKq6pLKcuPT5KhZzPz-aIUhxuYDY4hoi0uT-QWpSjrS5dt4r1HDasly7wsdKGPSUmaDen4LMA6XGApesKyNsoEO61SD1SwkZfoE8CWQ4tu_EKQBCdeW_y30L4RM-NcAmCbAOEl4KVOkS8aTfWfAVzQ0EazTcP79ilmAYblaAAPnRm8O4g5y4FBGVimAADgUQbA1_SFg2O");'>
+</div>
+</div>
+</div>
+<!-- Text Content -->
+<div class="w-full text-center mb-8">
+<h1 class="text-[#111318] dark:text-white tracking-tight text-[32px] font-extrabold leading-tight px-4 pb-4">
+                    Amélioration en cours
+                </h1>
+<p class="text-[#637588] dark:text-[#9ca3af] text-base font-normal leading-relaxed px-6">
+                    Nous effectuons actuellement une maintenance pour mieux servir le marché immobilier de Nador. Merci de votre patience.
+                </p>
+</div>
+<!-- Timer Module -->
+<div class="w-full max-w-xs mb-8">
+<div class="flex justify-center mb-3">
+<span class="text-sm font-medium text-primary uppercase tracking-wider">Retour estimé</span>
+</div>
+<div class="flex gap-3 justify-center">
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-[#1C2533] border border-[#dce0e5] dark:border-[#283245] shadow-sm">
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight tracking-tight">02</p>
+</div>
+<p class="text-[#637588] dark:text-[#9ca3af] text-xs font-medium uppercase">Heures</p>
+</div>
+<div class="flex flex-col items-center justify-start pt-4">
+<span class="text-[#111318] dark:text-white font-bold text-xl">:</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-[#1C2533] border border-[#dce0e5] dark:border-[#283245] shadow-sm">
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight tracking-tight">45</p>
+</div>
+<p class="text-[#637588] dark:text-[#9ca3af] text-xs font-medium uppercase">Minutes</p>
+</div>
+<div class="flex flex-col items-center justify-start pt-4">
+<span class="text-[#111318] dark:text-white font-bold text-xl">:</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-[#1C2533] border border-[#dce0e5] dark:border-[#283245] shadow-sm">
+<p class="text-primary text-2xl font-bold leading-tight tracking-tight">30</p>
+</div>
+<p class="text-[#637588] dark:text-[#9ca3af] text-xs font-medium uppercase">Secondes</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="w-full px-4 pb-8 pt-4">
+<button class="flex w-full items-center justify-center gap-3 rounded-xl bg-primary px-4 py-4 transition-all hover:bg-blue-600 active:scale-[0.98]">
+<span class="material-symbols-outlined text-white text-xl">chat</span>
+<span class="text-white text-base font-bold leading-none">Contacter le support (WhatsApp)</span>
+</button>
+<div class="mt-6 flex justify-center gap-6">
+<a class="flex items-center gap-2 text-sm font-medium text-[#637588] dark:text-[#9ca3af] hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">language</span>
+<span>Site Web</span>
+</a>
+<a class="flex items-center gap-2 text-sm font-medium text-[#637588] dark:text-[#9ca3af] hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span>FAQ</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

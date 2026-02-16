@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Leads Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1c2433",
+                        "whatsapp": "#25D366",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-gray-100 flex flex-col h-screen overflow-hidden">
+<!-- Top Navigation -->
+<header class="bg-white dark:bg-surface-dark px-4 py-3 shadow-sm z-10 flex-shrink-0">
+<div class="flex items-center justify-between">
+<button class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700/50 text-[#111318] dark:text-white transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight">Leads Inbox</h1>
+<button class="p-2 -mr-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700/50 text-[#111318] dark:text-white transition-colors relative">
+<span class="material-symbols-outlined">filter_list</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-primary rounded-full border-2 border-white dark:border-surface-dark"></span>
+</button>
+</div>
+</header>
+<!-- Filter Tabs -->
+<div class="bg-white dark:bg-surface-dark px-4 pb-2 border-b border-gray-200 dark:border-gray-800 flex-shrink-0">
+<div class="flex gap-6 overflow-x-auto no-scrollbar">
+<button class="flex flex-col items-center border-b-[3px] border-primary text-primary pb-2 min-w-[max-content]">
+<span class="text-sm font-bold">Unread (3)</span>
+</button>
+<button class="flex flex-col items-center border-b-[3px] border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 pb-2 min-w-[max-content]">
+<span class="text-sm font-bold">All Leads</span>
+</button>
+<button class="flex flex-col items-center border-b-[3px] border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 pb-2 min-w-[max-content]">
+<span class="text-sm font-bold">High Budget</span>
+</button>
+<button class="flex flex-col items-center border-b-[3px] border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 pb-2 min-w-[max-content]">
+<span class="text-sm font-bold">Rentals</span>
+</button>
+</div>
+</div>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-4 py-4 space-y-6">
+<!-- Section: New Opportunities -->
+<section>
+<div class="flex items-center justify-between mb-3">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold">Fresh Opportunities</h3>
+<span class="text-xs font-medium text-primary bg-primary/10 px-2 py-1 rounded-full">3 New</span>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Card 1: High Priority -->
+<article class="bg-white dark:bg-surface-dark rounded-xl p-4 shadow-sm border-l-4 border-primary relative overflow-hidden group">
+<!-- Header -->
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-primary font-bold text-lg">
+                                AB
+                            </div>
+<div>
+<h4 class="font-bold text-[#111318] dark:text-white leading-tight">Ahmed Benali</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">2 mins ago</p>
+</div>
+</div>
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wide shadow-sm shadow-primary/30 animate-pulse">New</span>
+</div>
+<!-- Content Body -->
+<div class="flex gap-3 mb-4 bg-gray-50 dark:bg-gray-800/50 p-2 rounded-lg">
+<div class="w-20 h-20 flex-shrink-0 bg-gray-200 dark:bg-gray-700 rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Modern white villa exterior with blue sky" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF0e_u-b6AF6ugSScUvCkBw7XsKwC9RUiEe1vvwNqop6EQ7vUP92fw9O5mllRhb4jAKYnXkSh3N_C8-gt1D8kEdrz1NbMtmTRjmenLEmzmR0Zc_U72Q_R--ytfDukRAwNBoHLtiq7K-DKfkrfiaqg6wqqwL38mC_5XYKjb0rNgLmrqudltv7v5C0OG8pByhp0rdzrr5N4w9uSM22hNrgGvqdrMXcnDPTANTPNfMPEf_WbMQq-eXTZxKCpL8zq2syfMTRTvc2J9Fqkz');"></div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-xs text-gray-400">location_on</span>
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Hay Al Matar</span>
+</div>
+<h5 class="text-sm font-bold text-[#111318] dark:text-white line-clamp-1">Luxury Villa with Pool</h5>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Looking to <span class="text-primary font-bold">Buy</span> • Budget: <span class="text-[#111318] dark:text-gray-200 font-bold">2.5M MAD</span></p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="grid grid-cols-3 gap-2">
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg bg-primary text-white text-sm font-bold shadow-sm shadow-blue-500/30 hover:bg-blue-700 transition-colors">
+<span class="material-symbols-outlined text-[18px] icon-filled">call</span>
+<span>Call</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-whatsapp/50 text-whatsapp bg-whatsapp/5 hover:bg-whatsapp/10 transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+<span>Chat</span>
+</button>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-white dark:bg-surface-dark rounded-xl p-4 shadow-sm border-l-4 border-primary relative overflow-hidden">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 font-bold text-lg">
+                                SK
+                            </div>
+<div>
+<h4 class="font-bold text-[#111318] dark:text-white leading-tight">Sarah Kabbaj</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">45 mins ago</p>
+</div>
+</div>
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wide shadow-sm shadow-primary/30">New</span>
+</div>
+<div class="flex gap-3 mb-4 bg-gray-50 dark:bg-gray-800/50 p-2 rounded-lg">
+<div class="w-20 h-20 flex-shrink-0 bg-gray-200 dark:bg-gray-700 rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Interior of a modern apartment living room" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqM5QnhRcILnOJqRqzcS172fWk-GLXWr3c8c0H0GK3k6qziYxcbonTzkrirfh_rLY78ygc6sykSehQLzSIxdm9aZ_rBgDb9dgFzB2_BrUgv5hdhaMxrSIJKpQiZXuFUQiLfm83mFuEbviP6-FM2BP9UIpgfOVr0_DM0ey8uNCELqWEovR1pTDqgj80vfBBfIhhAAVgCpIfXox7sfMAcMtDiwe4bgfDXRrMo_mgrq2cfUpuXE0240uPVOsl7o9P1JMepBVc2yV1YIml');"></div>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-xs text-gray-400">location_on</span>
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase">Nador Center</span>
+</div>
+<h5 class="text-sm font-bold text-[#111318] dark:text-white line-clamp-1">2 Bedroom Apartment</h5>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Looking to <span class="text-purple-600 font-bold">Rent</span> • Budget: <span class="text-[#111318] dark:text-gray-200 font-bold">5,000 MAD</span></p>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg bg-primary text-white text-sm font-bold shadow-sm shadow-blue-500/30 hover:bg-blue-700 transition-colors">
+<span class="material-symbols-outlined text-[18px] icon-filled">call</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-whatsapp/50 text-whatsapp bg-whatsapp/5 hover:bg-whatsapp/10 transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+<button class="flex items-center justify-center gap-2 h-10 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- Section: Yesterday / Older -->
+<section>
+<div class="flex items-center justify-between mb-3 mt-2">
+<h3 class="text-gray-500 dark:text-gray-400 text-sm font-bold uppercase tracking-wider">Yesterday</h3>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Card 3: Read / Processed -->
+<article class="bg-white dark:bg-surface-dark rounded-xl p-4 shadow-sm border border-transparent dark:border-gray-800 opacity-90">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-600 dark:text-gray-300 font-bold text-lg">
+                                YT
+                            </div>
+<div>
+<h4 class="font-bold text-[#111318] dark:text-white leading-tight">Youssef Tazi</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Yesterday, 4:20 PM</p>
+</div>
+</div>
+<!-- No Badge for read items -->
+</div>
+<div class="flex gap-3 mb-4">
+<div class="w-16 h-16 flex-shrink-0 bg-gray-200 dark:bg-gray-700 rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center opacity-80 grayscale" data-alt="Empty commercial shop front" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAff1J1G8B3PyCYOrlBQuEp7oO9_kVyuCKZo2askgHATMblrnhjY9g4OJwiO8I__pjj-sQnXp66RfpdTgGKf1DPiSsqUL4agguq2srDHh-ZhlhGObleKNM2Pku2eoFwWKnsPgb5p26-vw3-v0CnZIhOzSiZoLr434V_80vFr7cAXCCrxP5MgulPcQjY4LZDKkaGaliR4FDjyt7h71iS_jX-16OoI4mfVcefGOW97PbzilzRFxwnBalRvM_FWtT-1o9fj_IV6Tcevszr');"></div>
+</div>
+<div class="flex flex-col justify-center">
+<h5 class="text-sm font-bold text-[#111318] dark:text-white line-clamp-1">Commercial Shop</h5>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Looking to <span class="text-primary font-bold">Buy</span> • Budget: <span class="text-[#111318] dark:text-gray-200 font-bold">800k MAD</span></p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 h-9 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 text-xs font-bold hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">call</span> Call Back
+                        </button>
+<button class="flex-1 h-9 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 text-xs font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">history</span> History
+                        </button>
+</div>
+</article>
+<!-- Card 4: Read -->
+<article class="bg-white dark:bg-surface-dark rounded-xl p-4 shadow-sm border border-transparent dark:border-gray-800 opacity-90">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-700 font-bold text-lg">
+                                ML
+                            </div>
+<div>
+<h4 class="font-bold text-[#111318] dark:text-white leading-tight">Mouna Lahlou</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Yesterday, 10:00 AM</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3 mb-4">
+<div class="w-16 h-16 flex-shrink-0 bg-gray-200 dark:bg-gray-700 rounded-lg overflow-hidden relative">
+<div class="absolute inset-0 bg-cover bg-center opacity-80 grayscale" data-alt="Empty land plot with grass" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAwAD5rcZGo50NsRBWXh7PS2MJBPQRAL5R0knyIK7BQWOQaS63RqjEonTk-Cqb_Ld2fmXo-qfsx6xwhQ4Zu0TdUiMWBPXCUVFNNKfGPqcvxxIDOrxlQlyqBV0Q0wQgpAhktaoJPRSNRYIp9LFuxzX_Ea3rfe755mk3qTPmcd6MdRNN-7e_vxXNg_88YXJmiygVkADakOt0xWrxXCFlmuYS8UPtC3WWNdnkRb8Xqzx9ev_opqQ37bq0rBa6zBnwnIc_YI_EelVeAEJwt');"></div>
+</div>
+<div class="flex flex-col justify-center">
+<h5 class="text-sm font-bold text-[#111318] dark:text-white line-clamp-1">Land for Development</h5>
+<p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Looking to <span class="text-primary font-bold">Buy</span> • Budget: <span class="text-[#111318] dark:text-gray-200 font-bold">1.2M MAD</span></p>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 h-9 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 text-xs font-bold hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">call</span> Call Back
+                        </button>
+<button class="flex-1 h-9 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 text-xs font-bold hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[16px]">history</span> History
+                        </button>
+</div>
+</article>
+</div>
+<!-- Spacer for bottom nav -->
+<div class="h-24"></div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-white dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 fixed bottom-0 w-full z-20 pb-safe">
+<div class="flex justify-around items-center h-16 px-2">
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 gap-1 group" href="#">
+<span class="material-symbols-outlined text-[24px] group-hover:-translate-y-0.5 transition-transform">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-primary gap-1 relative" href="#">
+<div class="absolute top-2 right-6 w-2 h-2 bg-red-500 rounded-full ring-2 ring-white dark:ring-surface-dark"></div>
+<span class="material-symbols-outlined text-[24px] icon-filled">inbox</span>
+<span class="text-[10px] font-bold">Leads</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 gap-1 group" href="#">
+<span class="material-symbols-outlined text-[24px] group-hover:-translate-y-0.5 transition-transform">apartment</span>
+<span class="text-[10px] font-medium">Properties</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 gap-1 group" href="#">
+<span class="material-symbols-outlined text-[24px] group-hover:-translate-y-0.5 transition-transform">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+<!-- Safe area padding for iPhone home indicator -->
+<div class="h-4 bg-white dark:bg-surface-dark w-full"></div>
+</nav>
+</body></html>

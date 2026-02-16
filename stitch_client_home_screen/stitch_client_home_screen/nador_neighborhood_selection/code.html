@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nador Neighborhood Selection</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>/* Custom Checkbox SVG for Tailwind form plugin override if needed, 
+           though we use the example's approach of background-image */
+.checkbox-custom:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuAW9SUqdc5y5QDytQuvKuCMm1Gv_Rw8A8PUwDcUxKAqMlNa-1fgCw_qRpzmLd4nQGpSIrMGaf2rRxEXxftGfkOJeeTj0FtLepEpAg9YRhI5QomS5lRu6wQgcn4rWVFdhQI-j9k-C7DYVYeNeZTZZko3Mtf1NWn4KeQIwLgAegCwoycVTa0_o_z72RC2UcfA9ehzhBPSSO4bLfff1-6OvhKPO1H_eYEqtXHvJykBU_L3_KqhV4mVXrGJODXcw0CfA6qLTWQpiXbCegGw)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white overflow-x-hidden flex flex-col min-h-screen">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between p-4 pb-3">
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-slate-900 dark:text-white">Select Location</h2>
+<button class="flex items-center justify-end focus:outline-none group">
+<span class="text-slate-500 dark:text-slate-400 group-hover:text-primary text-base font-bold leading-normal tracking-[0.015em] transition-colors">Reset</span>
+</button>
+</div>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 w-full flex flex-col pb-24">
+<!-- Search Bar -->
+<div class="bg-white dark:bg-slate-900 px-4 pt-2 pb-4 border-b border-slate-100 dark:border-slate-800">
+<label class="flex flex-col w-full">
+<div class="flex w-full items-stretch rounded-xl h-12 bg-slate-100 dark:bg-slate-800 overflow-hidden focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+<div class="flex items-center justify-center pl-4 pr-2 text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined text-[24px]">search</span>
+</div>
+<input class="flex w-full min-w-0 flex-1 resize-none bg-transparent border-none text-slate-900 dark:text-white placeholder:text-slate-500 dark:placeholder:text-slate-500 focus:ring-0 text-base font-medium leading-normal h-full" placeholder="Search Nador districts..." value=""/>
+</div>
+</label>
+</div>
+<!-- Content Area -->
+<div class="mt-4 flex-1">
+<!-- Select All Control -->
+<div class="bg-white dark:bg-slate-900 px-4 py-1 mb-2 shadow-sm border-y border-slate-100 dark:border-slate-800">
+<label class="flex items-center gap-4 py-3 cursor-pointer group">
+<div class="shrink-0 flex items-center justify-center">
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Select All</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Select all available neighborhoods</p>
+</div>
+</label>
+</div>
+<!-- List Header -->
+<div class="px-4 py-3 flex items-center justify-between">
+<h3 class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Neighborhoods</h3>
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500">SORT BY POPULARITY</span>
+</div>
+<!-- Neighborhood List -->
+<div class="bg-white dark:bg-slate-900 shadow-sm border-y border-slate-100 dark:border-slate-800 divide-y divide-slate-100 dark:divide-slate-800">
+<!-- Item 1 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Hay Al Matar</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">142 properties</span>
+</div>
+<input checked="" class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 2 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Nador Jadid</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">89 properties</span>
+</div>
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 3 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Laarasi</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">56 properties</span>
+</div>
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 4 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Sidi Moussa</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">34 properties</span>
+</div>
+<input checked="" class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 5 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Selouane</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">21 properties</span>
+</div>
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 6 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Oulad Mimoun</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">18 properties</span>
+</div>
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+<!-- Item 7 -->
+<label class="flex items-center justify-between gap-4 px-4 py-4 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white text-base font-semibold leading-normal">Al Aroui</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium">12 properties</span>
+</div>
+<input class="checkbox-custom h-6 w-6 rounded border-slate-300 dark:border-slate-600 border-2 bg-transparent text-primary checked:bg-primary checked:border-primary focus:ring-0 focus:ring-offset-0 focus:outline-none transition-all cursor-pointer" type="checkbox"/>
+</label>
+</div>
+<!-- Helpful text at bottom of list -->
+<div class="px-6 py-6 text-center">
+<p class="text-slate-400 dark:text-slate-600 text-sm">Can't find your neighborhood?<br/>Try searching or check the map view.</p>
+</div>
+</div>
+</main>
+<!-- Sticky Footer -->
+<footer class="fixed bottom-0 left-0 right-0 w-full bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 p-4 safe-area-pb">
+<div class="max-w-[480px] mx-auto w-full">
+<button class="w-full flex items-center justify-center overflow-hidden rounded-xl h-12 bg-primary hover:bg-blue-700 active:scale-[0.98] transition-all shadow-lg shadow-blue-500/25 text-white text-base font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Show 176 Properties</span>
+</button>
+</div>
+</footer>
+</body></html>

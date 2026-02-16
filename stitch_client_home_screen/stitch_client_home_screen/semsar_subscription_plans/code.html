@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Subscription Plans</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-[#111318] dark:text-white font-display overflow-x-hidden antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<div class="flex items-center px-4 py-4 justify-between sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md">
+<button class="text-[#111318] dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Choose Your Plan</h2>
+</div>
+<!-- Headline -->
+<div class="px-5 pt-2 pb-6">
+<h1 class="text-[#111318] dark:text-white tracking-tight text-[28px] font-extrabold leading-tight text-center">
+                Grow Your Reach in <span class="text-primary">Nador</span>
+</h1>
+<p class="text-[#637588] dark:text-[#9da6b9] text-center text-sm font-medium mt-2">
+                Unlock exclusive tools to close more deals faster.
+            </p>
+</div>
+<!-- Segmented Control (Billing Toggle) -->
+<div class="px-5 pb-6">
+<div class="flex h-12 w-full items-center justify-center rounded-lg bg-[#e2e4e9] dark:bg-[#1c212b] p-1 relative">
+<!-- Radio Inputs hidden but functional for semantics if needed -->
+<label class="group relative flex cursor-pointer h-full flex-1 items-center justify-center overflow-hidden rounded-[calc(0.5rem-4px)] transition-all">
+<input class="peer sr-only" name="billing" type="radio" value="monthly"/>
+<span class="z-10 text-sm font-semibold transition-colors text-[#637588] dark:text-[#9da6b9] group-has-[:checked]:text-[#111318] dark:group-has-[:checked]:text-white">Monthly</span>
+<span class="absolute inset-0 bg-transparent group-has-[:checked]:bg-white dark:group-has-[:checked]:bg-[#2d3648] shadow-sm opacity-0 group-has-[:checked]:opacity-100 transition-all duration-200 ease-out"></span>
+</label>
+<label class="group relative flex cursor-pointer h-full flex-1 items-center justify-center overflow-hidden rounded-[calc(0.5rem-4px)] transition-all">
+<input checked="" class="peer sr-only" name="billing" type="radio" value="annual"/>
+<span class="z-10 text-sm font-semibold transition-colors text-[#637588] dark:text-[#9da6b9] group-has-[:checked]:text-[#111318] dark:group-has-[:checked]:text-white flex items-center gap-1">
+                        Annual 
+                        <span class="bg-primary/10 text-primary dark:bg-primary dark:text-white text-[10px] px-1.5 py-0.5 rounded-full font-bold ml-1 tracking-wide">SAVE 20%</span>
+</span>
+<span class="absolute inset-0 bg-transparent group-has-[:checked]:bg-white dark:group-has-[:checked]:bg-[#2d3648] shadow-sm opacity-0 group-has-[:checked]:opacity-100 transition-all duration-200 ease-out"></span>
+</label>
+</div>
+</div>
+<!-- Pricing Cards -->
+<div class="flex-1 px-5 pb-24 flex flex-col gap-5">
+<!-- Starter Card -->
+<div class="group relative flex flex-col gap-4 rounded-xl border border-solid border-[#e2e4e9] dark:border-[#2d3648] bg-white dark:bg-[#161b26] p-6 transition-all hover:border-primary/50">
+<div class="flex flex-col gap-1">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Starter</h3>
+<p class="flex items-baseline gap-1 text-[#111318] dark:text-white">
+<span class="text-3xl font-black leading-tight tracking-tight">Free</span>
+<span class="text-[#637588] dark:text-[#9da6b9] text-sm font-medium">forever</span>
+</p>
+</div>
+<div class="h-px w-full bg-[#e2e4e9] dark:bg-[#2d3648]"></div>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-[#637588] dark:text-[#9da6b9] text-[20px]">check</span>
+<span>5 Leads/month</span>
+</div>
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-[#637588] dark:text-[#9da6b9] text-[20px]">check</span>
+<span>Basic Listing</span>
+</div>
+<div class="flex items-start gap-3 text-[#637588] dark:text-[#586275] text-sm font-medium line-through decoration-[#637588]/50">
+<span class="material-symbols-outlined text-[#e2e4e9] dark:text-[#2d3648] text-[20px]">close</span>
+<span>Verified Badge</span>
+</div>
+</div>
+</div>
+<!-- Pro Card -->
+<div class="relative flex flex-col gap-4 rounded-xl border-2 border-primary bg-white dark:bg-[#161b26] p-6 shadow-lg shadow-primary/10">
+<!-- Badge -->
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">
+                    Most Popular
+                </div>
+<div class="flex flex-col gap-1 mt-1">
+<div class="flex items-center justify-between">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Semsar Pro</h3>
+</div>
+<p class="flex items-baseline gap-1 text-[#111318] dark:text-white">
+<span class="text-3xl font-black leading-tight tracking-tight">$49</span>
+<span class="text-[#637588] dark:text-[#9da6b9] text-sm font-medium">/mo</span>
+</p>
+</div>
+<div class="h-px w-full bg-primary/20"></div>
+<div class="flex flex-col gap-3">
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">check_circle</span>
+<span>Unlimited Leads</span>
+</div>
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">verified</span>
+<span>Verified Badge</span>
+</div>
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">rocket_launch</span>
+<span>Top of Search Results</span>
+</div>
+<div class="flex items-start gap-3 text-[#111318] dark:text-white text-sm font-medium">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">support_agent</span>
+<span>Premium Support</span>
+</div>
+</div>
+</div>
+<!-- Disclaimer Text -->
+<p class="text-center text-xs text-[#637588] dark:text-[#586275] px-4">
+                Prices may vary based on your location. Cancel anytime from your account settings.
+            </p>
+</div>
+<!-- Sticky Footer Action -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto p-4 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark dark:to-transparent pt-8 pb-6 z-40">
+<button class="w-full h-14 bg-primary hover:bg-primary/90 active:scale-[0.98] transition-all rounded-xl flex items-center justify-center gap-2 shadow-lg shadow-primary/25">
+<span class="text-white text-base font-bold tracking-wide">Upgrade Now</span>
+<span class="material-symbols-outlined text-white text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</body></html>

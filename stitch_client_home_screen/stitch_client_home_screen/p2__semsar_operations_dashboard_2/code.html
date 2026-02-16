@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Operations Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-hidden max-w-md mx-auto bg-white dark:bg-[#111318] shadow-2xl">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-white/90 dark:bg-[#111318]/90 backdrop-blur-md px-4 py-3 border-b border-[#f0f2f4] dark:border-[#222]">
+<div class="flex items-center gap-3">
+<div class="relative group cursor-pointer">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-primary/20" data-alt="Portrait of a professional real estate broker smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjGgSrPnC1BMrXn8d3NzmvkBHSlot-tLHFWLKAD7RRc-mJ6ncao4qcm3-4XGo51ZDpQhZzmnNtW8Xum3Mn_bH6nTpGwQQJye1GMt5Ed6jZAJTwClaIRTFxfazhnIki7_J_XpElWuRZZ9AqDVHY9obWtPxfSR5e3--14_XI1-BX--o_wzb5zL5ZnWJU-eH0DkOIcIa5p48mx8Jh1f-AiCutPjdG7OApWL-XPNk0QDoZTWhBUyHNvPeVRaJ-qttpRmSX3pL0ucATN0g1");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-white dark:border-[#111318]"></div>
+</div>
+<div>
+<h2 class="text-sm font-medium text-[#616f89] dark:text-gray-400">Bonjour,</h2>
+<h1 class="text-base font-bold text-[#111318] dark:text-white leading-tight">Youssef El Mansouri</h1>
+</div>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full bg-background-light dark:bg-white/5 text-[#111318] dark:text-white hover:bg-primary/10 transition-colors relative">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full"></span>
+</button>
+</header>
+<!-- Main Content Scroll Area -->
+<main class="flex-1 overflow-y-auto pb-24"> <!-- pb-24 for bottom nav spacing -->
+<!-- Status Banner (ActionPanel) -->
+<div class="p-4">
+<div class="flex flex-col items-start gap-3 rounded-xl border border-orange-200 bg-orange-50 dark:bg-orange-900/20 dark:border-orange-800 p-4 shadow-sm">
+<div class="flex items-start gap-3 w-full">
+<div class="flex items-center justify-center size-10 rounded-full bg-orange-100 dark:bg-orange-800 text-orange-600 dark:text-orange-200 shrink-0">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div class="flex flex-col flex-1">
+<h3 class="text-[#111318] dark:text-white text-sm font-bold leading-tight mb-1">Profil en cours de validation</h3>
+<p class="text-[#616f89] dark:text-gray-300 text-xs font-medium leading-relaxed">Vos documents sont en cours d'examen. Certaines fonctionnalités restent limitées.</p>
+</div>
+</div>
+<div class="w-full flex justify-end">
+<a class="inline-flex items-center gap-1 text-xs font-bold text-orange-700 dark:text-orange-400 hover:underline" href="#">
+                            Voir le statut
+                            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="px-4 pb-2">
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl bg-primary/5 dark:bg-primary/10 p-4 border border-primary/10 dark:border-primary/20 text-center">
+<span class="material-symbols-outlined text-primary text-[24px] mb-1">groups</span>
+<p class="text-[#111318] dark:text-white text-2xl font-extrabold leading-tight tracking-tight">12</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-bold">Leads reçus</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl bg-primary text-white p-4 shadow-lg shadow-primary/30 text-center transform scale-105 border border-primary">
+<span class="material-symbols-outlined text-white text-[24px] mb-1">calendar_month</span>
+<p class="text-white text-2xl font-extrabold leading-tight tracking-tight">3</p>
+<p class="text-white/90 text-xs font-bold">Visites prévues</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-1 rounded-xl bg-background-light dark:bg-white/5 p-4 border border-[#dbdfe6] dark:border-gray-700 text-center">
+<span class="material-symbols-outlined text-[#616f89] dark:text-gray-400 text-[24px] mb-1">home_work</span>
+<p class="text-[#111318] dark:text-white text-2xl font-extrabold leading-tight tracking-tight">8</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-bold">Annonces</p>
+</div>
+</div>
+</div>
+<!-- Section Header -->
+<div class="flex items-center justify-between px-4 pt-6 pb-2">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold leading-tight">Demandes récentes</h3>
+<a class="text-primary text-sm font-bold" href="#">Tout voir</a>
+</div>
+<!-- Request Cards List -->
+<div class="flex flex-col gap-4 px-4">
+<!-- Card 1 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a2230] p-3 shadow-sm border border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="flex gap-3">
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg shrink-0 relative" data-alt="Exterior view of a modern villa in Nador with palm trees" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAqJ6k3g-mxTAhozo8vmy_4zCvym7JS3VXFQ3TJbJlUAfEftzvgkH8CSVnLQpFRfPRND7NBipy1WzXN2BkABCmLe2xr_N6N7W-mbnWPJloPBwiXUbeCAkijTgINf8oxLdb1ssJX9r8z4U2Fa8Xnv_ofMgLsEn-lTlB-FQx5RePE_7jxw1x-tLzbWFZHbtx9r5AcnQJFC9Q-p6To0rgVq_OQ0WiFZOVngOFcYGpcrme2H5FgaeQw7n1tpP0Ht1LOTDWcVxVRcqYSTJBO");'>
+<div class="absolute top-1 left-1 bg-white/90 dark:bg-black/60 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] font-bold text-[#111318] dark:text-white flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> 14:00
+                             </div>
+</div>
+<div class="flex flex-col justify-between flex-1 py-1">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="text-[#111318] dark:text-white text-base font-bold leading-tight">Mohamed Amine</h4>
+<span class="bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Demain</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium mt-1 truncate">Villa, Quartier Administratif</p>
+</div>
+<div class="flex items-center gap-1 text-[#616f89] dark:text-gray-500 text-xs mt-2">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+<span>Nador Centre</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-background-light dark:bg-white/5 text-[#111318] dark:text-white border border-[#dbdfe6] dark:border-gray-600 gap-2 text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">edit_calendar</span>
+                            Reprogrammer
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white gap-2 text-sm font-bold shadow-md shadow-blue-500/20">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                            Accepter
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a2230] p-3 shadow-sm border border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="flex gap-3">
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg shrink-0 relative" data-alt="Interior of a spacious modern apartment living room" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAebN4QtyH7ab5vwVotFtoPkVIJYA3LQ6whPVyATpySkxzHxxEcy88WjjTmsq1fy9ru47JTw9HVl-Vc5GBK-XQuoHT-wAI47RW-hVjBMtUdR9g_uOmbtDGQu3Guyo6SHnzk2BxVZnI6zrUkRZI5Ehl41TvhEkeZTevMkvTWHLid8kwDj7QtxBHI93_jqRS2HnZ2jhyFmKJAKtDCp0Ruyl2D6rmt4VRKuKCzitXdq6J4Slo9ZfW2xdygitAU7VGYYw2qjCvAHueK0YMb");'>
+<div class="absolute top-1 left-1 bg-white/90 dark:bg-black/60 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] font-bold text-[#111318] dark:text-white flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> 09:30
+                             </div>
+</div>
+<div class="flex flex-col justify-between flex-1 py-1">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="text-[#111318] dark:text-white text-base font-bold leading-tight">Karim Benali</h4>
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Auj.</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium mt-1 truncate">Appartement F4, Hay Al Matar</p>
+</div>
+<div class="flex items-center gap-1 text-[#616f89] dark:text-gray-500 text-xs mt-2">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+<span>Hay Al Matar</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-background-light dark:bg-white/5 text-[#111318] dark:text-white border border-[#dbdfe6] dark:border-gray-600 gap-2 text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">edit_calendar</span>
+                            Reprogrammer
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white gap-2 text-sm font-bold shadow-md shadow-blue-500/20">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                            Accepter
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a2230] p-3 shadow-sm border border-[#f0f2f4] dark:border-[#2a3441]">
+<div class="flex gap-3">
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg shrink-0 relative" data-alt="Modern commercial office space with glass walls" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0vk9KsOnv7Pi-whARL3FB_okzcoHAekoVPuS3YsVbIS6eHXST4j-vRHA9IXbIm5ma37SiQYRo1zBPy-c4KSb29TF38WfKicZY89Qphjjod8LwN13btu8DS5TBeLip6zyJSyhYz2tkpeRh5Wr8l9mhRYLMWFOlfgnd_KcneJkAj3rRrv3I7MErd1C8md1ucZNhMlwKg5Oho3-L7Wp0BjMYwboBC4bjco-iQOEDXXJ1if_XU1WYCyXdJvegRE_6YQmQYcMeWCC5cVFX");'>
+<div class="absolute top-1 left-1 bg-white/90 dark:bg-black/60 backdrop-blur-sm px-1.5 py-0.5 rounded text-[10px] font-bold text-[#111318] dark:text-white flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">schedule</span> 16:15
+                             </div>
+</div>
+<div class="flex flex-col justify-between flex-1 py-1">
+<div>
+<div class="flex justify-between items-start">
+<h4 class="text-[#111318] dark:text-white text-base font-bold leading-tight">Sarah Idrissi</h4>
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider">Sam.</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium mt-1 truncate">Local Commercial, Centre Ville</p>
+</div>
+<div class="flex items-center gap-1 text-[#616f89] dark:text-gray-500 text-xs mt-2">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+<span>Centre Ville</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 mt-1">
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-background-light dark:bg-white/5 text-[#111318] dark:text-white border border-[#dbdfe6] dark:border-gray-600 gap-2 text-sm font-bold">
+<span class="material-symbols-outlined text-[18px]">edit_calendar</span>
+                            Reprogrammer
+                        </button>
+<button class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary text-white gap-2 text-sm font-bold shadow-md shadow-blue-500/20">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                            Accepter
+                        </button>
+</div>
+</div>
+</div>
+<div class="h-6 w-full"></div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 z-50 flex w-full max-w-md bg-white dark:bg-[#111318] border-t border-[#f0f2f4] dark:border-[#222] pb-safe">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-3 text-primary" href="#">
+<span class="material-symbols-outlined filled text-[24px]">dashboard</span>
+<span class="text-[10px] font-bold">Accueil</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-3 text-[#616f89] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">real_estate_agent</span>
+<span class="text-[10px] font-medium">Annonces</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-3 text-[#616f89] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">calendar_month</span>
+<span class="text-[10px] font-medium">Agenda</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 py-3 text-[#616f89] dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</a>
+</nav>
+<!-- Safe area for iPhone home indicator -->
+<div class="h-6 w-full bg-white dark:bg-[#111318]"></div>
+</div>
+</body></html>

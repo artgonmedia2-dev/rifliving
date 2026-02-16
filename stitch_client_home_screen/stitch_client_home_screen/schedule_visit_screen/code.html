@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Schedule Visit - Real Estate App</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom scrollbar for calendar if needed */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 pb-2 border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-between">
+<button class="text-[#111318] dark:text-white flex size-12 shrink-0 items-center justify-start hover:opacity-70 transition-opacity">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Schedule Visit</h2>
+</div>
+</div>
+<!-- Property Context Card -->
+<div class="px-4 pt-6">
+<div class="flex items-stretch justify-between gap-4 rounded-xl bg-white dark:bg-zinc-800 p-3 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="w-24 h-24 bg-center bg-no-repeat bg-cover rounded-lg shrink-0" data-alt="Modern white villa exterior in Nador with blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDQoto5VFjH1o4CwK3uhmWr49_UIQlX1BkTEeSnTKNiRnxOK0eY2KtoHBdO4hURP_suCOtizM7N-5jsiFpM9GIwtKo_K4L1lUb3jImzJbcw1ZJ1zFQlJao35xMhFQrJ5h9KnVm1ugREqqDi72ZfWHNlcKL-a3qg50cex99qcsHNdscSD6T7Jxy6puGqDTrHykTFvAnKbLcpmypDTyRSa1lUvRIIAr6ziooxtUmW6mm8QwCNCXSQn7lLEZvmPapF27WhPNk4sQi_tRR0");'></div>
+<div class="flex flex-col justify-center flex-1 min-w-0 py-1">
+<div class="flex items-center gap-1 mb-1">
+<span class="material-symbols-outlined text-primary text-[16px]">location_on</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium truncate">Hay Al Matar, Nador</p>
+</div>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight truncate mb-1">Luxury Villa with Pool</p>
+<p class="text-primary text-sm font-bold leading-normal">2,500,000 MAD</p>
+</div>
+</div>
+</div>
+<!-- Date Selection -->
+<div class="px-4 pt-6">
+<h3 class="text-[#111318] dark:text-white tracking-tight text-xl font-bold leading-tight text-left pb-4">Select Date</h3>
+<div class="rounded-xl bg-white dark:bg-zinc-800 p-4 shadow-sm border border-gray-100 dark:border-gray-700">
+<div class="flex flex-col gap-2">
+<!-- Month Navigation -->
+<div class="flex items-center justify-between px-2 pb-2">
+<button class="hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined text-[#111318] dark:text-white text-[20px]">chevron_left</span>
+</button>
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight">October 2023</p>
+<button class="hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full p-2 transition-colors">
+<span class="material-symbols-outlined text-[#111318] dark:text-white text-[20px]">chevron_right</span>
+</button>
+</div>
+<!-- Calendar Grid -->
+<div class="grid grid-cols-7 gap-y-1">
+<!-- Days Header -->
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">S</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">M</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">T</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">W</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">T</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">F</p>
+<p class="text-slate-400 text-[11px] font-bold uppercase tracking-wider flex h-8 w-full items-center justify-center">S</p>
+<!-- Days -->
+<button class="h-10 w-full col-start-4 text-slate-400 dark:text-slate-600 text-sm font-medium" disabled="">
+<div class="flex size-full items-center justify-center rounded-full">1</div>
+</button>
+<button class="h-10 w-full text-slate-400 dark:text-slate-600 text-sm font-medium" disabled=""><div class="flex size-full items-center justify-center rounded-full">2</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">3</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">4</div></button>
+<!-- Selected Day -->
+<button class="h-10 w-full text-white text-sm font-bold shadow-md shadow-primary/30 rounded-full">
+<div class="flex size-full items-center justify-center rounded-full bg-primary">5</div>
+</button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">6</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">7</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">8</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">9</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">10</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">11</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">12</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">13</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">14</div></button>
+<button class="h-10 w-full text-[#111318] dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors text-sm font-medium"><div class="flex size-full items-center justify-center">15</div></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Time Slot Selection -->
+<div class="px-4 pt-6">
+<h3 class="text-[#111318] dark:text-white tracking-tight text-xl font-bold leading-tight text-left pb-4">Preferred Time</h3>
+<div class="flex flex-col gap-3">
+<!-- Option 1: Unselected -->
+<button class="group flex items-center justify-between p-4 rounded-xl bg-white dark:bg-zinc-800 border border-gray-200 dark:border-gray-700 hover:border-primary/50 transition-all text-left">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">wb_twilight</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white font-bold text-sm">Morning</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">09:00 - 12:00</span>
+</div>
+</div>
+<div class="size-5 rounded-full border-2 border-gray-300 dark:border-gray-600 group-hover:border-primary"></div>
+</button>
+<!-- Option 2: Selected -->
+<button class="group flex items-center justify-between p-4 rounded-xl bg-primary/5 dark:bg-primary/20 border-2 border-primary text-left shadow-[0_0_0_1px_rgba(19,91,236,0.1)]">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-primary text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">light_mode</span>
+</div>
+<div class="flex flex-col">
+<span class="text-primary dark:text-white font-bold text-sm">Afternoon</span>
+<span class="text-primary/80 dark:text-gray-300 text-xs">12:00 - 16:00</span>
+</div>
+</div>
+<div class="size-5 rounded-full border-[5px] border-primary bg-white dark:bg-transparent"></div>
+</button>
+<!-- Option 3: Unselected -->
+<button class="group flex items-center justify-between p-4 rounded-xl bg-white dark:bg-zinc-800 border border-gray-200 dark:border-gray-700 hover:border-primary/50 transition-all text-left">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">dark_mode</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white font-bold text-sm">Evening</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">16:00 - 19:00</span>
+</div>
+</div>
+<div class="size-5 rounded-full border-2 border-gray-300 dark:border-gray-600 group-hover:border-primary"></div>
+</button>
+</div>
+</div>
+<!-- Notes Section -->
+<div class="px-4 pt-8 pb-4">
+<label class="block text-[#111318] dark:text-white text-sm font-bold mb-2" for="notes">Notes for the Semsar (Optional)</label>
+<textarea class="w-full rounded-xl bg-white dark:bg-zinc-800 border-gray-200 dark:border-gray-700 text-[#111318] dark:text-white placeholder:text-slate-400 text-sm p-4 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none shadow-sm" id="notes" placeholder="I am also interested in similar properties nearby..." rows="4"></textarea>
+</div>
+<!-- Sticky Footer Action -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-t border-gray-200 dark:border-gray-800 z-40">
+<button class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-xl shadow-lg shadow-primary/30 transition-all transform active:scale-[0.98]">
+<span>Confirm Request</span>
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</button>
+</div>
+</div>
+</body></html>

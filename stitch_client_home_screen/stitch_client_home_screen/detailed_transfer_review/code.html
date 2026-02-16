@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detailed Transfer Review</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center justify-between bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md px-4 py-4 border-b border-slate-200 dark:border-slate-800">
+<button class="flex items-center justify-center p-2 -ml-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white">arrow_back_ios_new</span>
+</button>
+<h1 class="text-lg font-bold leading-tight flex-1 text-center pr-2">Review #T-4920</h1>
+<div class="flex items-center justify-end">
+<span class="bg-orange-500/10 text-orange-600 dark:text-orange-400 text-xs font-bold px-3 py-1.5 rounded-full border border-orange-500/20">Pending</span>
+</div>
+</header>
+<main class="flex-1 flex flex-col gap-6 p-4 pb-32">
+<!-- User Info Card -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-14 w-14 shrink-0 border-2 border-slate-100 dark:border-slate-700" data-alt="Portrait of Karim El-Hassani smiling professionally" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq7DSDcBXp6D1iCmeiDe3qfZVr8IzFaKjKmYJe3w5ATMiv77gqY1mBF23enzpUfzul6rr16bLKNOmdkM7Q3X8CSuOoqsQHUJnvxqsn5Nb6mQwYA9bCJdGHWxKoL2-qMa7cu4dSKknS87rj268sPHtwjVCEYDxOcDYdl4EpPnJB0q9bnJMS6ZTmK34BqeHCD16YD4q239At6xkgOyzrAR61ZHzRsBswkP9weZ9xfVyMAN9DBmaDou04Z3qPnJzQ0uq3hNOQYB0Ks7Yl");'>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<p class="text-slate-900 dark:text-white text-base font-bold truncate">Karim El-Hassani</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm truncate">Broker (Semsar)</p>
+<p class="text-primary font-bold text-sm mt-0.5">Gold Annual - 1200 MAD</p>
+</div>
+<button class="flex items-center justify-center h-10 w-10 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-[20px]">info</span>
+</button>
+</div>
+<!-- Receipt Viewer -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center justify-between px-1">
+<h2 class="text-base font-bold text-slate-900 dark:text-white">Proof of Payment</h2>
+<span class="text-slate-500 dark:text-slate-400 text-xs font-medium">Uploaded Oct 24, 2023</span>
+</div>
+<div class="group relative w-full aspect-[4/5] bg-slate-100 dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 shadow-sm cursor-zoom-in">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover transition-transform duration-500 hover:scale-105" data-alt="Close up of a bank transfer receipt paper" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBolj7UYFQ4hsxhm1YTi6ysBNTyaO1R3HPnWg6H2tOjGb1BoToYkBmGqjxbBhgQpBZyc5RfgBRuvY8qeuZWzKhxE0O8i8aEJbCE7Za2177ZfaO0h_fCw5uXXmot_lHHmaMnaBwD4uAkQvu5nWVNZO1dRanKnILkLsFdyI1oBVKyr0-e7Kfia1YCXFn3DoOPo43Osx-DWqBub6CEs8xULkPgbv3rUnxdNcMah1WunLiVa6yg72VCzsdvyu6udf3d_9y5S0tTj5WdLxUc");'>
+</div>
+<!-- Overlay Controls -->
+<div class="absolute top-3 right-3 flex gap-2">
+<button class="h-9 w-9 flex items-center justify-center bg-black/60 backdrop-blur-sm rounded-full text-white hover:bg-black/80 transition-colors">
+<span class="material-symbols-outlined text-[20px]">zoom_in</span>
+</button>
+</div>
+<div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-4 pt-12">
+<p class="text-white text-sm font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+                            Tap to view full screen
+                         </p>
+</div>
+</div>
+</div>
+<!-- Internal Notes -->
+<div class="flex flex-col gap-3">
+<label class="text-base font-bold text-slate-900 dark:text-white px-1" for="notes">Internal Notes</label>
+<div class="relative">
+<textarea class="w-full min-h-[120px] rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-4 text-base text-slate-900 dark:text-white placeholder:text-slate-400 focus:ring-2 focus:ring-primary focus:border-transparent resize-none" id="notes" placeholder="e.g., Transaction ID matches bank statement..."></textarea>
+<div class="absolute bottom-3 right-3 text-slate-400 text-xs">0/500</div>
+</div>
+</div>
+</main>
+<!-- Sticky Footer Actions -->
+<footer class="fixed bottom-0 w-full bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 p-4 pb-8 backdrop-blur-xl bg-opacity-95 dark:bg-opacity-95">
+<div class="flex gap-3 w-full max-w-md mx-auto">
+<button class="flex-1 h-12 flex items-center justify-center rounded-xl bg-red-100 dark:bg-red-500/10 text-red-600 dark:text-red-400 font-bold text-base transition-colors hover:bg-red-200 dark:hover:bg-red-500/20 active:scale-95">
+                    Invalid Receipt
+                </button>
+<button class="flex-1 h-12 flex items-center justify-center rounded-xl bg-primary text-white font-bold text-base shadow-lg shadow-primary/30 transition-all hover:bg-blue-600 active:scale-95">
+                    Confirm Activation
+                </button>
+</div>
+</footer>
+</div>
+</body></html>

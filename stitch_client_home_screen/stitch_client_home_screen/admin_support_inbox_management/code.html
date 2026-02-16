@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Support Inbox Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1e2530",
+                        "surface-dark-highlight": "#282e39",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 bg-background-dark/95 backdrop-blur-md border-b border-surface-dark-highlight">
+<div class="flex items-center p-4 justify-between">
+<div class="flex items-center gap-3">
+<button class="text-white flex size-10 items-center justify-center hover:bg-surface-dark rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-white text-xl font-bold leading-tight tracking-tight">Inbox</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-surface-dark transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-surface-dark transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Stats Section -->
+<section class="px-4 py-4">
+<div class="grid grid-cols-3 gap-3">
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-surface-dark border border-surface-dark-highlight">
+<div class="flex items-center gap-2 mb-1">
+<span class="size-2 rounded-full bg-red-500"></span>
+<p class="text-gray-400 text-xs font-medium uppercase tracking-wider">Urgent</p>
+</div>
+<p class="text-white text-2xl font-bold">12</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-surface-dark border border-surface-dark-highlight">
+<div class="flex items-center gap-2 mb-1">
+<span class="size-2 rounded-full bg-primary"></span>
+<p class="text-gray-400 text-xs font-medium uppercase tracking-wider">Open</p>
+</div>
+<p class="text-white text-2xl font-bold">54</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-4 bg-surface-dark border border-surface-dark-highlight">
+<div class="flex items-center gap-2 mb-1">
+<span class="size-2 rounded-full bg-green-500"></span>
+<p class="text-gray-400 text-xs font-medium uppercase tracking-wider">Resolved</p>
+</div>
+<p class="text-white text-2xl font-bold">98%</p>
+</div>
+</div>
+</section>
+<!-- Filter Chips -->
+<section class="sticky top-[73px] z-10 bg-background-dark/95 backdrop-blur-sm pt-1 pb-3 pl-4">
+<div class="flex gap-2 overflow-x-auto no-scrollbar pr-4">
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-white text-background-dark font-bold text-sm transition-colors shadow-sm">
+                    All Tickets
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-surface-dark border border-surface-dark-highlight text-gray-300 hover:text-white font-medium text-sm transition-colors">
+                    Unassigned
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-surface-dark border border-surface-dark-highlight text-gray-300 hover:text-white font-medium text-sm transition-colors">
+<span class="material-symbols-outlined text-[18px] mr-1">alternate_email</span>
+                    Mentioned
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-4 rounded-full bg-surface-dark border border-surface-dark-highlight text-gray-300 hover:text-white font-medium text-sm transition-colors">
+                    My Tickets
+                </button>
+</div>
+</section>
+<!-- Ticket List -->
+<main class="flex flex-col">
+<!-- Item 1: Urgent -->
+<div class="group relative flex flex-col gap-3 border-b border-surface-dark-highlight px-4 py-4 hover:bg-surface-dark/50 transition-colors">
+<div class="flex justify-between items-start">
+<div class="flex items-start gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border-2 border-surface-dark-highlight" data-alt="Portrait of Karim El-Idrissi smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB38Qmie3uDDmnJzOwFSEtwu6HNC15dWEMLISL4GoXVKtThgoHWp56osmKXSko3wYX7OdXHlX4JbKj9c9tU8rX9WsU6ngPE3jTJiQ0Wzraf4kYIRHqws3d2dHBwXi7GGfD1_-o2FC5QsxI0xPseHAfUdwo9X265YT3LsAZ434Nr1lTxxc2oaM-eSMiP7ueC1ATH9D9XIHpggHNSZ4231mbhJ1zCxwe991ol1yEcxWjwl438oYQu3QsZThFntViCMG9G4MUfgbDwaI7R");'></div>
+<span class="absolute bottom-0 right-0 size-3 rounded-full bg-green-500 border-2 border-background-dark"></span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="text-white text-base font-bold leading-none">Karim El-Idrissi</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-500/20 text-indigo-300 uppercase tracking-wide">Semsar</span>
+</div>
+<p class="text-gray-400 text-xs mt-1">Open • 5m ago</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="flex items-center gap-1 px-2 py-1 rounded bg-red-500/20 text-red-400 text-[10px] font-bold uppercase">
+<span class="material-symbols-outlined text-[12px] font-bold">priority_high</span> Urgent
+                        </span>
+</div>
+</div>
+<div>
+<p class="text-gray-200 text-sm font-medium leading-normal line-clamp-1">Subscription payment failed for Pro Plan</p>
+<p class="text-gray-500 text-sm leading-normal line-clamp-1 mt-0.5">I tried to renew my monthly subscription with my Cih Bank card but...</p>
+</div>
+</div>
+<!-- Item 2: In Progress -->
+<div class="group relative flex flex-col gap-3 border-b border-surface-dark-highlight px-4 py-4 hover:bg-surface-dark/50 transition-colors">
+<div class="flex justify-between items-start">
+<div class="flex items-start gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border-2 border-surface-dark-highlight" data-alt="Portrait of Fatima Benali looking professional" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbV9BxRN5dF-c0RDwDzyRfuZWlkLgGdrficHWuft_FeERr1AlTfLWsLeLaepGyHmxrsltCtRiWq-j9wxKz_emyhYj2ENU1qf2mY7NkRMJW-26boBNZaFD3rncHWh51jqdd8cPtNqAAJWKabUpNJrU6r9ljJ3eVD7F_oIeGXZ89SWzl-7n9J-_o_1dkmyTCUM8Y2oE2KXpR-zsd4mysSfR0tq9FEd8yrgLJBSJDz3Q1SNaqIbS3vhqu43OfmDl_JujGujbcz-URyEKn");'></div>
+<!-- No online dot means offline -->
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="text-white text-base font-bold leading-none">Fatima Benali</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 uppercase tracking-wide">Owner</span>
+</div>
+<p class="text-gray-400 text-xs mt-1">In Progress • 2h ago</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="flex items-center justify-center size-6 rounded-full bg-surface-dark border border-surface-dark-highlight text-gray-400">
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</span>
+</div>
+</div>
+<div>
+<p class="text-gray-200 text-sm font-medium leading-normal line-clamp-1">How do I upload multiple property photos?</p>
+<p class="text-gray-500 text-sm leading-normal line-clamp-1 mt-0.5">I am trying to add a new listing in Nador Center but I can only upload one...</p>
+</div>
+</div>
+<!-- Item 3: Client -->
+<div class="group relative flex flex-col gap-3 border-b border-surface-dark-highlight px-4 py-4 hover:bg-surface-dark/50 transition-colors">
+<div class="flex justify-between items-start">
+<div class="flex items-start gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border-2 border-surface-dark-highlight" data-alt="Portrait of a young man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDh-lbAzTSGcJJUm4eZwxk0fxKCT85iWAWJymfOMhzQsiWfOwIKmb3XDIMLjnC7qg6U-22aqrrZ7fODFJgH0UhzrFLieITDmffcwZYQvdsTm9CiQGNET_3LrKVMpjwSsLa9HW5GUdjzbf6QjUPJL9g3GxAqx2Gp3p9lobC8MC4IjTOT8DUG1Zj6V-OySF9TKoQjpyR30NW_b-iEXMxXPdbbArY1HSvknmjoSZBl2Immzaf2Stnum5n_DnleZS1rpoPrFF-ZS19-0VKl");'></div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="text-white text-base font-bold leading-none">Youssef Amrani</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-500/20 text-amber-300 uppercase tracking-wide">Client</span>
+</div>
+<p class="text-gray-400 text-xs mt-1">Open • 4h ago</p>
+</div>
+</div>
+</div>
+<div>
+<p class="text-gray-200 text-sm font-medium leading-normal line-clamp-1">Viewing request for Villa Al Matar</p>
+<p class="text-gray-500 text-sm leading-normal line-clamp-1 mt-0.5">Is it possible to schedule a visit this weekend? I am travelling from Oujda.</p>
+</div>
+</div>
+<!-- Item 4: Resolved -->
+<div class="group relative flex flex-col gap-3 border-b border-surface-dark-highlight px-4 py-4 hover:bg-surface-dark/50 transition-colors opacity-70">
+<div class="flex justify-between items-start">
+<div class="flex items-start gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border-2 border-surface-dark-highlight" data-alt="Portrait of a business woman" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQTCnVWjskN1Migs_nfgAafGXtDV4RbVX2Gg-VQAv8nWA1JyCQjryhxq3DV-I5Eraw4xxFV_dxTkrjv4oprk5riSdgs9Aby2LzB5bOkynZHnUqskKen1OGT5UBGZbXcAZK0hiNC4CsrgcjdFY3mmWj3JJ0Nj3FkVGu4qgMWLoNGqPVCCaFoGqJ46aPkooONW0K7H7WUxLbMWZg7RqDN6HocMP8gfvhMaqhgXBfOqVp0oSz0-1cW8ajjd63UqnSl6NsyodnBRQL-25V");'></div>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="text-white text-base font-bold leading-none">Amina Tazi</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-500/20 text-indigo-300 uppercase tracking-wide">Semsar</span>
+</div>
+<p class="text-gray-400 text-xs mt-1">Resolved • 1d ago</p>
+</div>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="flex items-center gap-1 px-2 py-1 rounded bg-green-500/10 text-green-400 text-[10px] font-bold uppercase">
+<span class="material-symbols-outlined text-[12px] font-bold">check</span> Done
+                        </span>
+</div>
+</div>
+<div>
+<p class="text-gray-200 text-sm font-medium leading-normal line-clamp-1">Account verification documents</p>
+<p class="text-gray-500 text-sm leading-normal line-clamp-1 mt-0.5">Thank you for verifying my broker license so quickly.</p>
+</div>
+</div>
+<!-- Item 5: Unassigned -->
+<div class="group relative flex flex-col gap-3 border-b border-surface-dark-highlight px-4 py-4 hover:bg-surface-dark/50 transition-colors">
+<div class="flex justify-between items-start">
+<div class="flex items-start gap-3">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-surface-dark border-2 border-surface-dark-highlight text-white font-bold text-lg">
+                            MT
+                         </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<h3 class="text-white text-base font-bold leading-none">Mohammed Touzani</h3>
+<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/20 text-emerald-300 uppercase tracking-wide">Owner</span>
+</div>
+<p class="text-gray-400 text-xs mt-1">Unassigned • 1d ago</p>
+</div>
+</div>
+</div>
+<div>
+<p class="text-gray-200 text-sm font-medium leading-normal line-clamp-1">Bug report: Map pin location incorrect</p>
+<p class="text-gray-500 text-sm leading-normal line-clamp-1 mt-0.5">When I select my property location on the map, it shows as 2 streets away.</p>
+</div>
+</div>
+</main>
+<!-- FAB (Floating Action Button) -->
+<button class="fixed bottom-24 right-4 z-30 flex size-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30 hover:bg-primary/90 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl">edit_square</span>
+</button>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 z-20 w-full bg-surface-dark border-t border-surface-dark-highlight pb-safe">
+<div class="flex h-16 items-center justify-around px-2">
+<button class="flex flex-1 flex-col items-center justify-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[24px] fill-1">inbox</span>
+<span class="text-[10px] font-medium">Inbox</span>
+</button>
+<button class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">bar_chart</span>
+<span class="text-[10px] font-medium">Analytics</span>
+</button>
+<button class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">group</span>
+<span class="text-[10px] font-medium">Users</span>
+</button>
+<button class="flex flex-1 flex-col items-center justify-center gap-1 text-gray-500 hover:text-white transition-colors">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</button>
+</div>
+</nav>
+</div>
+</body></html>

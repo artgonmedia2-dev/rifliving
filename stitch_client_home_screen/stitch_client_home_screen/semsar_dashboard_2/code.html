@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Dashboard</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<div class="flex items-center justify-between bg-white dark:bg-[#1A202C] p-4 sticky top-0 z-20 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center rounded-full bg-primary/10 p-2 text-primary">
+<span class="material-symbols-outlined text-2xl">real_estate_agent</span>
+</div>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Semsar Dashboard</h2>
+</div>
+<button class="relative rounded-full p-2 text-[#616f89] dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 h-2 w-2 rounded-full bg-red-500 ring-2 ring-white dark:ring-[#1A202C]"></span>
+</button>
+</div>
+<!-- Profile & Rating Section -->
+<div class="p-4">
+<div class="flex flex-col gap-4 rounded-xl bg-white dark:bg-[#1A202C] p-5 shadow-sm">
+<div class="flex items-start justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Portrait of real estate broker Karim El-Fassi" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB4Q-kjypQHZ277WvEcfly5SqaPutcyRAVJwMQhSm74LoCwIXaO91jKC5CzEsPFXE0m64fURca3woRblUXNUrQLZMU4Dl42K2coHqslA5PSeNJFQRLDO3jsmZYmz_BZhqUbFGPI2cu-Vj8EecHzq9bA-C8AKtNLUn5zwdYC-vbJ0vP6OENFAZNc6YMBmIJGCtOFsH16cP2BZJZ7QvOhiZq5h0aD0fs6HFhsQF-D8PPOlVl9pccjPwJ1UCOxzQ0LU64RX2KGr0ZFvD5D");'>
+</div>
+<div class="flex flex-col">
+<h3 class="text-[#111318] dark:text-white text-xl font-bold leading-tight">Karim El-Fassi</h3>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-primary text-sm font-semibold">Verified Semsar</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium mt-0.5">Nador, Morocco</p>
+</div>
+</div>
+</div>
+<div class="h-px w-full bg-[#f0f2f4] dark:bg-gray-700"></div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-[#111318] dark:text-white text-2xl font-black">4.8</span>
+<div class="flex text-[#f59e0b]">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+<span class="text-[#616f89] dark:text-gray-400 text-sm font-medium">124 Reviews</span>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 gap-3 px-4">
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-[#1A202C] shadow-sm">
+<div class="flex items-center gap-2">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-50 dark:bg-blue-900/30 text-primary">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Active Leads</p>
+</div>
+<div class="flex items-end gap-2">
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight">12</p>
+<p class="text-[#07883b] text-xs font-bold mb-1">+10%</p>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-[#1A202C] shadow-sm">
+<div class="flex items-center gap-2">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-orange-50 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Pending</p>
+</div>
+<div class="flex items-end gap-2">
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight">5</p>
+<p class="text-[#07883b] text-xs font-bold mb-1">+2</p>
+</div>
+</div>
+<div class="col-span-2 flex flex-row items-center justify-between gap-2 rounded-xl p-4 bg-white dark:bg-[#1A202C] shadow-sm">
+<div class="flex flex-col gap-1">
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Managed Properties</p>
+<div class="flex items-end gap-2">
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight">34</p>
+<span class="text-xs text-[#616f89] dark:text-gray-500 font-medium mb-1">Total Listings</span>
+</div>
+</div>
+<div class="flex h-10 w-10 items-center justify-center rounded-full bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined text-[24px]">apartment</span>
+</div>
+</div>
+</div>
+<!-- New Visit Requests Title -->
+<div class="px-4 pt-6 pb-2">
+<div class="flex items-center justify-between">
+<h3 class="text-[#111318] dark:text-white text-xl font-bold leading-tight">New Visit Requests</h3>
+<a class="text-primary text-sm font-bold" href="#">See All</a>
+</div>
+</div>
+<!-- Visit Requests List -->
+<div class="flex flex-col gap-4 px-4 pb-4">
+<!-- Card 1 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm">
+<div class="flex items-start justify-between mb-3">
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10" data-alt="Avatar of client Amine T." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwxdC2Zr7kxfRWaul_G0wDKvN3iSMg0hbqxi0pKtlZq-GD4QtDYna5uE85CvvdEfAAOJ-1yBsvnk50V8xb4KWpA2xCENiHZSvXqQm0JKvnb67bcf6SmwFK5TIj9b6cBB9TaMnuoQQKTS4QxshnrcsiusuYwDx3cgZttt2RIq6HayeNQZnrJf5N4936Jbl4w0JAO-F-ZHAA4R9cqst_KzF6uOYJUYtudHs6erWC_m9f02u2W4ZHBnW3xf-WAn_h7jHCtwLT6z_vuC_S");'>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold">Amine T.</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-medium">Requested a visit</p>
+</div>
+</div>
+<div class="rounded-full bg-blue-50 dark:bg-blue-900/30 px-2 py-1 text-xs font-bold text-primary">
+                        New
+                    </div>
+</div>
+<div class="flex gap-3 mb-4 rounded-lg bg-background-light dark:bg-background-dark p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-16 w-16 shrink-0" data-alt="Thumbnail of Apartment in Ouled Mimoun" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZOMKA5gphJZw_nu3DMSbg_C7dbKNX6hhG6KkeeibdJ9pnabKG8cqjKmJTjf7L9eVPTST6R3V8MggjiwEhAXEJkp8Zc4xn3O9_6dVFmtU8ICjDpe4x-ZEKvaYFNH4BJEx_H2Kva9wHVzA18XS1DdiHluWnfNhg32vlRUlRrwao-X1jrUn3xQAJngnp-P73xd048tSfRNaV0xAloSGce9Le0dtcsBvkGGQFqRQruP5TcQcX6PuZ5eQtQtAjlfEbPsiE3F-aoqEeE9iw");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#111318] dark:text-white text-sm font-bold line-clamp-1">Modern Apt in Ouled Mimoun</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs line-clamp-1">Rue 12, Ouled Mimoun, Nador</p>
+<div class="flex items-center gap-1 mt-1 text-[#111318] dark:text-gray-300">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span class="text-xs font-semibold">Tomorrow, 10:00 AM</span>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-transparent py-2.5 text-center text-sm font-bold text-[#111318] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">
+                        Decline
+                    </button>
+<button class="flex-1 rounded-lg bg-primary py-2.5 text-center text-sm font-bold text-white shadow-sm hover:bg-blue-700">
+                        Accept
+                    </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm">
+<div class="flex items-start justify-between mb-3">
+<div class="flex gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10" data-alt="Avatar of client Sara B." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBthcl8NlXMwbYFr4tpYzpzmmoL9-Veq1i71wbXTzRToQVVtRovZOV85LrzFg_2JnX9Cqe97Cs6nlAOR425PTw967xW6hFWSf2eP6qInEHFVd6Rn9DsyB8M1IIS1TXgsUUg4LVutgG8AywvDDEqXHG57dEl9CqG6J3pozpLX4WrC7oaWzq8wf_whDARFOQGJ_0EyhmegCaix6bGVLuFjjrsvA6j_BVR6Lid_a8iBQEB2AwPWwAS4ijFi7SEAPEcgEfg-ye_gMHWRDed");'>
+</div>
+<div>
+<p class="text-[#111318] dark:text-white text-base font-bold">Sara B.</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-medium">Requested a visit</p>
+</div>
+</div>
+</div>
+<div class="flex gap-3 mb-4 rounded-lg bg-background-light dark:bg-background-dark p-2">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg h-16 w-16 shrink-0" data-alt="Thumbnail of Villa near Mar Chica" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDOjS7I7QViN_Z7XAer6xUVpUzYdejbFfArnk1mtCpPHY--hG__NmTIoeXU7j2jK1CqXHuYg2aZl2Lczn__YnqSyXlhBlubLkaZhLjm02aUWh4gbBeMeQupP90sD_KVRCQp1KUwy1RenFNxgqXoH9sIXzONacuqqdYu5ahTN8ogNuwyAQrl9cxmseLcqXXLd9pAAmcV76wrbt3duVKrrNkNibddD6YTXqFcd-YNjee0kdKfXhiZHQ5U6Qs8doa_EhJOqHuMepI1ut2U");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[#111318] dark:text-white text-sm font-bold line-clamp-1">Luxury Villa near Mar Chica</p>
+<p class="text-[#616f89] dark:text-gray-400 text-xs line-clamp-1">Av. Mohamed V, Nador</p>
+<div class="flex items-center gap-1 mt-1 text-[#111318] dark:text-gray-300">
+<span class="material-symbols-outlined text-[14px]">calendar_today</span>
+<span class="text-xs font-semibold">Oct 24, 2:00 PM</span>
+</div>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 rounded-lg border border-[#dbdfe6] dark:border-gray-600 bg-transparent py-2.5 text-center text-sm font-bold text-[#111318] dark:text-white hover:bg-gray-50 dark:hover:bg-gray-800">
+                        Decline
+                    </button>
+<button class="flex-1 rounded-lg bg-primary py-2.5 text-center text-sm font-bold text-white shadow-sm hover:bg-blue-700">
+                        Accept
+                    </button>
+</div>
+</div>
+<!-- Empty State Illustration Placeholder (Hidden if content exists, but shown here for completeness if list was empty) -->
+<!-- 
+            <div class="flex flex-col items-center justify-center py-8 opacity-50">
+                <span class="material-symbols-outlined text-6xl text-gray-300 mb-2">event_busy</span>
+                <p class="text-gray-400 text-sm">No new requests</p>
+            </div> 
+            -->
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-0 right-0 z-30 bg-white dark:bg-[#1A202C] border-t border-gray-100 dark:border-gray-800 pb-safe">
+<div class="flex h-16 items-center justify-around px-2">
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-primary w-16" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-[#616f89] dark:text-gray-400 hover:text-[#111318] dark:hover:text-white w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">apartment</span>
+<span class="text-[10px] font-medium">Properties</span>
+</a>
+<!-- Floating Action Button (FAB) Style for Add -->
+<div class="relative -top-5">
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-blue-500/30 hover:bg-blue-700 transition-transform hover:scale-105">
+<span class="material-symbols-outlined text-[28px]">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-[#616f89] dark:text-gray-400 hover:text-[#111318] dark:hover:text-white w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">chat</span>
+<span class="text-[10px] font-medium">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-1 p-2 text-[#616f89] dark:text-gray-400 hover:text-[#111318] dark:hover:text-white w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-5 bg-white dark:bg-[#1A202C]"></div>
+</div>
+</div>
+</body></html>

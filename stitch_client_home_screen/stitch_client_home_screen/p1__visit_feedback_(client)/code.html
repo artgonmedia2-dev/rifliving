@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Avis de visite - Client Feedback</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1c222e", // Slightly lighter than background-dark for cards
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<!-- Google Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #101622; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2a3441; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #374151; 
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden shadow-2xl bg-background-light dark:bg-background-dark">
+<!-- Top App Bar -->
+<div class="flex items-center px-4 py-4 justify-between sticky top-0 z-10 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">Avis de visite</h2>
+<button class="flex items-center justify-end px-2">
+<p class="text-slate-500 dark:text-[#9da6b9] text-sm font-bold leading-normal tracking-wide shrink-0 hover:text-primary transition-colors">Passer</p>
+</button>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 flex flex-col px-4 pb-8 space-y-6">
+<!-- Header Section -->
+<div class="flex flex-col items-center text-center mt-2">
+<h1 class="text-slate-900 dark:text-white tracking-tight text-[28px] md:text-[32px] font-extrabold leading-tight pb-2">
+                    Comment s'est passée votre visite ?
+                </h1>
+<p class="text-slate-500 dark:text-[#9da6b9] text-sm font-medium leading-normal bg-slate-200 dark:bg-slate-800/50 px-3 py-1 rounded-full">
+                    Visite du 14 Octobre • Appartement Centre Nador
+                </p>
+</div>
+<!-- Semsar Rating Card -->
+<div class="rounded-xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-4 mb-4">
+<div class="size-14 rounded-full bg-slate-200 dark:bg-slate-700 bg-center bg-cover border-2 border-primary" data-alt="Portrait of real estate agent Karim smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCCjbTU6qo2MdVYcuhXqqr_Civeyr8rWJcMD3DUA-P7Y8-Sq6JzL4492WA6S2WAjI4ebg-SM8gCNTNiK_QENzFxtD3VIA6G9ABit37qmdjt0hyF72llAEZWDb43DnE1QKFomH_xw_bbzXbAXpfcsl2mwpMDg9xy6o74Hi8woURzcPIIEEXGSPV21A_owLKLl2CJ3XKuUoXzkKNhdaCPCbt-phW7ZMJT4ZuxdpDKeB6mrxdJXJ-7Ne7iJHiCg7ktvQ2Ix3j1l_sBVPp3");'>
+</div>
+<div class="flex flex-col">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-tight">Karim El-Semsar</p>
+<p class="text-slate-500 dark:text-[#9da6b9] text-xs font-medium uppercase tracking-wider">Agent Immobilier</p>
+</div>
+</div>
+<div class="space-y-3">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Professionnalisme du Semsar</p>
+<div class="flex items-center justify-between gap-2 max-w-[280px]">
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-slate-300 dark:text-slate-600 hover:text-yellow-400 hover:scale-110 transition-all"><span class="material-symbols-outlined text-[32px]">star</span></button>
+</div>
+</div>
+</div>
+<!-- Property Accuracy Card -->
+<div class="rounded-xl bg-white dark:bg-surface-dark p-5 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="flex gap-4 mb-4">
+<div class="w-20 h-20 shrink-0 rounded-lg bg-slate-200 dark:bg-slate-700 bg-center bg-cover" data-alt="Modern living room interior with bright light" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuASpNAZQ2VFGMWDbPghFpbW5YMLRcoVxUIJBZ8aP2FD4F61gLm_BIACExIQijNjG2OOXcX73WAXkHhNQe-n9k3xToiErJXZSgnWo0OlMeci9f4wKNhfd5k0JqeyY9kioDGeuiv9FhzZfgOi1NLMw4iGaHFiakmM5eTrWl4gM6wk11RHzgNrdnn2Kg51xE1JpdSW9Hjiev7WPVW1P6PxFEvSb5dvE4ObAlXMe5zmoMKlkZxJ-j0bTjCG6GTnKc72WTfJMuCtvfxOF_OX");'>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-tight line-clamp-2">Appartement F4 Centre Nador avec vue mer</p>
+</div>
+</div>
+<div class="space-y-3">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Conformité à l'annonce</p>
+<div class="flex items-center justify-between gap-2 max-w-[280px]">
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-yellow-400 hover:scale-110 transition-transform"><span class="material-symbols-outlined text-[32px] fill-1">star</span></button>
+<button class="text-slate-300 dark:text-slate-600 hover:text-yellow-400 hover:scale-110 transition-all"><span class="material-symbols-outlined text-[32px]">star</span></button>
+<button class="text-slate-300 dark:text-slate-600 hover:text-yellow-400 hover:scale-110 transition-all"><span class="material-symbols-outlined text-[32px]">star</span></button>
+</div>
+</div>
+</div>
+<!-- Comments Section -->
+<div class="space-y-2">
+<label class="block text-slate-900 dark:text-white text-base font-bold" for="feedback-comment">Votre avis</label>
+<div class="relative">
+<textarea class="w-full rounded-xl border-0 bg-white dark:bg-surface-dark text-slate-900 dark:text-white shadow-sm ring-1 ring-inset ring-slate-300 dark:ring-slate-700 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-inset focus:ring-primary text-base leading-normal p-4 resize-none" id="feedback-comment" placeholder="Dites-nous en plus sur votre expérience... Qu'avez-vous aimé ?" rows="4"></textarea>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="material-symbols-outlined text-emerald-500 text-[18px]">verified_user</span>
+<p class="text-xs text-slate-500 dark:text-slate-400">Votre avis impacte directement la note publique du semsar.</p>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-4">
+<button class="w-full rounded-full bg-primary py-4 px-4 text-center text-base font-bold text-white shadow-lg hover:bg-blue-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-all active:scale-[0.98]">
+                    Soumettre mon avis
+                </button>
+<button class="w-full mt-3 text-center text-sm font-medium text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-white transition-colors">
+                    Signaler un problème
+                </button>
+</div>
+</div>
+</div>
+</body></html>

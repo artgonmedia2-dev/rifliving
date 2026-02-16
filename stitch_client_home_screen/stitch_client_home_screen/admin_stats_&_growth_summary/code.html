@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Stats &amp; Growth Summary</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1C2333", 
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem", 
+                        "lg": "0.5rem", 
+                        "xl": "0.75rem", 
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        "glow": "0 0 20px rgba(19, 91, 236, 0.15)"
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for horizontal scroll areas */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased min-h-screen flex flex-col pb-20 overflow-x-hidden selection:bg-primary/30">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-white/5">
+<div class="flex items-center gap-3">
+<div class="relative group cursor-pointer">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-10 ring-2 ring-primary/20" data-alt="Admin profile avatar showing a professional person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJsfdkZoJAIE8HiB5q9RQfDS4zPKLM38TuO23pTt1w1VxqM_eV-ca8sGyXRUYWCdcIRZvUP02AVH0tyEDDMRy3rwIOrKZePsDzpRs3_3yFFJLVFWKhI3-Gab6RJh80beHVIJzLmv4zR6Q83yXJQq4xj0U51KxN4PZ1liOnPyVAIlWhzIeuWlfFvz9FyNff-ruUV20V8yCiyCTHqap7XNLLjRLQXOz4o0J_t79OeFT4P2ecjockvZmraGe8jNUMiZxj7pLGP10YSDqV");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-background-dark"></div>
+</div>
+<div>
+<h2 class="text-sm font-medium text-slate-500 dark:text-slate-400 leading-tight">Bonjour, Admin</h2>
+<h1 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Vue d'ensemble</h1>
+</div>
+</div>
+<button class="relative flex items-center justify-center size-10 rounded-full hover:bg-slate-200 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full border-2 border-background-dark"></span>
+</button>
+</header>
+<!-- KPI Section (Horizontal Scroll) -->
+<div class="w-full overflow-x-auto no-scrollbar pt-6 pb-2 pl-4 pr-4">
+<div class="flex gap-4 min-w-max">
+<!-- KPI 1: Revenue -->
+<div class="flex flex-col justify-between w-[280px] p-5 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-3 opacity-10">
+<span class="material-symbols-outlined text-6xl text-primary">payments</span>
+</div>
+<div class="flex flex-col gap-1 z-10">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Chiffre d'Affaires</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white tracking-tight">145 000 <span class="text-base font-normal text-slate-500">MAD</span></p>
+</div>
+<div class="flex items-center gap-2 mt-4 z-10">
+<div class="flex items-center gap-1 px-2 py-1 rounded-full bg-green-500/10 text-green-500 text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span>+5%</span>
+</div>
+<span class="text-xs text-slate-500 dark:text-slate-400">vs M-1</span>
+</div>
+</div>
+<!-- KPI 2: Subscribers -->
+<div class="flex flex-col justify-between w-[280px] p-5 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-3 opacity-10">
+<span class="material-symbols-outlined text-6xl text-primary">group</span>
+</div>
+<div class="flex flex-col gap-1 z-10">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Abonnés Pro</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white tracking-tight">84</p>
+</div>
+<div class="flex items-center gap-2 mt-4 z-10">
+<div class="flex items-center gap-1 px-2 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]">person_add</span>
+<span>+3</span>
+</div>
+<span class="text-xs text-slate-500 dark:text-slate-400">Nouveaux ce mois</span>
+</div>
+</div>
+<!-- KPI 3: Growth -->
+<div class="flex flex-col justify-between w-[280px] p-5 rounded-2xl bg-white dark:bg-surface-dark border border-slate-200 dark:border-white/5 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-3 opacity-10">
+<span class="material-symbols-outlined text-6xl text-primary">monitoring</span>
+</div>
+<div class="flex flex-col gap-1 z-10">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Croissance</p>
+<p class="text-3xl font-bold text-slate-900 dark:text-white tracking-tight">18.2%</p>
+</div>
+<div class="flex items-center gap-2 mt-4 z-10">
+<div class="flex items-center gap-1 px-2 py-1 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold">
+<span class="material-symbols-outlined text-[14px]">remove</span>
+<span>Stable</span>
+</div>
+<span class="text-xs text-slate-500 dark:text-slate-400">vs Moyenne</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Chart Section -->
+<div class="px-4 mt-6">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+            Tendances des Revenus
+            <span class="material-symbols-outlined text-slate-400 text-lg">info</span>
+</h2>
+<div class="bg-white dark:bg-surface-dark rounded-2xl p-5 border border-slate-200 dark:border-white/5 shadow-glow">
+<div class="flex items-end justify-between mb-6">
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-1">Total 6 derniers mois</p>
+<div class="flex items-baseline gap-2">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white">145k MAD</h3>
+<span class="text-sm font-bold text-green-500">+12%</span>
+</div>
+</div>
+<div class="flex gap-1">
+<button class="px-3 py-1 rounded-lg bg-primary text-white text-xs font-bold shadow-md shadow-primary/20">6M</button>
+<button class="px-3 py-1 rounded-lg bg-transparent text-slate-500 hover:bg-slate-100 dark:hover:bg-white/5 dark:text-slate-400 text-xs font-bold transition-colors">1Y</button>
+</div>
+</div>
+<!-- Chart SVG -->
+<div class="relative w-full aspect-[16/9] min-h-[200px]">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 380 160">
+<defs>
+<lineargradient id="gradientPrimary" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#135bec" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#135bec" stop-opacity="0"></stop>
+</lineargradient>
+<!-- Grid Lines Pattern -->
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="100">
+<line stroke="#334155" stroke-dasharray="2 4" stroke-width="0.5" x1="0" x2="100" y1="40" y2="40"></line>
+</pattern>
+</defs>
+<!-- Grid Background -->
+<rect fill="url(#grid)" height="100%" opacity="0.3" width="100%"></rect>
+<!-- Area Fill -->
+<path d="M10,120 C40,110 70,130 100,80 C130,30 160,50 190,70 C220,90 250,60 280,50 C310,40 340,10 370,30 V160 H10 Z" fill="url(#gradientPrimary)"></path>
+<!-- Line Stroke -->
+<path class="drop-shadow-md" d="M10,120 C40,110 70,130 100,80 C130,30 160,50 190,70 C220,90 250,60 280,50 C310,40 340,10 370,30" fill="none" stroke="#135bec" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path>
+<!-- Interaction Point (Mock) -->
+<circle class="animate-pulse shadow-lg shadow-primary" cx="280" cy="50" fill="#135bec" r="4" stroke="#101622" stroke-width="2"></circle>
+<!-- Tooltip (Mock) -->
+<g transform="translate(250, 10)">
+<rect fill="#1e293b" height="24" rx="4" width="60"></rect>
+<text fill="white" font-size="10" font-weight="bold" text-anchor="middle" x="30" y="16">42k MAD</text>
+</g>
+</svg>
+<!-- X Axis Labels -->
+<div class="flex justify-between mt-2 px-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+<span>Jan</span>
+<span>Fév</span>
+<span>Mar</span>
+<span>Avr</span>
+<span>Mai</span>
+<span>Juin</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Revenue Breakdown Section -->
+<div class="px-4 mt-8 mb-8">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white mb-3">Sources de Revenus</h2>
+<div class="bg-white dark:bg-surface-dark rounded-2xl p-6 border border-slate-200 dark:border-white/5">
+<!-- Source 1 -->
+<div class="mb-6">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-primary shadow shadow-primary/50"></div>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Abonnements Semsar</span>
+</div>
+<span class="text-sm font-bold text-slate-900 dark:text-white">65%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-700/50 rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 65%"></div>
+</div>
+<p class="text-xs text-slate-500 mt-1.5">+12 nouveaux abonnés ce mois</p>
+</div>
+<!-- Source 2 -->
+<div>
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<div class="size-3 rounded-full bg-slate-400 dark:bg-slate-500"></div>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Annonces Propriétaires</span>
+</div>
+<span class="text-sm font-bold text-slate-900 dark:text-white">35%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-700/50 rounded-full h-2 overflow-hidden">
+<div class="bg-slate-400 dark:bg-slate-500 h-2 rounded-full" style="width: 35%"></div>
+</div>
+<p class="text-xs text-slate-500 mt-1.5">Légère baisse de volume</p>
+</div>
+</div>
+</div>
+<!-- FAB -->
+<button class="fixed bottom-6 right-6 size-14 bg-primary hover:bg-blue-600 text-white rounded-full shadow-lg shadow-primary/30 flex items-center justify-center transition-transform hover:scale-105 active:scale-95 z-40">
+<span class="material-symbols-outlined text-2xl">download</span>
+</button>
+</body></html>

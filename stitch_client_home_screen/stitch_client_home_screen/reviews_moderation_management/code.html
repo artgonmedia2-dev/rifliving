@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Review Moderation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for clean mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black flex justify-center min-h-screen">
+<!-- Mobile Device Simulator -->
+<div class="relative flex flex-col w-full max-w-[393px] h-screen bg-background-light dark:bg-background-dark font-display overflow-hidden shadow-2xl">
+<!-- Status Bar Area (Mock) -->
+<div class="w-full h-11 bg-background-light dark:bg-background-dark shrink-0 flex items-center justify-between px-6">
+<span class="text-slate-900 dark:text-white text-sm font-semibold">9:41</span>
+<div class="flex gap-2 text-slate-900 dark:text-white">
+<span class="material-symbols-outlined text-[18px]">signal_cellular_alt</span>
+<span class="material-symbols-outlined text-[18px]">wifi</span>
+<span class="material-symbols-outlined text-[18px]">battery_full</span>
+</div>
+</div>
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark px-4 py-2 justify-between shrink-0 sticky top-0 z-10">
+<h2 class="text-slate-900 dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1">Review Moderation</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-full w-10 h-10 bg-transparent hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors text-slate-900 dark:text-white">
+<span class="material-symbols-outlined text-2xl">search</span>
+</button>
+</div>
+</div>
+<!-- Segmented Control (Tabs) -->
+<div class="px-4 py-3 bg-background-light dark:bg-background-dark shrink-0">
+<div class="flex h-10 items-center rounded-lg bg-slate-200 dark:bg-[#1c2431] p-1 relative">
+<!-- Active Tab Background (Simulated for visuals, usually done with JS) -->
+<!-- Ideally this would slide. Here we style the input:checked label -->
+<label class="flex-1 cursor-pointer h-full flex items-center justify-center rounded-md transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-[#2c3442] has-[:checked]:shadow-sm">
+<span class="text-slate-500 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold truncate">Pending</span>
+<input checked="" class="hidden" name="status" type="radio" value="pending"/>
+</label>
+<label class="flex-1 cursor-pointer h-full flex items-center justify-center rounded-md transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-[#2c3442] has-[:checked]:shadow-sm">
+<span class="text-slate-500 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold truncate">Flagged (3)</span>
+<input class="hidden" name="status" type="radio" value="flagged"/>
+</label>
+<label class="flex-1 cursor-pointer h-full flex items-center justify-center rounded-md transition-all has-[:checked]:bg-white dark:has-[:checked]:bg-[#2c3442] has-[:checked]:shadow-sm">
+<span class="text-slate-500 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold truncate">Approved</span>
+<input class="hidden" name="status" type="radio" value="approved"/>
+</label>
+</div>
+</div>
+<!-- Scrollable Content Area -->
+<div class="flex-1 overflow-y-auto no-scrollbar pb-24 px-4 space-y-4">
+<!-- Review Card 1: Flagged -->
+<div class="bg-white dark:bg-[#161c27] rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3 relative overflow-hidden">
+<!-- Flagged Indicator Stripe -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-red-500"></div>
+<!-- Header -->
+<div class="flex justify-between items-start pl-2">
+<div class="flex gap-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Portrait of a young man smiling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKQyGc0j-XUeC10wJLlGJ16MwZjwgBXSLjF_zu881kBg5Gvu8T19vBwjLpFfvWF3JO_8AnYfP-bex5b5cHoIlMFqXFZSlfvnktRaw7t56nV9qKk4JQctK3qDz53WNJfeqxUPc0gQRmfeHZMmhGNAFKddITf2V5Zey3e_e8EVPm8yi836X5fzkrY6ROUv8GPbxJ-6ZoU5rHzJ8GWScRTgorsPAu0U1FhFtZbCiJutuXqYI2Tml0HAOmJs7zrLrWsAsQMesQxt4GRV4r');"></div>
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-none mb-1">Karim El-Fassi</h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs">To: <span class="text-primary font-medium">Nador Heights Realty</span></p>
+</div>
+</div>
+<span class="text-slate-400 dark:text-slate-500 text-xs font-medium whitespace-nowrap">2h ago</span>
+</div>
+<!-- Rating & Badges -->
+<div class="flex items-center gap-2 pl-2">
+<div class="flex text-yellow-400 text-sm">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<div class="px-2 py-0.5 rounded-full bg-red-500/10 border border-red-500/20 flex items-center gap-1">
+<span class="material-symbols-outlined text-red-500 text-[14px]">flag</span>
+<span class="text-red-500 text-[10px] uppercase font-bold tracking-wide">Inappropriate</span>
+</div>
+</div>
+<!-- Content -->
+<div class="pl-2">
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        This agent was extremely rude when we asked about the property details. I do not recommend dealing with them. Also, the place was dirty.
+                    </p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 mt-2 pt-3 border-t border-slate-100 dark:border-slate-800 pl-2">
+<button class="flex-1 h-9 rounded-lg bg-red-50 dark:bg-red-500/10 hover:bg-red-100 dark:hover:bg-red-500/20 text-red-600 dark:text-red-400 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+                        Delete
+                    </button>
+<button class="flex-1 h-9 rounded-lg bg-slate-50 dark:bg-slate-700/50 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+                        Edit
+                    </button>
+<button class="flex-1 h-9 rounded-lg bg-primary hover:bg-blue-600 text-white text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                        Approve
+                    </button>
+</div>
+</div>
+<!-- Review Card 2: Standard Pending -->
+<div class="bg-white dark:bg-[#161c27] rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<!-- Header -->
+<div class="flex justify-between items-start">
+<div class="flex gap-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Portrait of a smiling woman" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQbA3ojQ4dFotwOG39kcHbirT5nzKvcvFvNyo2GFJK1SlljE8bIpVuCJuF2DqCPlDMP_oZaL5S1sPfJIUxfY0HQKli8SzJ4zr7BdtG9OhP7yIXWnmQNwZkyymjRR8x4BopIckECZwjlGsY56El8RdszY6WScoM2ZPXxqKmzzpDusMx1B08tS-sfvBzV-C1IzeEjHyNLEWqlW9H-LInEgp05KCNdo26SiZOudRkG93I8bUMeA8ZSCM-9Vf3Vm7DHZG-DfIggRjv6GP_');"></div>
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-none mb-1">Fatima Z.</h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs">To: <span class="text-primary font-medium">Semsar Premium</span></p>
+</div>
+</div>
+<span class="text-slate-400 dark:text-slate-500 text-xs font-medium whitespace-nowrap">4h ago</span>
+</div>
+<!-- Rating -->
+<div class="flex items-center gap-2">
+<div class="flex text-yellow-400 text-sm">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+</div>
+</div>
+<!-- Content -->
+<div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        Excellent service! The apartment view in Nador was exactly as described. Very professional team.
+                    </p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 mt-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="h-9 w-9 rounded-lg bg-red-50 dark:bg-red-500/10 hover:bg-red-100 dark:hover:bg-red-500/20 text-red-600 dark:text-red-400 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+<button class="h-9 w-9 rounded-lg bg-slate-50 dark:bg-slate-700/50 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="flex-1 h-9 rounded-lg bg-primary/10 hover:bg-primary/20 text-primary dark:text-blue-400 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                        Quick Approve
+                    </button>
+</div>
+</div>
+<!-- Review Card 3: Flagged (Scam) -->
+<div class="bg-white dark:bg-[#161c27] rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3 relative overflow-hidden">
+<!-- Flagged Indicator Stripe -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-orange-500"></div>
+<!-- Header -->
+<div class="flex justify-between items-start pl-2">
+<div class="flex gap-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 bg-cover bg-center shrink-0" data-alt="Portrait of a serious man" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVWgi_Qh0ukoIqJ16I2nAS5hYjloDp9zIJLa8htoasLOPvha7G-zN4K5un6F2I30YEdIJN3BFLrdeFODDXfmM0XnCfADjr_x7IuXFWmVVxJUa05RnbK_AQAVZkgpgU3QGUsHWfSB7CxqqNsUxrn1GLJnhLvYK-Lo2coSl9Wo1u8boQDxER8nPYiO0qD4G5ADU-WoJbztAIwYSEjM7k14wMrH_0VZBZ2-miH2oEcpiS-pw76MSg6hU4iZvvqXv-f5l4YHVxkpAFilbD');"></div>
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-none mb-1">Omar H.</h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs">To: <span class="text-primary font-medium">Atlas Homes</span></p>
+</div>
+</div>
+<span class="text-slate-400 dark:text-slate-500 text-xs font-medium whitespace-nowrap">1d ago</span>
+</div>
+<!-- Rating & Badges -->
+<div class="flex items-center gap-2 pl-2">
+<div class="flex text-yellow-400 text-sm">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<div class="px-2 py-0.5 rounded-full bg-orange-500/10 border border-orange-500/20 flex items-center gap-1">
+<span class="material-symbols-outlined text-orange-500 text-[14px]">warning</span>
+<span class="text-orange-500 text-[10px] uppercase font-bold tracking-wide">Suspicious</span>
+</div>
+</div>
+<!-- Content -->
+<div class="pl-2">
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        Call me at 06-12-34-56 for better prices. This guy is too expensive. I have better houses.
+                    </p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 mt-2 pt-3 border-t border-slate-100 dark:border-slate-800 pl-2">
+<button class="flex-1 h-9 rounded-lg bg-red-50 dark:bg-red-500/10 hover:bg-red-100 dark:hover:bg-red-500/20 text-red-600 dark:text-red-400 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+                        Delete
+                    </button>
+<button class="flex-1 h-9 rounded-lg bg-slate-50 dark:bg-slate-700/50 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+                        Edit
+                    </button>
+<button class="flex-1 h-9 rounded-lg bg-slate-50 dark:bg-slate-700/20 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-400 dark:text-slate-500 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-not-allowed opacity-50">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                        Approve
+                    </button>
+</div>
+</div>
+<!-- Review Card 4: Standard Pending -->
+<div class="bg-white dark:bg-[#161c27] rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<!-- Header -->
+<div class="flex justify-between items-start">
+<div class="flex gap-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-500 dark:text-slate-400 font-bold shrink-0">
+                            AB
+                        </div>
+<div>
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-none mb-1">Amine B.</h3>
+<p class="text-slate-500 dark:text-slate-400 text-xs">To: <span class="text-primary font-medium">Luxury Living</span></p>
+</div>
+</div>
+<span class="text-slate-400 dark:text-slate-500 text-xs font-medium whitespace-nowrap">2d ago</span>
+</div>
+<!-- Rating -->
+<div class="flex items-center gap-2">
+<div class="flex text-yellow-400 text-sm">
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px] fill-current">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+</div>
+<!-- Content -->
+<div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        The location is great, right in the center of Nador. However, the elevator wasn't working.
+                    </p>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 mt-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+<button class="h-9 w-9 rounded-lg bg-red-50 dark:bg-red-500/10 hover:bg-red-100 dark:hover:bg-red-500/20 text-red-600 dark:text-red-400 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">delete</span>
+</button>
+<button class="h-9 w-9 rounded-lg bg-slate-50 dark:bg-slate-700/50 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="flex-1 h-9 rounded-lg bg-primary/10 hover:bg-primary/20 text-primary dark:text-blue-400 text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+<span class="material-symbols-outlined text-[18px]">check</span>
+                        Quick Approve
+                    </button>
+</div>
+</div>
+<!-- Empty State / End of List visual -->
+<div class="flex flex-col items-center justify-center py-8 opacity-50">
+<span class="material-symbols-outlined text-4xl text-slate-300 dark:text-slate-600 mb-2">check_circle</span>
+<p class="text-slate-400 dark:text-slate-500 text-sm font-medium">You're all caught up!</p>
+</div>
+</div>
+<!-- Floating Action Button (Optional for Batch) -->
+<div class="absolute bottom-6 right-4">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-xl shadow-primary/30 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-2xl">playlist_add_check</span>
+</button>
+</div>
+<!-- Bottom Tab Bar (Mock) -->
+<div class="h-16 bg-white dark:bg-[#161c27] border-t border-slate-100 dark:border-slate-800 flex items-center justify-around px-2 shrink-0 z-20">
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 p-2">
+<span class="material-symbols-outlined text-[24px]">dashboard</span>
+<span class="text-[10px] font-medium">Overview</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-primary p-2">
+<span class="material-symbols-outlined text-[24px] fill-current">rate_review</span>
+<span class="text-[10px] font-medium">Reviews</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 p-2">
+<span class="material-symbols-outlined text-[24px]">people</span>
+<span class="text-[10px] font-medium">Users</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 p-2">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</div>
+</div>
+</div>
+</body></html>

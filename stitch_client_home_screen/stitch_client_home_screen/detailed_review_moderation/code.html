@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detailed Review Moderation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark border-x border-slate-200 dark:border-slate-800">
+<!-- Header -->
+<div class="sticky top-0 z-20 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Ticket #8392</h2>
+<div class="flex items-center justify-end">
+<span class="inline-flex items-center rounded-full bg-yellow-500/10 px-2.5 py-0.5 text-xs font-bold text-yellow-500 ring-1 ring-inset ring-yellow-500/20">Pending</span>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto pb-32">
+<!-- Flag Reason Section -->
+<div class="px-4 pt-6">
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight pb-3">Flag Reason</h3>
+<div class="flex gap-3 flex-wrap">
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-red-500/10 border border-red-500/20 pl-2 pr-4">
+<span class="material-symbols-outlined text-red-500 text-[20px]">flag</span>
+<p class="text-red-500 text-sm font-bold leading-normal">Hate Speech</p>
+</div>
+<div class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-slate-200 dark:bg-slate-800 pl-2 pr-4">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400 text-[20px]">smart_toy</span>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Auto-mod</p>
+</div>
+</div>
+</div>
+<!-- Review Content Card -->
+<div class="px-4 pt-6">
+<h3 class="text-slate-900 dark:text-white tracking-tight text-xl font-bold leading-tight pb-3">Review Content</h3>
+<div class="relative overflow-hidden rounded-xl bg-white dark:bg-[#1C232E] shadow-sm border border-slate-200 dark:border-slate-800">
+<!-- Image Background/Overlay -->
+<div class="h-32 w-full bg-cover bg-center relative" data-alt="Abstract property background pattern" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBv-wcpUHg1hklFpTTJhUokHZZOsS_8cMIXIHiXle6wey8YTlv87A9kSYvNX9qAiGdZSNdWDSA5-taKOoD0FpPI_tQcv0vmV6vtz0Iq0W52z9Qo5FAuj1_29lr3cy_SCOtQ1HdAa78K_a97_ztBHxUF0eePHZ-v-wR84n2NYC24MV-Pn3NJ7sB0sPWaHTDltgCZDYmUmRZ2dGkNxc4HJIANFVgy65caAqJ6zz-V6eVX5B3Y5ldqyNtcfTofkwClwGx1s_LRga_NTo5P');">
+<div class="absolute inset-0 bg-gradient-to-t from-white dark:from-[#1C232E] to-transparent"></div>
+<div class="absolute bottom-3 left-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-500 fill-1" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-slate-900 dark:text-white font-bold text-lg">1.0</span>
+</div>
+</div>
+<div class="p-4 pt-0 relative">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h4 class="text-slate-900 dark:text-white text-lg font-bold">Property #9921 - Nador Centre</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Posted 2 hours ago</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-slate-50 dark:bg-[#11161F] border border-slate-200 dark:border-slate-700/50">
+<p class="text-slate-700 dark:text-slate-200 text-base leading-relaxed">
+                                "This is an absolute scam! The photos were fake and he asked for money upfront before even showing the apartment. The Semsar was rude when I asked for verification. Do not trust!"
+                            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Profiles Split View -->
+<div class="px-4 pt-6 grid grid-cols-2 gap-4">
+<!-- Reviewer (Accused) -->
+<div class="flex flex-col gap-3">
+<h4 class="text-slate-900 dark:text-white text-sm font-bold uppercase tracking-wider opacity-70">Reviewer</h4>
+<div class="flex flex-col rounded-xl bg-white dark:bg-[#1C232E] p-4 border border-slate-200 dark:border-slate-800 shadow-sm h-full">
+<div class="flex items-center gap-3 mb-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 bg-cover bg-center" data-alt="Profile picture of reviewer" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBp4EwOSFtSaIsb5gys_kwyQ8rYiYz0IqGm9g7Q-pG8zjUzdXerZKh1rrTbWTo2aHrFlIgu1OJLjI4LMpBdzt52CuE3JkgGja9JsZRAwgbSDRgja4yNC7dW-ILwNxzu3azV5GmNckrFIkuVOTFiOFz4pSS2t0V_OGmNL1TncTI8ePl2Ha_E-6noQ2J2YqgOHm_d8vQrZvhzOvXUdIHwixL6eM9PXo6tIydpX3xsQlVrNkqCAruAbDRtoq-anwS6bB4DZPoDlbZdiPHe');"></div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Client_123</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Joined 2023</span>
+</div>
+</div>
+<div class="mt-auto pt-2 border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-2 text-red-500">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+<span class="text-xs font-bold">3 Previous Flags</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Semsar (Victim) -->
+<div class="flex flex-col gap-3">
+<h4 class="text-slate-900 dark:text-white text-sm font-bold uppercase tracking-wider opacity-70">Semsar</h4>
+<div class="flex flex-col rounded-xl bg-white dark:bg-[#1C232E] p-4 border border-slate-200 dark:border-slate-800 shadow-sm h-full">
+<div class="flex items-center gap-3 mb-3">
+<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 bg-cover bg-center" data-alt="Profile picture of broker" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjsh1KjxgeoGj5_J1ae5xX5X8BoRfODgtkirEkvfmzebklENc7c4WlJehiLV0uWwnIbIpVaPbOEQqQhbf2nRQgVMFqxpFylu-1IiAQQtKNdqVPzsYvlOa0pBaE-zbG4ibQOiNQMjc-_LZIaW6U8w9f09qbWlTaNsgCX_SHjnUqtwzpcojE3dXXwmm811VXLhYPjulQ3rgUWnsBLSHygBusNR6qUVsZq3QQznYUgo4wUGlNjMsOJwuWzwB9bt4atfGtvf16dB8vFFV8');"></div>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Ahmed R.</span>
+<span class="text-xs text-slate-500 dark:text-slate-400">Verified Broker</span>
+</div>
+</div>
+<div class="mt-auto pt-2 border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-2 text-green-500">
+<span class="material-symbols-outlined text-[18px]">trending_up</span>
+<span class="text-xs font-bold">4.8/5 Avg Rating</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Divider -->
+<div class="h-px bg-slate-200 dark:bg-slate-800 mx-4 mt-6"></div>
+<!-- Resolution Toggle -->
+<div class="px-4 py-6 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-base">Mark as Resolved</span>
+<span class="text-slate-500 dark:text-slate-400 text-xs">Close ticket without punitive action</span>
+</div>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary/30 dark:peer-focus:ring-primary/20 rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Sticky Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-10 p-4 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 pb-8">
+<div class="grid grid-cols-2 gap-3 mb-3">
+<button class="flex items-center justify-center gap-2 w-full rounded-xl bg-slate-200 dark:bg-slate-800 px-4 py-3 text-slate-900 dark:text-white font-bold text-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+                    Hide Review
+                </button>
+<button class="flex items-center justify-center gap-2 w-full rounded-xl bg-primary px-4 py-3 text-white font-bold text-sm transition-transform active:scale-95 shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+                    Notify User
+                </button>
+</div>
+<button class="flex items-center justify-center gap-2 w-full rounded-xl border border-red-500/30 text-red-600 dark:text-red-500 font-bold text-sm px-4 py-3 hover:bg-red-500/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">block</span>
+                Permanently Ban User
+            </button>
+</div>
+</div>
+</body></html>

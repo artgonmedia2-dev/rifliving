@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard Overview</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit browsers */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background-color: #cbd5e1;
+            border-radius: 20px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-40 flex items-center justify-between bg-white dark:bg-[#1A202C] px-4 py-3 shadow-sm border-b border-[#e5e7eb] dark:border-[#2d3748]">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full p-2 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-[#111318] dark:text-white" style="font-size: 24px;">menu</span>
+</button>
+<h1 class="text-lg font-bold leading-tight tracking-[-0.015em] text-[#111318] dark:text-white">Admin Overview</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="relative flex size-10 shrink-0 items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700">
+<span class="material-symbols-outlined text-[#616f89] dark:text-gray-300" style="font-size: 24px;">notifications</span>
+<span class="absolute top-2 right-2 size-2 rounded-full bg-red-500 border border-white dark:border-gray-800"></span>
+</button>
+<div class="size-8 rounded-full bg-cover bg-center" data-alt="Admin profile picture placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBCfrkun-zJwQsqktFS5QSAmyjLF5Z0EclYwnY0o1YiOWkGi3wiHM4xHlxmjCnnvVJeRRPopCUKvBzQPHR_MMUXNUagepI52xoapAJCGPFDD1i7XumOj6iYf2FoKU6Opl4EmPbETP0RjNZHG0zxkQ7rXxdFhmWUYZcqnRfc_OLXU-FKdTzvrSxC_HJVYfAKGGobUE1uDrTRFwr-xlhHG3mvNViMLpebjM-rMxFmDVmH5TBRt9PGxNRjYwwjhNf2IGiCl1_WWVLVEFYg");'></div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 px-4 py-6 md:px-6 md:py-8 w-full max-w-4xl mx-auto">
+<!-- Stats Grid -->
+<section class="grid grid-cols-2 gap-4 mb-8">
+<!-- Stat Card 1 -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm border border-[#e5e7eb] dark:border-[#2d3748]">
+<div class="flex items-center justify-between">
+<div class="rounded-lg bg-primary/10 p-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 24px;">group</span>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-50 dark:bg-green-900/30 dark:text-green-400 px-2 py-0.5 rounded-full">+5%</span>
+</div>
+<div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Total Users</p>
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight mt-1">1,240</p>
+</div>
+</div>
+<!-- Stat Card 2 -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm border border-[#e5e7eb] dark:border-[#2d3748]">
+<div class="flex items-center justify-between">
+<div class="rounded-lg bg-orange-100 dark:bg-orange-900/30 p-2">
+<span class="material-symbols-outlined text-orange-600 dark:text-orange-400" style="font-size: 24px;">pending_actions</span>
+</div>
+<span class="text-xs font-bold text-orange-600 bg-orange-50 dark:bg-orange-900/30 dark:text-orange-400 px-2 py-0.5 rounded-full">Urgent</span>
+</div>
+<div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Pending Semsars</p>
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight mt-1">12</p>
+</div>
+</div>
+<!-- Stat Card 3 -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm border border-[#e5e7eb] dark:border-[#2d3748]">
+<div class="flex items-center justify-between">
+<div class="rounded-lg bg-blue-100 dark:bg-blue-900/30 p-2">
+<span class="material-symbols-outlined text-blue-600 dark:text-blue-400" style="font-size: 24px;">home_work</span>
+</div>
+<span class="text-xs font-bold text-green-600 bg-green-50 dark:bg-green-900/30 dark:text-green-400 px-2 py-0.5 rounded-full">+12%</span>
+</div>
+<div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Active Listings</p>
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight mt-1">450</p>
+</div>
+</div>
+<!-- Stat Card 4 -->
+<div class="flex flex-col gap-2 rounded-xl bg-white dark:bg-[#1A202C] p-4 shadow-sm border border-[#e5e7eb] dark:border-[#2d3748]">
+<div class="flex items-center justify-between">
+<div class="rounded-lg bg-red-100 dark:bg-red-900/30 p-2">
+<span class="material-symbols-outlined text-red-600 dark:text-red-400" style="font-size: 24px;">report_problem</span>
+</div>
+<span class="text-xs font-bold text-red-600 bg-red-50 dark:bg-red-900/30 dark:text-red-400 px-2 py-0.5 rounded-full">Alert</span>
+</div>
+<div>
+<p class="text-[#616f89] dark:text-gray-400 text-sm font-medium leading-normal">Reported Ads</p>
+<p class="text-[#111318] dark:text-white text-2xl font-bold leading-tight mt-1">3</p>
+</div>
+</div>
+</section>
+<!-- Pending Verifications Section -->
+<section class="flex flex-col gap-4">
+<div class="flex items-center justify-between px-1">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Pending Verifications</h3>
+<a class="text-primary text-sm font-bold hover:underline" href="#">View All</a>
+</div>
+<div class="flex flex-col gap-3">
+<!-- List Item 1 -->
+<div class="group flex flex-col sm:flex-row sm:items-center gap-4 bg-white dark:bg-[#1A202C] p-4 rounded-xl shadow-sm border border-[#e5e7eb] dark:border-[#2d3748] transition-all hover:shadow-md">
+<div class="flex flex-1 items-center gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Portrait of Ahmed Benali" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAv2OKIlIxhnsSqBojNxlOypmaSwa-0shf5ckiaWiJnaZcnPNO5HV2xr0yHFM6oV1DZ5zUZfcPfiCG1at8tT2vl4wbOa_vB_GGW7ZGrXzAywrm4XPnosc3cYAzbvyW5im51Kdi1LLvdBHgagulj0h3swuPQRYZzCXenkzQoxwxzRuYbU4gJ6Hzwym2KfK9M_K018yqfgLYgPy4iSSbBiV8NJe5M2h9-Q3XKFzW9ZJZOZGtjYiuym9SMC3g0FpJ5JHzHidFudni7WCSL");'></div>
+<div class="absolute -bottom-1 -right-1 flex items-center justify-center bg-blue-100 dark:bg-blue-900 rounded-full h-5 w-5 border border-white dark:border-gray-800">
+<span class="material-symbols-outlined text-primary text-[10px]" style="font-size: 12px;">verified</span>
+</div>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight truncate">Ahmed Benali</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center rounded-md bg-purple-50 dark:bg-purple-900/30 px-2 py-0.5 text-xs font-medium text-purple-700 dark:text-purple-300 ring-1 ring-inset ring-purple-700/10">Semsar</span>
+<span class="text-[#616f89] dark:text-gray-400 text-xs truncate">• 2h ago</span>
+</div>
+</div>
+</div>
+<div class="flex shrink-0 w-full sm:w-auto mt-2 sm:mt-0">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold shadow-sm transition-colors">
+                                Review
+                            </button>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="group flex flex-col sm:flex-row sm:items-center gap-4 bg-white dark:bg-[#1A202C] p-4 rounded-xl shadow-sm border border-[#e5e7eb] dark:border-[#2d3748] transition-all hover:shadow-md">
+<div class="flex flex-1 items-center gap-4">
+<div class="relative shrink-0">
+<div class="flex items-center justify-center h-12 w-12 rounded-full bg-indigo-100 dark:bg-indigo-900 text-indigo-600 dark:text-indigo-300 font-bold text-lg border-2 border-white dark:border-gray-700 shadow-sm">
+                                    NI
+                                </div>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight truncate">Nador Immo Sarl</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center rounded-md bg-blue-50 dark:bg-blue-900/30 px-2 py-0.5 text-xs font-medium text-blue-700 dark:text-blue-300 ring-1 ring-inset ring-blue-700/10">Agency</span>
+<span class="text-[#616f89] dark:text-gray-400 text-xs truncate">• 5h ago</span>
+</div>
+</div>
+</div>
+<div class="flex shrink-0 w-full sm:w-auto mt-2 sm:mt-0">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold shadow-sm transition-colors">
+                                Review
+                            </button>
+</div>
+</div>
+<!-- List Item 3 -->
+<div class="group flex flex-col sm:flex-row sm:items-center gap-4 bg-white dark:bg-[#1A202C] p-4 rounded-xl shadow-sm border border-[#e5e7eb] dark:border-[#2d3748] transition-all hover:shadow-md">
+<div class="flex flex-1 items-center gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Portrait of Fatima Zahra" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDwYeGRlP5e0iPZzRIynFP-3hgVeHtO2iKTPfYnMzfrcVLnA73sY2Z1wwAXnM0TJOfxoVvV6JBVF-kpmGVtDeGWgFBDnZWtLGocjlm_FGsydo7uV3PGIkyvLaKER3cMzedVK6yE0wUtvDK1KJWlS8JwEeu-B2fElJaEpy2Dyw7XhL2LVopnvB8duNxHs5KM_K4g6Q1yJlA41PcPBlgO3KWstuJBzEd9vL1zbjq1jh-R6H0KcvYpQNlBOc40YAtasTJzwjlCRP9E5obu");'></div>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight truncate">Fatima Zahra</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center rounded-md bg-gray-100 dark:bg-gray-700 px-2 py-0.5 text-xs font-medium text-gray-600 dark:text-gray-300 ring-1 ring-inset ring-gray-500/10">Owner</span>
+<span class="text-[#616f89] dark:text-gray-400 text-xs truncate">• 1 day ago</span>
+</div>
+</div>
+</div>
+<div class="flex shrink-0 w-full sm:w-auto mt-2 sm:mt-0">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold shadow-sm transition-colors">
+                                Review
+                            </button>
+</div>
+</div>
+<!-- List Item 4 -->
+<div class="group flex flex-col sm:flex-row sm:items-center gap-4 bg-white dark:bg-[#1A202C] p-4 rounded-xl shadow-sm border border-[#e5e7eb] dark:border-[#2d3748] transition-all hover:shadow-md">
+<div class="flex flex-1 items-center gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-12 w-12 border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Portrait of Youssef Amrani" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBg5ed9c1cE4TYNF8VY8MHzq9rlDh2MSD5u60V9qdRvpi6TjjZi3aVsCdQ0yU1Z1qxcBLjNE4IejVjvJl9gYvIMs_rHC35v4iItCxGu51cH0HGXcDZ0Cr6QRXk2pmEA3VLIULV9aHo13ErNA_vimH_PARcvwOaxKT4v7QpKeUA8CJbyHkhLu5x194Z7xq4vTyfeSc2rgeQcl-VfByavqkKzneWGgLvYfjnXnwZZK-oeTVdwqUf2itFwFx3O659BHU9qx5NOJNkMdtB");'></div>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<p class="text-[#111318] dark:text-white text-base font-bold leading-tight truncate">Youssef Amrani</p>
+<div class="flex items-center gap-2 mt-1">
+<span class="inline-flex items-center rounded-md bg-purple-50 dark:bg-purple-900/30 px-2 py-0.5 text-xs font-medium text-purple-700 dark:text-purple-300 ring-1 ring-inset ring-purple-700/10">Semsar</span>
+<span class="text-[#616f89] dark:text-gray-400 text-xs truncate">• 2 days ago</span>
+</div>
+</div>
+</div>
+<div class="flex shrink-0 w-full sm:w-auto mt-2 sm:mt-0">
+<button class="flex w-full sm:w-auto min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary hover:bg-primary/90 text-white text-sm font-bold shadow-sm transition-colors">
+                                Review
+                            </button>
+</div>
+</div>
+</div>
+</section>
+<div class="h-20"></div>
+</main>
+<!-- Navigation Drawer (Overlay) - Hidden by default, would be toggled via JS in a real app -->
+<!-- For this static generation, I will hide it but structure it correctly. 
+             If it were open, `hidden` would be removed and `z-50` applied. -->
+<div aria-hidden="true" class="fixed inset-0 z-50 hidden" id="nav-drawer">
+<div class="absolute inset-0 bg-black/40 backdrop-blur-sm transition-opacity"></div>
+<div class="absolute left-0 top-0 h-full w-3/4 max-w-xs bg-white dark:bg-[#1A202C] p-6 shadow-xl transition-transform">
+<div class="mb-8 flex items-center justify-between">
+<p class="text-[#111318] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Admin Panel</p>
+<button class="rounded-full p-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[#111318] dark:text-white">close</span>
+</button>
+</div>
+<ul class="flex flex-col gap-2">
+<li class="flex h-12 items-center gap-4 rounded-lg px-4 bg-primary/10 text-primary">
+<span class="material-symbols-outlined" style="font-size: 24px;">dashboard</span>
+<p class="text-base font-bold leading-tight truncate">Dashboard</p>
+</li>
+<li class="flex h-12 items-center gap-4 rounded-lg px-4 text-[#111318] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">group</span>
+<p class="text-base font-bold leading-tight truncate">Users</p>
+</li>
+<li class="flex h-12 items-center gap-4 rounded-lg px-4 text-[#111318] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">home_work</span>
+<p class="text-base font-bold leading-tight truncate">Listings</p>
+</li>
+<li class="flex h-12 items-center gap-4 rounded-lg px-4 text-[#111318] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">report</span>
+<p class="text-base font-bold leading-tight truncate">Reports</p>
+</li>
+<li class="mt-4 border-t border-gray-100 dark:border-gray-800 pt-4 flex h-12 items-center gap-4 rounded-lg px-4 text-[#111318] dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">settings</span>
+<p class="text-base font-bold leading-tight truncate">Settings</p>
+</li>
+<li class="flex h-12 items-center gap-4 rounded-lg px-4 text-red-600 hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">logout</span>
+<p class="text-base font-bold leading-tight truncate">Logout</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</body></html>

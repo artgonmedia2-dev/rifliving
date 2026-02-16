@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Calendar Schedule</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0b50da",
+                        "primary-dark": "#083bb0",
+                        "secondary": "#3b82f6",
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#111318",
+                        "surface-dark": "#1b1f27",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col mx-auto max-w-md bg-background-light dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Header -->
+<header class="flex items-center justify-between px-4 py-4 pt-12 sticky top-0 z-30 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+<div class="flex flex-col">
+<div class="text-sm font-medium text-primary">Semsar Schedule</div>
+<div class="flex items-center gap-2">
+<h2 class="text-xl font-bold leading-tight tracking-tight">October 2023</h2>
+<span class="material-symbols-outlined text-gray-500 text-xl cursor-pointer">expand_more</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="relative p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="relative p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+<span class="absolute top-2 right-2 h-2 w-2 rounded-full bg-red-500 border border-background-dark"></span>
+</button>
+</div>
+</header>
+<!-- Weekly Date Scroller -->
+<div class="py-4 bg-background-light dark:bg-background-dark z-20 shadow-sm border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-between overflow-x-auto no-scrollbar px-4 gap-3">
+<!-- Day Item: Past -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl p-2 transition-colors hover:bg-gray-200 dark:hover:bg-surface-dark group">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Mon</span>
+<span class="text-lg font-bold text-gray-700 dark:text-gray-300">09</span>
+</button>
+<!-- Day Item: Past -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl p-2 transition-colors hover:bg-gray-200 dark:hover:bg-surface-dark group">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Tue</span>
+<span class="text-lg font-bold text-gray-700 dark:text-gray-300">10</span>
+</button>
+<!-- Day Item: Active -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl bg-primary p-2 shadow-lg shadow-primary/40 transform scale-105">
+<span class="text-xs font-medium text-white/90">Wed</span>
+<span class="text-lg font-bold text-white">11</span>
+<div class="h-1 w-1 rounded-full bg-white mt-1"></div>
+</button>
+<!-- Day Item: Future -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl p-2 transition-colors hover:bg-gray-200 dark:hover:bg-surface-dark group">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Thu</span>
+<span class="text-lg font-bold text-gray-700 dark:text-gray-300">12</span>
+</button>
+<!-- Day Item: Future -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl p-2 transition-colors hover:bg-gray-200 dark:hover:bg-surface-dark group">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Fri</span>
+<span class="text-lg font-bold text-gray-700 dark:text-gray-300">13</span>
+</button>
+<!-- Day Item: Future -->
+<button class="flex min-w-[56px] flex-col items-center justify-center gap-1 rounded-2xl p-2 transition-colors hover:bg-gray-200 dark:hover:bg-surface-dark group">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400">Sat</span>
+<span class="text-lg font-bold text-gray-700 dark:text-gray-300">14</span>
+</button>
+</div>
+</div>
+<!-- Main Timeline Area -->
+<div class="flex-1 overflow-y-auto relative no-scrollbar pb-24">
+<!-- Timeline Grid -->
+<div class="relative min-h-[800px] w-full pt-4">
+<!-- Current Time Indicator Line (example at 10:15) -->
+<div class="absolute top-[170px] left-0 w-full z-10 flex items-center pointer-events-none">
+<div class="w-16 text-right pr-3 text-xs font-bold text-primary">10:15</div>
+<div class="flex-1 h-[2px] bg-primary relative">
+<div class="absolute -left-1 -top-[3px] h-2 w-2 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- 09:00 AM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3 pt-[-6px]">
+<span class="text-xs font-medium text-gray-500">09:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Appointment Block -->
+<div class="absolute top-2 left-0 right-4 h-20 bg-primary rounded-xl p-3 shadow-sm border-l-4 border-white/30 cursor-pointer hover:brightness-110 transition-all active:scale-[0.98]">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="text-sm font-bold text-white leading-tight">Villa Al Aroui Visit</h3>
+<div class="flex items-center gap-1 mt-1 text-blue-100">
+<span class="material-symbols-outlined text-[14px]">person</span>
+<span class="text-xs font-medium">Client: Karim Benali</span>
+</div>
+</div>
+<div class="h-6 w-6 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px]">key</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 10:00 AM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">10:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Empty slot guide lines -->
+<div class="absolute inset-0 border-l border-dashed border-gray-200 dark:border-gray-800/50"></div>
+</div>
+</div>
+<!-- 11:00 AM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">11:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Personal Task Block -->
+<div class="absolute top-2 left-0 w-3/4 h-16 bg-surface-dark dark:bg-surface-dark border border-gray-200 dark:border-gray-700 rounded-xl p-3 shadow-sm cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-800 transition-all">
+<div class="flex items-center gap-3">
+<div class="h-8 w-1 bg-amber-500 rounded-full"></div>
+<div>
+<h3 class="text-sm font-bold text-gray-800 dark:text-white leading-tight">Office: Paperwork</h3>
+<span class="text-xs text-gray-500 dark:text-gray-400">Contracts review</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- 12:00 PM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">12:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Lunch Block -->
+<div class="absolute top-4 left-4 right-12 h-12 bg-gray-100 dark:bg-gray-800/50 rounded-lg flex items-center justify-center border border-transparent dark:border-gray-700/50">
+<span class="text-xs font-medium text-gray-500 dark:text-gray-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">restaurant</span> Lunch Break
+                            </span>
+</div>
+</div>
+</div>
+<!-- 01:00 PM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">13:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<div class="absolute inset-0 border-l border-dashed border-gray-200 dark:border-gray-800/50"></div>
+</div>
+</div>
+<!-- 02:00 PM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">14:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Appointment Block 2 -->
+<div class="absolute top-0 left-0 right-4 h-32 bg-[#4c1d95] dark:bg-[#5b21b6] rounded-xl p-3 shadow-sm border-l-4 border-white/30 cursor-pointer z-10">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-sm font-bold text-white leading-tight">Apt Downtown Visit</h3>
+<div class="bg-white/20 px-1.5 py-0.5 rounded text-[10px] text-white font-bold">VIP</div>
+</div>
+<div class="flex items-center gap-1 text-purple-100 mb-2">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+<span class="text-xs font-medium truncate">Rue 12, Nador City Center</span>
+</div>
+<div class="flex -space-x-2 overflow-hidden pt-2">
+<div class="inline-block h-6 w-6 rounded-full ring-2 ring-[#5b21b6] bg-gray-300 bg-cover bg-center" data-alt="Portrait of Sarah the client" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDI7ZDX_nWfcRsINnLAoTYZMku6By5JvuHI1tjBXkML3vuhmMsViVXnA86iN286xWmWzBBhD3GpT17WKTA4EKePm0VslJLNzhS1tuRMl_YLcoUBd6ybD_-HmkvabrVIJgUf29Eo4VvfoOOGFB8EbiTEkB2KdPxcW8mxL5ozXp4_2mGmIv7sKoez0dpJ0NaR8LYk0ULavRPvc3TyORsmUlkAGl0Q-Fq622Yyql1LLwHfa_g8bNd7gpbsrpPYHzxwMNifIU4sElkwV5EC')"></div>
+<div class="inline-block h-6 w-6 rounded-full ring-2 ring-[#5b21b6] bg-gray-300 bg-cover bg-center" data-alt="Portrait of colleague Ahmed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAL1__TogrOm9d5fUPNlDidZL87-k2fmTptUj_ELDXfDTyLO-jNVDP0CcDJUu1FyGvKMV73Pq2Yz90u-L9TWZOJGCRRJWoapmK28usmyjEWuZqtlv_-NlvSztAoPHbBvrf2GWILFQ6IScYD6h7wYuvnZ3V1d4gLWDThJDEvKwfGUndrE0BTwitraP5xNh6ZQ2Uqj9bi7PQtH4Qav8Sq-1F0KUIJwFPido4IFXk4-R9ntelbEHIIYrzYG5YOsWV96Lj4Ahn0Yq8vd2YT')"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- 03:00 PM (Covered by block above) -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">15:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+</div>
+</div>
+<!-- 04:00 PM -->
+<div class="flex w-full h-24 group">
+<div class="w-16 flex-shrink-0 flex flex-col items-end pr-3">
+<span class="text-xs font-medium text-gray-500">16:00</span>
+</div>
+<div class="flex-1 border-t border-gray-200 dark:border-gray-800 relative pr-4">
+<!-- Appointment Block 3 -->
+<div class="absolute top-4 left-0 right-4 h-16 bg-teal-600 rounded-xl p-3 shadow-sm border-l-4 border-white/30 cursor-pointer">
+<div class="flex justify-between items-center h-full">
+<div>
+<h3 class="text-sm font-bold text-white leading-tight">Key Handover</h3>
+<span class="text-xs text-teal-100">Villa 404, Selouane</span>
+</div>
+<span class="material-symbols-outlined text-white/80">vpn_key</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Action Button -->
+<div class="absolute bottom-24 right-4 z-40">
+<button class="h-14 w-14 rounded-full bg-primary text-white shadow-lg shadow-primary/40 flex items-center justify-center transform transition hover:scale-110 hover:bg-primary-dark active:scale-95">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<!-- Quick Action Drawer (Simulated Open State for Demo) -->
+<!-- In a real app, this would be hidden by default and toggleable -->
+<div class="absolute bottom-0 left-0 right-0 z-50 transform translate-y-[100%] transition-transform duration-300 ease-out" id="action-drawer">
+<!-- Backdrop -->
+<div class="absolute inset-0 bg-black/50 backdrop-blur-sm -z-10 h-screen -top-[100vh]" onclick="document.getElementById('action-drawer').classList.add('translate-y-[100%]')"></div>
+<div class="bg-background-light dark:bg-surface-dark rounded-t-3xl shadow-[0_-8px_30px_rgba(0,0,0,0.3)] p-6 pb-8 border-t border-gray-200 dark:border-gray-700">
+<div class="w-12 h-1.5 bg-gray-300 dark:bg-gray-600 rounded-full mx-auto mb-6"></div>
+<div class="flex items-start gap-4 mb-6">
+<div class="h-12 w-12 rounded-xl bg-primary/20 flex items-center justify-center flex-shrink-0 text-primary">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<div>
+<h3 class="text-lg font-bold text-gray-900 dark:text-white">Villa Al Aroui Visit</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm">09:30 AM - 10:30 AM</p>
+<div class="flex items-center gap-1 text-sm text-primary mt-1 font-medium">
+<span class="material-symbols-outlined text-sm">person</span>
+                            Karim Benali
+                        </div>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-4">
+<button class="flex flex-col items-center gap-2 group">
+<div class="h-12 w-12 rounded-full bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">call</span>
+</div>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300">Call</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="h-12 w-12 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">directions</span>
+</div>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300">Route</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="h-12 w-12 rounded-full bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">edit_calendar</span>
+</div>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300">Reschedule</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="h-12 w-12 rounded-full bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 flex items-center justify-center group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">cancel</span>
+</div>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-300">Cancel</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="h-20 bg-background-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 flex items-center justify-around px-2 z-40 pb-4">
+<a class="flex flex-col items-center justify-center w-16 h-full gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+<span class="text-[10px] font-bold">Schedule</span>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-full gap-1 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors" href="#">
+<span class="material-symbols-outlined">apartment</span>
+<span class="text-[10px] font-medium">Properties</span>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-full gap-1 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center justify-center w-16 h-full gap-1 text-gray-400 hover:text-gray-600 dark:hover:text-gray-200 transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+<!-- Small JS to demonstrate Drawer Interaction -->
+<script>
+            // Simple logic to show the drawer when the first appointment is clicked
+            const appointmentBlocks = document.querySelectorAll('.bg-primary.rounded-xl'); // Select blue blocks
+            const drawer = document.getElementById('action-drawer');
+            
+            if(appointmentBlocks.length > 0 && drawer) {
+                appointmentBlocks[0].addEventListener('click', () => {
+                    drawer.classList.remove('translate-y-[100%]');
+                });
+            }
+        </script>
+</div>
+</body></html>

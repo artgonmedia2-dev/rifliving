@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nador Real Estate - Search</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec", // Brand Blue
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0a101f", // Midnight Blue (Darker)
+                        "surface-dark": "#162032", // Card/Surface Color (Lighter Midnight)
+                        "surface-elevated": "#1e2a42", // Elevated elements
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-gray-100 antialiased selection:bg-primary/20">
+<div class="mx-auto flex h-full min-h-screen w-full max-w-md flex-col bg-white dark:bg-background-dark shadow-xl overflow-hidden pb-20">
+<header class="sticky top-0 z-20 flex items-center justify-between bg-white/90 dark:bg-background-dark/95 px-4 py-4 backdrop-blur-md border-b border-transparent dark:border-white/5">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary dark:bg-primary dark:text-white">
+<span class="material-symbols-outlined" style="font-size: 24px;">apartment</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white">Nador Immo</h1>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-slate-600 hover:bg-slate-100 dark:text-gray-300 dark:bg-surface-dark dark:hover:bg-surface-elevated transition-colors border dark:border-white/10">
+<span class="material-symbols-outlined" style="font-size: 26px;">notifications</span>
+<span class="absolute top-4 right-4 h-2.5 w-2.5 rounded-full border-2 border-white dark:border-surface-dark bg-red-500"></span>
+</button>
+</header>
+<div class="flex flex-col gap-4 px-4 pb-4 pt-2">
+<div class="relative flex w-full items-center">
+<div class="pointer-events-none absolute left-4 flex items-center text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="h-12 w-full rounded-xl border-none bg-slate-100 pl-11 pr-12 text-base font-medium text-slate-900 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-primary dark:bg-surface-dark dark:text-white dark:placeholder-gray-400 shadow-sm dark:shadow-none ring-1 ring-transparent dark:ring-white/10 dark:focus:ring-primary" placeholder="Rechercher à Nador..." type="text"/>
+<button class="absolute right-2 flex h-8 w-8 items-center justify-center rounded-lg bg-white text-slate-600 shadow-sm dark:bg-surface-elevated dark:text-gray-200 dark:shadow-none hover:bg-slate-50 dark:hover:bg-surface-elevated/80">
+<span class="material-symbols-outlined" style="font-size: 20px;">tune</span>
+</button>
+</div>
+<div class="rounded-xl bg-slate-100 p-1 dark:bg-surface-dark ring-1 ring-transparent dark:ring-white/5">
+<div class="grid grid-cols-2 gap-1">
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="type" type="radio" value="buy"/>
+<div class="flex h-9 w-full items-center justify-center rounded-lg text-sm font-semibold text-slate-500 transition-all peer-checked:bg-white peer-checked:text-primary peer-checked:shadow-sm dark:text-gray-400 dark:peer-checked:bg-primary dark:peer-checked:text-white dark:peer-checked:shadow-none">
+                            Vente
+                        </div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="type" type="radio" value="rent"/>
+<div class="flex h-9 w-full items-center justify-center rounded-lg text-sm font-semibold text-slate-500 transition-all peer-checked:bg-white peer-checked:text-primary peer-checked:shadow-sm dark:text-gray-400 dark:peer-checked:bg-primary dark:peer-checked:text-white dark:peer-checked:shadow-none">
+                            Location
+                        </div>
+</label>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-1 hide-scrollbar -mx-4 px-4">
+<button class="flex shrink-0 items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-white shadow-md shadow-primary/20 hover:bg-blue-600 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-size: 18px;">map</span>
+                    Carte
+                </button>
+<button class="flex shrink-0 items-center rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-200 dark:bg-surface-dark dark:text-gray-300 dark:hover:bg-surface-elevated dark:border dark:border-white/10 transition-colors">
+                    Al Matar
+                </button>
+<button class="flex shrink-0 items-center rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-200 dark:bg-surface-dark dark:text-gray-300 dark:hover:bg-surface-elevated dark:border dark:border-white/10 transition-colors">
+                    Nador Jadid
+                </button>
+<button class="flex shrink-0 items-center rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-200 dark:bg-surface-dark dark:text-gray-300 dark:hover:bg-surface-elevated dark:border dark:border-white/10 transition-colors">
+                    Centre Ville
+                </button>
+<button class="flex shrink-0 items-center rounded-full bg-slate-100 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-200 dark:bg-surface-dark dark:text-gray-300 dark:hover:bg-surface-elevated dark:border dark:border-white/10 transition-colors">
+                    Ouled Mimoun
+                </button>
+</div>
+</div>
+<main class="flex flex-col gap-6 px-4 pb-6">
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg ring-1 ring-black/5 dark:bg-surface-dark dark:ring-white/10 transition-transform active:scale-[0.98]">
+<div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-surface-elevated">
+<div class="absolute left-3 top-3 z-10 rounded-md bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-slate-900 backdrop-blur-sm shadow-sm dark:bg-background-dark/80 dark:text-white border dark:border-white/20">
+                        Nouveau
+                    </div>
+<button class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-md transition hover:bg-white hover:text-red-500">
+<span class="material-symbols-outlined" style="font-size: 20px;">favorite</span>
+</button>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Modern apartment interior with white walls and wooden floor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZSmAvIlDtojri2f2bJnCbZeb0bFcqR9uV4ps13Mre89g8paE8Gcxt7xTLk27SxrAdC8XaVPM-DeA9qbJl7bo2dtR2u9sN4PQF1kzN_Ya4-q8zIFR62Z4rjwmtBL0krlhLWuMqw1rMMFWjzxK03PQpj1neQAWohPu6Vy7LLxAJvh9N87jsntjBtyKDuKN6yj9-kbP7Gp4KC-toOmLuFZIV98QU_Hk8W15Wiu45uE1cS35BFp4SwrEX5zb2RcFQDWutTalrHR63b738');"></div>
+</div>
+<div class="flex flex-col p-4">
+<div class="mb-1 flex items-start justify-between">
+<div>
+<h3 class="text-xl font-extrabold text-primary dark:text-blue-400">1,200,000 MAD</h3>
+<p class="mt-0.5 text-base font-semibold text-slate-900 dark:text-white">Appartement Moderne</p>
+</div>
+</div>
+<div class="mb-4 flex items-center text-slate-500 dark:text-gray-400">
+<span class="material-symbols-outlined mr-1" style="font-size: 18px;">location_on</span>
+<span class="text-sm font-medium">Hay Al Matar, Nador</span>
+</div>
+<div class="flex items-center gap-4 border-t border-slate-100 pt-3 dark:border-white/10">
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bed</span>
+<span class="text-sm font-semibold">3</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bathtub</span>
+<span class="text-sm font-semibold">2</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">square_foot</span>
+<span class="text-sm font-semibold">120m²</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg ring-1 ring-black/5 dark:bg-surface-dark dark:ring-white/10 transition-transform active:scale-[0.98]">
+<div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-surface-elevated">
+<div class="absolute left-3 top-3 z-10 rounded-md bg-green-500/90 px-2 py-1 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-sm shadow-sm dark:bg-green-600/90">
+                        Meublé
+                    </div>
+<button class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-md transition hover:bg-white hover:text-red-500">
+<span class="material-symbols-outlined" style="font-size: 20px;">favorite</span>
+</button>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Bright modern living room with large windows" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCixSG1wLiIifuuj-d4E2ylcwRyMUEF7n_szYzZGs4Li1bo3ekbpLnin8htUwMb65DY7OVXSXxQ7RPTyo4YzjaSdNgVm5gnGjOn5k_iUpAE-7SPbZ3OXgvEIVx5LvGGYZ4buLEb8nNz-TA8tAmvKZH8wBNZ8tZK0KbOptoJdtNVegsCcBc3K5HUlMMbIHSnT1FUUpicekpR9JtGAbPp8YXGtCNMsSI74ZUlqR5ogPb1j9qlzmQyW61EUP2X11XHO_FYQyB8Z4i-6hc6');"></div>
+</div>
+<div class="flex flex-col p-4">
+<div class="mb-1 flex items-start justify-between">
+<div>
+<h3 class="text-xl font-extrabold text-primary dark:text-blue-400">8,500 MAD <span class="text-sm font-medium text-slate-500 dark:text-gray-400">/ mois</span></h3>
+<p class="mt-0.5 text-base font-semibold text-slate-900 dark:text-white">Villa avec Piscine</p>
+</div>
+</div>
+<div class="mb-4 flex items-center text-slate-500 dark:text-gray-400">
+<span class="material-symbols-outlined mr-1" style="font-size: 18px;">location_on</span>
+<span class="text-sm font-medium">Nador Jadid</span>
+</div>
+<div class="flex items-center gap-4 border-t border-slate-100 pt-3 dark:border-white/10">
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bed</span>
+<span class="text-sm font-semibold">4</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bathtub</span>
+<span class="text-sm font-semibold">3</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">square_foot</span>
+<span class="text-sm font-semibold">250m²</span>
+</div>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-lg ring-1 ring-black/5 dark:bg-surface-dark dark:ring-white/10 transition-transform active:scale-[0.98]">
+<div class="relative aspect-[4/3] w-full overflow-hidden bg-slate-200 dark:bg-surface-elevated">
+<button class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-md transition hover:bg-white hover:text-red-500">
+<span class="material-symbols-outlined" style="font-size: 20px;">favorite</span>
+</button>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Small cozy kitchen with white cabinets" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCOeKVO-zvS8G227dz9_e_XtYsXDLlB1KxUYGcv6Dyy99wX21-jcIG3Nggz8IrEvgu_M7UtAjt7d7ROxs582rIJ4Uwvt-75OVzyzPr29DUMDaIzRtkaXAkZ0Cu-CHz20SKwLc_-CnPK5CqwmAwfoEBblrIkkJ8jGn6sR5vCNpEyYZ53D0jPkgB_iPGh_vRd6R8oy7f8AZPlVKI3LUtQKXNnGnqkeIsEmXB3u3235abI-aHFreSOj1r0S0bnRpuyU_-MQwhKrpBxz1bG');"></div>
+</div>
+<div class="flex flex-col p-4">
+<div class="mb-1 flex items-start justify-between">
+<div>
+<h3 class="text-xl font-extrabold text-primary dark:text-blue-400">650,000 MAD</h3>
+<p class="mt-0.5 text-base font-semibold text-slate-900 dark:text-white">Studio Économique</p>
+</div>
+</div>
+<div class="mb-4 flex items-center text-slate-500 dark:text-gray-400">
+<span class="material-symbols-outlined mr-1" style="font-size: 18px;">location_on</span>
+<span class="text-sm font-medium">Ouled Mimoun</span>
+</div>
+<div class="flex items-center gap-4 border-t border-slate-100 pt-3 dark:border-white/10">
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bed</span>
+<span class="text-sm font-semibold">1</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">bathtub</span>
+<span class="text-sm font-semibold">1</span>
+</div>
+<div class="flex items-center gap-1.5 text-slate-600 dark:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 20px;">square_foot</span>
+<span class="text-sm font-semibold">55m²</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 z-30 flex w-full max-w-md items-center justify-around border-t border-slate-200 bg-white/95 px-2 pb-5 pt-3 backdrop-blur-lg dark:border-white/5 dark:bg-background-dark/95">
+<button class="group flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined fill-1" style="font-variation-settings: 'FILL' 1; font-size: 26px;">home</span>
+<span class="text-[10px] font-bold">Accueil</span>
+</button>
+<button class="group flex flex-col items-center gap-1 text-slate-400 hover:text-slate-600 dark:text-gray-500 dark:hover:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 26px;">favorite</span>
+<span class="text-[10px] font-medium">Favoris</span>
+</button>
+<button class="group flex flex-col items-center gap-1 text-slate-400 hover:text-slate-600 dark:text-gray-500 dark:hover:text-gray-300">
+<div class="relative">
+<span class="material-symbols-outlined" style="font-size: 26px;">chat</span>
+<span class="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full border border-white bg-primary dark:border-surface-dark"></span>
+</div>
+<span class="text-[10px] font-medium">Messages</span>
+</button>
+<button class="group flex flex-col items-center gap-1 text-slate-400 hover:text-slate-600 dark:text-gray-500 dark:hover:text-gray-300">
+<span class="material-symbols-outlined" style="font-size: 26px;">person</span>
+<span class="text-[10px] font-medium">Profil</span>
+</button>
+</nav>
+</div>
+
+</body></html>

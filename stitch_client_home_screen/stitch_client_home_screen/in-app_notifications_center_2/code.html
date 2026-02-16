@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Notifications Center</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex flex-col min-h-screen max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between p-4 pb-2">
+<h2 class="text-[#111318] dark:text-white text-2xl font-bold leading-tight tracking-tight flex-1">Notifications</h2>
+<div class="flex items-center justify-end">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-[#111318] dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</button>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="px-4 pb-4 pt-2 overflow-x-auto no-scrollbar">
+<div class="flex gap-3">
+<!-- Active State -->
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-4 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="text-sm font-bold">All</span>
+</button>
+<!-- Inactive States -->
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-gray-200 px-4 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span class="text-sm font-medium">Visits</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-gray-200 px-4 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">credit_card</span>
+<span class="text-sm font-medium">Payments</span>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 text-[#111318] dark:text-gray-200 px-4 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span>
+<span class="text-sm font-medium">Messages</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Notification List -->
+<main class="flex-1 flex flex-col">
+<!-- Today Section Header -->
+<div class="px-4 py-3 bg-gray-50 dark:bg-gray-900/50">
+<p class="text-xs font-bold text-gray-500 uppercase tracking-wider">New</p>
+</div>
+<!-- Item 1: Unread Visit -->
+<div class="group flex gap-4 p-4 border-b border-gray-100 dark:border-gray-800 bg-primary/5 dark:bg-primary/10 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors cursor-pointer relative">
+<div class="flex items-start">
+<div class="flex items-center justify-center rounded-full bg-blue-100 dark:bg-blue-900/30 shrink-0 h-10 w-10 text-primary">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col justify-start">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-[#111318] dark:text-white text-base font-bold leading-tight">Visit Confirmed: Villa Nador</h3>
+<span class="text-primary text-xs font-semibold whitespace-nowrap ml-2">Now</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-snug line-clamp-2">The client has confirmed the visit for tomorrow at 10:00 AM. Please arrive 10 minutes early.</p>
+</div>
+<!-- Unread Dot Indicator -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 opacity-100">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Item 2: Unread Payment -->
+<div class="group flex gap-4 p-4 border-b border-gray-100 dark:border-gray-800 bg-primary/5 dark:bg-primary/10 hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors cursor-pointer relative">
+<div class="flex items-start">
+<div class="flex items-center justify-center rounded-full bg-green-100 dark:bg-green-900/30 shrink-0 h-10 w-10 text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined text-xl">payments</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col justify-start">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-[#111318] dark:text-white text-base font-bold leading-tight">Payment Received</h3>
+<span class="text-gray-500 text-xs font-medium whitespace-nowrap ml-2">1h ago</span>
+</div>
+<p class="text-gray-600 dark:text-gray-300 text-sm font-normal leading-snug line-clamp-2">Monthly rent transfer for Apartment 4B has been validated by the bank.</p>
+</div>
+<!-- Unread Dot Indicator -->
+<div class="absolute right-4 top-1/2 -translate-y-1/2 opacity-100">
+<div class="h-2 w-2 rounded-full bg-primary"></div>
+</div>
+</div>
+<!-- Earlier Section Header -->
+<div class="px-4 py-3 bg-gray-50 dark:bg-gray-900/50 border-t border-gray-100 dark:border-gray-800">
+<p class="text-xs font-bold text-gray-500 uppercase tracking-wider">Earlier</p>
+</div>
+<!-- Item 3: Read Message -->
+<div class="group flex gap-4 p-4 border-b border-gray-100 dark:border-gray-800 bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors cursor-pointer">
+<div class="flex items-start">
+<div class="flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 shrink-0 h-10 w-10 text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col justify-start">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-[#111318] dark:text-white text-base font-semibold leading-tight">New Message from Broker</h3>
+<span class="text-gray-400 text-xs font-medium whitespace-nowrap ml-2">Yesterday</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-snug line-clamp-2">Please review the attached contract update regarding the downtown property listing.</p>
+</div>
+</div>
+<!-- Item 4: Read Visit -->
+<div class="group flex gap-4 p-4 border-b border-gray-100 dark:border-gray-800 bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors cursor-pointer">
+<div class="flex items-start">
+<div class="flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 shrink-0 h-10 w-10 text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col justify-start">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-[#111318] dark:text-white text-base font-semibold leading-tight">Visit Cancelled: Studio 5</h3>
+<span class="text-gray-400 text-xs font-medium whitespace-nowrap ml-2">2d ago</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-snug line-clamp-2">The prospective tenant has cancelled the viewing scheduled for Tuesday.</p>
+</div>
+</div>
+<!-- Item 5: Read System -->
+<div class="group flex gap-4 p-4 border-b border-gray-100 dark:border-gray-800 bg-white dark:bg-background-dark hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors cursor-pointer">
+<div class="flex items-start">
+<div class="flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-800 shrink-0 h-10 w-10 text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-xl">security</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col justify-start">
+<div class="flex justify-between items-start mb-1">
+<h3 class="text-[#111318] dark:text-white text-base font-semibold leading-tight">Security Alert</h3>
+<span class="text-gray-400 text-xs font-medium whitespace-nowrap ml-2">5d ago</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-snug line-clamp-2">New login detected from a new device in Oujda.</p>
+</div>
+</div>
+<!-- Empty State Spacer (Visual Balance) -->
+<div class="h-20 bg-white dark:bg-background-dark"></div>
+</main>
+</div>
+</body></html>

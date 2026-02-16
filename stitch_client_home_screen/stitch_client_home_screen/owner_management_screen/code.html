@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Owner Management Screen</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1e2532",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        /* Custom scrollbar hiding for clean UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-white dark:bg-background-dark/95 backdrop-blur-md px-4 py-3 border-b border-gray-100 dark:border-gray-800 transition-colors">
+<h1 class="text-xl font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white">My Listings</h1>
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full size-10 bg-gray-50 dark:bg-surface-dark text-slate-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-full size-10 overflow-hidden border border-gray-200 dark:border-gray-700">
+<img alt="Profile avatar of property owner" class="size-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANBt9lu9zXHIluxssN-wyxfgDf0m6ZEfwwua6FmNnUgTje_ELNr6O1D8_ERoz8nfSQlfgzrYPnTp1Y9tIGAoI8wmv1-Li7Gfnu0Yhom_JVcfWhwAUBekKgFXEA1fzBNSzRlHIOzFbrN7TJvazl3-nDhlP79zxIRWEbWBMm_YowQxDqmlRTEtXsyU18Dkgax-2EETnpLaEHNtBY17QmApaWFV1JuCTHL3Vlc_6rr7Lf5i6skrIOrVDTaFpFHOlCBfq_oKlLEf2EGGEa"/>
+</button>
+</div>
+</header>
+<!-- Stats Section -->
+<section class="p-4 grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-2 rounded-xl p-5 bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Total Views</p>
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">visibility</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-2xl font-bold leading-tight">3,450</p>
+<p class="text-emerald-600 dark:text-emerald-400 text-xs font-semibold mt-1 flex items-center gap-0.5">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_up</span>
+                        +12% this week
+                    </p>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-5 bg-white dark:bg-surface-dark border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium">Requests</p>
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">mark_email_unread</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-2xl font-bold leading-tight">12</p>
+<p class="text-emerald-600 dark:text-emerald-400 text-xs font-semibold mt-1 flex items-center gap-0.5">
+<span class="material-symbols-outlined" style="font-size: 14px;">trending_up</span>
+                        +5% new
+                    </p>
+</div>
+</div>
+</section>
+<!-- Filter Chips -->
+<section class="w-full overflow-x-auto no-scrollbar px-4 py-2">
+<div class="flex gap-3 min-w-max">
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-slate-900 dark:bg-white pl-4 pr-4 transition-colors">
+<span class="text-white dark:text-slate-900 text-sm font-semibold leading-normal">All</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 pl-3 pr-4 shadow-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-emerald-600" style="font-size: 18px;">check_circle</span>
+<span class="text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal group-hover:text-slate-900 dark:group-hover:text-white">Available</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 pl-3 pr-4 shadow-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-amber-500" style="font-size: 18px;">pending</span>
+<span class="text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal group-hover:text-slate-900 dark:group-hover:text-white">Reserved</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-surface-dark border border-gray-200 dark:border-gray-700 pl-3 pr-4 shadow-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-gray-400" style="font-size: 18px;">do_not_disturb_on</span>
+<span class="text-slate-700 dark:text-gray-300 text-sm font-medium leading-normal group-hover:text-slate-900 dark:group-hover:text-white">Sold</span>
+</button>
+</div>
+</section>
+<!-- Property List -->
+<main class="flex flex-col gap-4 p-4">
+<!-- Card 1: Available -->
+<div class="group flex flex-col gap-3 rounded-xl bg-white dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-24 h-24 sm:w-28 sm:h-28" data-alt="Modern villa exterior with swimming pool and garden" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2NvzIgXq-41yeygZ8BiSE05_Qsj9_oqAmyX08foj_mo_Dpqx-x6urKqLo1W3A3iNSX6JVI7ivT69QgIK48qkSn9Z0Il2JpN9QTL863pi5qOeUzTWYHvNyYRRkl3pN6zWz3KHgZYjn8vkE-SM6PyBaHHIwTe2Sn5jiiozs2ZOcsufHaadIidJzxTLr8Rlmcsav1ob1-5Zj1lppRlY8VoJwDnRiQv06KW8H-C3LjNq36bEtGk6FfPHfOjPg20AjOiK43iKYJjRjrWHW");'></div>
+<div class="absolute top-1 left-1 bg-emerald-500/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm">
+                            Available
+                        </div>
+</div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight line-clamp-2">Luxury Villa in Hay Al Matar</h3>
+<button class="text-gray-400 hover:text-slate-900 dark:hover:text-white">
+<span class="material-symbols-outlined" style="font-size: 20px;">more_vert</span>
+</button>
+</div>
+<p class="text-primary font-bold text-sm mt-1">1,200,000 DH</p>
+</div>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs mt-2">
+<span class="material-symbols-outlined mr-1" style="font-size: 14px;">location_on</span>
+                            Nador City Center
+                        </div>
+</div>
+</div>
+<!-- Card Footer Metrics -->
+<div class="flex items-center gap-4 border-t border-gray-100 dark:border-gray-700 pt-3 mt-1">
+<div class="flex items-center gap-1.5 flex-1">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">visibility</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">124</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Views</span>
+</div>
+<div class="w-px h-4 bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex items-center gap-1.5 flex-1 pl-2">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">group_add</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">3</span>
+<span class="text-xs text-primary font-medium">Requests</span>
+</div>
+<button class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1.5 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                        Manage
+                    </button>
+</div>
+</div>
+<!-- Card 2: Reserved -->
+<div class="group flex flex-col gap-3 rounded-xl bg-white dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-24 h-24 sm:w-28 sm:h-28" data-alt="Modern apartment interior living room with sunlight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDko5rDgdBn26AHW9BICihvNQWcp2h12iuWdklVXWd4DqUJ0YwQlFXvxuXfNKWMdRHved5xzbYv_EvIcX09c0jFQ8RX7WT4gjYMkxrZDXHWG0lEDBbsu7Fk3WeT-5so96klfEuUew9C-vDyLkBvITjvyrVfelWaMiBLRDTAW1qQrWKufjgyNHiY2e-JSG6HgZjCgiNMHaiB9Bxc27EEk2Gi3x1aQWdB_i0r-SFSfa_aa5ztNsGl5vCu5K7X2M1jdg7bBqUe3ZcEvPEt");'></div>
+<div class="absolute top-1 left-1 bg-amber-500/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm">
+                            Reserved
+                        </div>
+</div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight line-clamp-2">Apartment Quartier Administratif</h3>
+<button class="text-gray-400 hover:text-slate-900 dark:hover:text-white">
+<span class="material-symbols-outlined" style="font-size: 20px;">more_vert</span>
+</button>
+</div>
+<p class="text-primary font-bold text-sm mt-1">850,000 DH</p>
+</div>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs mt-2">
+<span class="material-symbols-outlined mr-1" style="font-size: 14px;">location_on</span>
+                            Ouled Mimoun
+                        </div>
+</div>
+</div>
+<!-- Card Footer Metrics -->
+<div class="flex items-center gap-4 border-t border-gray-100 dark:border-gray-700 pt-3 mt-1">
+<div class="flex items-center gap-1.5 flex-1">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">visibility</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">89</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Views</span>
+</div>
+<div class="w-px h-4 bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex items-center gap-1.5 flex-1 pl-2">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">mark_email_read</span>
+<span class="text-sm font-semibold text-gray-500 dark:text-gray-400">0</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Requests</span>
+</div>
+<button class="text-xs font-semibold bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 px-3 py-1.5 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                        Details
+                    </button>
+</div>
+</div>
+<!-- Card 3: Sold -->
+<div class="group flex flex-col gap-3 rounded-xl bg-white dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800 opacity-75 hover:opacity-100 transition-opacity">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-24 h-24 sm:w-28 sm:h-28 grayscale" data-alt="Small modern studio apartment layout" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrquncscqy95RUrd7bOcAJrvUoAUSn7XjMC8BIW7mSXFeanLTObK7Z_x8HAb024fLa-Nl0mjaFd26otwt87NrCthgrH4zGOWDpk5sSLon9x4qmcbMN-wM-wkC-y_ql5WHIwbh3hsQ7CNhB2CDXQaIm_Wqq9glyQhSNwkGS2OvVRUxyBPUA-iri7Izd5H6pNXX-jJk9pDOMWksLTDlfqQtM41qcK8NaSK3wd13a5vG7fu_J_KdKjXPMGgcnVoK5iItEi4rF6_YC5o0d");'></div>
+<div class="absolute top-1 left-1 bg-gray-600/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm">
+                            Sold
+                        </div>
+</div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight line-clamp-2">Studio near Corniche</h3>
+<button class="text-gray-400 hover:text-slate-900 dark:hover:text-white">
+<span class="material-symbols-outlined" style="font-size: 20px;">more_vert</span>
+</button>
+</div>
+<p class="text-gray-500 dark:text-gray-400 font-bold text-sm mt-1 line-through">450,000 DH</p>
+</div>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs mt-2">
+<span class="material-symbols-outlined mr-1" style="font-size: 14px;">location_on</span>
+                            Corniche Nador
+                        </div>
+</div>
+</div>
+<!-- Card Footer Metrics -->
+<div class="flex items-center gap-4 border-t border-gray-100 dark:border-gray-700 pt-3 mt-1">
+<div class="flex items-center gap-1.5 flex-1">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">visibility</span>
+<span class="text-sm font-semibold text-gray-600 dark:text-gray-300">412</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Final Views</span>
+</div>
+<button class="text-xs font-semibold bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 px-3 py-1.5 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                        Archive
+                    </button>
+</div>
+</div>
+<!-- Card 4: New Listing -->
+<div class="group flex flex-col gap-3 rounded-xl bg-white dark:bg-surface-dark p-3 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-lg w-24 h-24 sm:w-28 sm:h-28" data-alt="Empty plot of land for construction with green grass" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAXdqMzEFyhFFohL0-jWEc32sF50dWyGKz0IojnE62yso4sC2XnMMSNkxp1c3D0iKD5QfDjFroqgXOW5hHve64APr9TauonQWiN1E-aTTpwdmw9j6f2EWLBj2gCh-vz9vkwASsbhuI01WR0mekQRxCsDn-5_xA-dnr1-VhG-WyHMyxKhiGlm5nKlu5mc8Zv7TVsSSywiRj9sMhn_Yc2L8yZ3vbVEwURpMM84I3vL9MSlAQhtHK2ytjjtb8SU8-0CyrdIvaA6dDYDDz4");'></div>
+<div class="absolute top-1 left-1 bg-emerald-500/90 text-white text-[10px] font-bold px-2 py-0.5 rounded-full backdrop-blur-sm">
+                            Available
+                        </div>
+</div>
+<div class="flex flex-1 flex-col justify-between py-1">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-slate-900 dark:text-white text-base font-bold leading-tight line-clamp-2">Land Plot in Selouane</h3>
+<button class="text-gray-400 hover:text-slate-900 dark:hover:text-white">
+<span class="material-symbols-outlined" style="font-size: 20px;">more_vert</span>
+</button>
+</div>
+<p class="text-primary font-bold text-sm mt-1">200,000 DH</p>
+</div>
+<div class="flex items-center text-gray-500 dark:text-gray-400 text-xs mt-2">
+<span class="material-symbols-outlined mr-1" style="font-size: 14px;">location_on</span>
+                            Selouane Industrial Park
+                        </div>
+</div>
+</div>
+<!-- Card Footer Metrics -->
+<div class="flex items-center gap-4 border-t border-gray-100 dark:border-gray-700 pt-3 mt-1">
+<div class="flex items-center gap-1.5 flex-1">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">visibility</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-white">14</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Views</span>
+</div>
+<div class="w-px h-4 bg-gray-200 dark:bg-gray-700"></div>
+<div class="flex items-center gap-1.5 flex-1 pl-2">
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500" style="font-size: 18px;">mark_email_read</span>
+<span class="text-sm font-semibold text-gray-500 dark:text-gray-400">0</span>
+<span class="text-xs text-gray-500 dark:text-gray-400">Requests</span>
+</div>
+<button class="text-xs font-semibold bg-primary/10 text-primary px-3 py-1.5 rounded-lg hover:bg-primary hover:text-white transition-colors">
+                        Boost
+                    </button>
+</div>
+</div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg hover:bg-blue-700 transition-transform hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark">
+<span class="material-symbols-outlined" style="font-size: 28px;">add</span>
+<span class="sr-only">Post an Ad</span>
+</button>
+</div>
+</body></html>

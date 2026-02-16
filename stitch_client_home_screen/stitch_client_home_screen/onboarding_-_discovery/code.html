@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding - Discovery</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                "primary": "#135bec",
+                "background-light": "#f6f6f8",
+                "background-dark": "#101622",
+                },
+                fontFamily: {
+                "display": ["Manrope", "sans-serif"]
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white overflow-x-hidden antialiased">
+<!-- Main Container: Full height, flex column -->
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl overflow-hidden">
+<!-- Top Bar: Skip Button -->
+<div class="absolute top-0 left-0 w-full z-10 pt-safe-top">
+<div class="flex items-center p-4 pt-12 justify-end">
+<button class="flex items-center justify-end px-2 py-1 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="text-slate-500 dark:text-slate-400 text-sm font-bold leading-normal tracking-wide">Passer</span>
+</button>
+</div>
+</div>
+<!-- Content Area: Image + Text + Controls -->
+<div class="flex-1 flex flex-col h-full">
+<!-- Hero Image Section -->
+<!-- Taking up significant vertical space (approx 55-60%) -->
+<div class="relative w-full h-[55vh] min-h-[400px]">
+<!-- Image Container with rounding at bottom -->
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-b-[2rem] overflow-hidden relative shadow-sm" data-alt="Modern white Moroccan villa architecture in Nador with blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAnChzgerjU6bvCuLX5Wa2AaxaV3PGdc-mAPPZ2O2mjvaDioy9IcB81sSwq0i6qLjvk9NdzRHUCdIcosB83ocj3uVZsXOy61uryePEN02F-p1_AByBFX44XQVPR6fdWIAPetc9AmAG9UZMZnHG4gp6a8fl6-NL0vCcVT0EsvzoqhWu__sRhESjBt7TQwprJYHummwojs8pqILw5edc3OHSGfTmqkAz5DionJ2kB96j9aAZqsGKiBEKLwaRu55_FYfm5S2fSvhFhkwnv");'>
+<!-- Gradient Overlay for better text integration if needed later, or just aesthetic depth -->
+<div class="absolute inset-0 bg-gradient-to-b from-black/0 via-black/0 to-black/10"></div>
+</div>
+</div>
+<!-- Bottom Content Section -->
+<div class="flex-1 flex flex-col justify-between px-6 pt-8 pb-10 bg-white dark:bg-background-dark">
+<!-- Text Content -->
+<div class="flex flex-col gap-4">
+<h1 class="text-slate-900 dark:text-white text-[32px] font-extrabold leading-[1.2] tracking-tight text-center">
+                        Trouvez le bien de vos rêves à <span class="text-primary">Nador</span>
+</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-medium leading-relaxed text-center px-2">
+                        La première plateforme qui connecte les propriétaires, les clients et les semsars vérifiés pour une expérience immobilière transparente.
+                    </p>
+</div>
+<!-- Footer: Pagination & CTA -->
+<div class="flex flex-col gap-8 mt-auto pt-6">
+<!-- Page Indicators -->
+<div class="flex w-full flex-row items-center justify-center gap-2">
+<!-- Active Dot -->
+<div class="h-2 w-8 rounded-full bg-primary transition-all duration-300"></div>
+<!-- Inactive Dots -->
+<div class="h-2 w-2 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+<div class="h-2 w-2 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+</div>
+<!-- Primary Action Button -->
+<button class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-blue-700 active:bg-blue-800 text-white font-bold h-14 rounded-xl transition-all shadow-lg shadow-primary/20 group">
+<span>Suivant</span>
+<span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Style for iOS safe area padding if viewing on device -->
+<style>
+        .pt-safe-top {
+            padding-top: env(safe-area-inset-top, 0px);
+        }
+    </style>
+</body></html>

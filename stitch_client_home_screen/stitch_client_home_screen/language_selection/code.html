@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Language Selection</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;family=Noto+Sans+Arabic:wght@400;500;700&amp;family=Noto+Sans+Tifinagh&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "Noto Sans Arabic", "Noto Sans Tifinagh", "sans-serif"],
+                        "arabic": ["Noto Sans Arabic", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>/* Custom radio style to match theme color */
+input[type="radio"]:checked {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuD0RGT-EAKPgOkvokh2hZtCmuH_wSaFIbMCmbbeAaUiqAXk1laMOk110VT19Mndj2KFGEJKeLqr0mdqPT99-mRrgXI3YDndfQLzBZJF3cwPYOYDfsHLWPa6xIE8Nnqr8jdJs6FHGU_ikGA9I6X8n5bzUwrid0wBDFLto-8yJX1oMKf-7pTL8WZ66R3G4H_b_OgvyKFIlXra0GVQfwbXG8dPZxgjARyUk0pXhy6B9kG4u5qi058KtgAtdwSQ0pWUaBJQ1v38-tXjWA71)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-white dark:bg-slate-900 shadow-xl sm:my-8 sm:rounded-xl sm:h-auto sm:min-h-[600px]">
+<!-- Top App Bar -->
+<div class="flex items-center px-4 py-4 justify-between border-b border-gray-100 dark:border-gray-800">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Select Language</h2>
+</div>
+<!-- Content -->
+<div class="flex flex-col flex-1 p-4">
+<!-- Description -->
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal pb-6 text-center">
+            Select your preferred language for the interface. This will update the text across the application.
+        </p>
+<!-- Language Options -->
+<div class="flex flex-col gap-3">
+<!-- French Option -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 cursor-pointer transition-all hover:border-primary/50 dark:hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<div class="flex items-center justify-center size-10 rounded-full bg-slate-100 dark:bg-slate-700 text-xl shrink-0 overflow-hidden shadow-sm">
+                    🇫🇷
+                </div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Français</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">French</p>
+</div>
+<input checked="" class="h-6 w-6 border-2 border-slate-300 dark:border-slate-600 text-primary focus:ring-primary focus:ring-offset-0 bg-transparent checked:border-primary cursor-pointer transition-all" name="language_selection" type="radio" value="fr"/>
+</label>
+<!-- Arabic Option -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 cursor-pointer transition-all hover:border-primary/50 dark:hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<div class="flex items-center justify-center size-10 rounded-full bg-slate-100 dark:bg-slate-700 text-xl shrink-0 overflow-hidden shadow-sm">
+                    🇲🇦
+                </div>
+<div class="flex grow flex-col font-arabic">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal text-right pr-1">العربية</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal text-right pr-1 font-display">Arabic</p>
+</div>
+<input class="h-6 w-6 border-2 border-slate-300 dark:border-slate-600 text-primary focus:ring-primary focus:ring-offset-0 bg-transparent checked:border-primary cursor-pointer transition-all" name="language_selection" type="radio" value="ar"/>
+</label>
+<!-- Tamazight Option -->
+<label class="group relative flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 cursor-pointer transition-all hover:border-primary/50 dark:hover:border-primary/50 has-[:checked]:border-primary has-[:checked]:bg-primary/5 dark:has-[:checked]:bg-primary/10">
+<div class="flex items-center justify-center size-10 rounded-full bg-slate-100 dark:bg-slate-700 text-2xl shrink-0 text-[#135bec] font-bold shadow-sm border border-slate-100 dark:border-slate-600">
+                    ♓
+                </div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Tamazight</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Berber</p>
+</div>
+<input class="h-6 w-6 border-2 border-slate-300 dark:border-slate-600 text-primary focus:ring-primary focus:ring-offset-0 bg-transparent checked:border-primary cursor-pointer transition-all" name="language_selection" type="radio" value="ber"/>
+</label>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="p-4 mt-auto border-t border-gray-100 dark:border-gray-800 bg-white dark:bg-slate-900 sticky bottom-0 z-10">
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary hover:bg-primary/90 active:scale-[0.98] transition-all text-white text-base font-bold leading-normal tracking-[0.015em] shadow-lg shadow-primary/20">
+<span class="truncate">Save Changes</span>
+</button>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Customer Support Live Chat</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1c2432",
+                        "surface-input": "#282e39"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for horizontal scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-white h-screen flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="shrink-0 bg-background-light dark:bg-background-dark border-b border-slate-200 dark:border-surface-dark px-4 py-3 flex items-center justify-between z-20">
+<button class="flex items-center justify-center w-10 h-10 -ml-2 rounded-full hover:bg-slate-200 dark:hover:bg-surface-dark transition-colors text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<div class="flex flex-col items-center">
+<h1 class="text-base font-bold leading-tight">Support Technique</h1>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+</span>
+<span class="text-xs font-semibold text-slate-500 dark:text-slate-400">En ligne</span>
+</div>
+</div>
+<button class="flex items-center justify-center w-10 h-10 -mr-2 rounded-full hover:bg-slate-200 dark:hover:bg-surface-dark transition-colors text-slate-600 dark:text-white">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Quick Actions / Chips -->
+<div class="shrink-0 bg-background-light dark:bg-background-dark py-3 border-b border-transparent dark:border-surface-dark/50">
+<div class="flex gap-3 px-4 overflow-x-auto no-scrollbar">
+<button class="flex h-8 shrink-0 items-center justify-center rounded-lg bg-surface-input px-4 hover:bg-primary/20 hover:text-primary transition-colors border border-transparent dark:border-surface-dark">
+<p class="text-sm font-medium whitespace-nowrap">Problème de paiement</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-lg bg-surface-input px-4 hover:bg-primary/20 hover:text-primary transition-colors border border-transparent dark:border-surface-dark">
+<p class="text-sm font-medium whitespace-nowrap">Vérification CIN</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-lg bg-surface-input px-4 hover:bg-primary/20 hover:text-primary transition-colors border border-transparent dark:border-surface-dark">
+<p class="text-sm font-medium whitespace-nowrap">Mise à jour annonce</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center rounded-lg bg-surface-input px-4 hover:bg-primary/20 hover:text-primary transition-colors border border-transparent dark:border-surface-dark">
+<p class="text-sm font-medium whitespace-nowrap">Contact Semsar</p>
+</button>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto px-4 py-6 flex flex-col gap-6" id="chat-container">
+<!-- Timestamp separator -->
+<div class="flex justify-center">
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500 bg-slate-100 dark:bg-surface-dark px-3 py-1 rounded-full">Aujourd'hui, 10:23</span>
+</div>
+<!-- Agent Message -->
+<div class="flex items-end gap-3 max-w-[85%] self-start">
+<div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0 border border-slate-700" data-alt="Portrait of a smiling customer support agent" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJGPOk5zY4bG9AExfzWFc_VK4kKfDfhlMxzp7uxDCNW9aqJiDYSW4n_2q1ngulzZG06PgsQ7i0hsKFNzljI7fdpbakk0sFdYrUY8LkyVeFPWqLIovl2Bua3hkzMY_w8gKdgmyGP1DaiqF21VpLFe0pGUPVe09bPotEoTRWgnLfheglcG4wXZ5fkIx_NyBiKmaLZpd5s85FCaDceGmqRo27xRiiAgPajKb1ch-9Vp36yDtNk8RbdTpf9sOSpX3sSIz_8T7axbvFl5z4');"></div>
+<div class="flex flex-col gap-1 items-start">
+<span class="text-xs text-slate-400 ml-1">Sarah (Support)</span>
+<div class="px-4 py-3 bg-primary rounded-2xl rounded-bl-none text-white shadow-sm">
+<p class="text-sm leading-relaxed">Bonjour! Je suis Sarah du support Semsar. Comment puis-je vous aider avec vos annonces immobilières aujourd'hui?</p>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-end gap-3 max-w-[85%] self-end flex-row-reverse">
+<!-- No avatar for user typically in mobile chats, or generic placeholder -->
+<div class="h-8 w-8 rounded-full bg-slate-700 flex items-center justify-center shrink-0 text-white text-xs font-bold">
+                M
+            </div>
+<div class="flex flex-col gap-1 items-end">
+<span class="text-xs text-slate-400 mr-1">Moi</span>
+<div class="px-4 py-3 bg-surface-input text-white rounded-2xl rounded-br-none shadow-sm">
+<p class="text-sm leading-relaxed">Salam Sarah, je n'arrive pas à télécharger les photos de mon appartement à Nador sur la plateforme.</p>
+</div>
+</div>
+</div>
+<!-- Agent Message -->
+<div class="flex items-end gap-3 max-w-[85%] self-start">
+<div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0 border border-slate-700" data-alt="Portrait of a smiling customer support agent" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCshwVQcZl6sih9HKf6w-uPHR3h4Sns4rBm3uQ2SPt8qi_rUQ607x5raTqw-zHVpAvQNJhof-jHg20hV_JGSAmdqhJ_ddbVkp7m7yweGVVAjxA_OjEeSwe-pGH_jyvKXk9DuDLScACYCyg1B_I8A63TRXpV3dL5zX8eFLJU16JMa4tKthrIVsamgmpMKf2qiSA-fYUTXF2tK2aWbymsr9AzHDjfGZxr5eqWYfp_HgATtQrJwdusGt4Pb6GKkFdg-RP9woAH88Vu6Cxa');"></div>
+<div class="flex flex-col gap-1 items-start">
+<span class="text-xs text-slate-400 ml-1">Sarah (Support)</span>
+<div class="px-4 py-3 bg-primary rounded-2xl rounded-bl-none text-white shadow-sm">
+<p class="text-sm leading-relaxed">Je comprends. Parfois les fichiers lourds posent problème. Quel format d'image essayez-vous d'utiliser ? (JPG, PNG, HEIC...)</p>
+</div>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex items-end gap-3 max-w-[85%] self-end flex-row-reverse">
+<div class="h-8 w-8 rounded-full bg-slate-700 flex items-center justify-center shrink-0 text-white text-xs font-bold">
+                M
+            </div>
+<div class="flex flex-col gap-1 items-end">
+<span class="text-xs text-slate-400 mr-1">Moi</span>
+<div class="px-4 py-3 bg-surface-input text-white rounded-2xl rounded-br-none shadow-sm">
+<p class="text-sm leading-relaxed">Ce sont des photos prises avec mon iPhone, donc probablement du HEIC.</p>
+</div>
+<span class="text-[10px] text-slate-500 mt-1">Lu à 10:28</span>
+</div>
+</div>
+<!-- Typing Indicator -->
+<div class="flex items-end gap-3 max-w-[85%] self-start animate-pulse">
+<div class="h-8 w-8 rounded-full bg-cover bg-center shrink-0 border border-slate-700 opacity-60" data-alt="Portrait of a smiling customer support agent" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC1x5O5jbz-YqE5XN1MxcEOOkM2tTlK4DqGPmi4NYpyNTHuGb2MOIuAQ09VeH5fmjgwVqfd8g1HjGLmLuvDVHxHPMw2OBk5PWDB0EH7bzETB4fxms4pGLpiwNUyxmZVtDRuRvReJ2h7QjRPRDeODcpoTW02NUdZ6jIrENwFDUJ8jAX2na5cW-JaIhDHbMvIB9KL6Fg2oZ2mHV8nBaZiPDILXOkuYNACsmEjNmxUH5V0HrJG7nUXcY6mVvT6y5TyZDqX9Aunwgn742SD');"></div>
+<div class="px-4 py-3 bg-primary/40 rounded-2xl rounded-bl-none text-white shadow-sm flex items-center gap-1">
+<div class="w-1.5 h-1.5 bg-white rounded-full animate-bounce"></div>
+<div class="w-1.5 h-1.5 bg-white rounded-full animate-bounce delay-75"></div>
+<div class="w-1.5 h-1.5 bg-white rounded-full animate-bounce delay-150"></div>
+</div>
+</div>
+<!-- Bottom Spacer to ensure content isn't hidden by input -->
+<div class="h-4"></div>
+</div>
+<!-- Input Area (Sticky Footer) -->
+<div class="shrink-0 bg-background-light dark:bg-background-dark p-4 border-t border-slate-200 dark:border-surface-dark pb-8 safe-area-bottom">
+<div class="flex items-end gap-2">
+<button class="h-12 w-12 rounded-full flex items-center justify-center text-slate-500 hover:text-primary hover:bg-slate-100 dark:hover:bg-surface-dark transition-colors shrink-0">
+<span class="material-symbols-outlined -rotate-45">attach_file</span>
+</button>
+<div class="flex-1 bg-white dark:bg-surface-input rounded-[24px] flex items-center min-h-[48px] border border-slate-200 dark:border-transparent focus-within:border-primary/50 transition-colors">
+<textarea class="w-full bg-transparent border-0 focus:ring-0 text-slate-900 dark:text-white placeholder-slate-400 px-4 py-3 max-h-32 resize-none text-sm leading-relaxed scrollbar-hide" placeholder="Écrivez votre message..." rows="1"></textarea>
+</div>
+<button class="h-12 w-12 rounded-full bg-primary flex items-center justify-center text-white shadow-lg hover:bg-blue-600 active:scale-95 transition-all shrink-0">
+<span class="material-symbols-outlined text-[20px] ml-1">send</span>
+</button>
+</div>
+</div>
+</body></html>

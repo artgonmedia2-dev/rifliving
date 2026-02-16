@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>404 - Page Non Trouvée</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding if needed for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden bg-background-light dark:bg-background-dark shadow-xl mx-auto max-w-md">
+<!-- Top Bar -->
+<div class="flex items-center px-4 py-4 justify-between z-10">
+<button class="text-gray-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">Page introuvable</h2>
+</div>
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col items-center justify-center px-6 overflow-y-auto no-scrollbar">
+<!-- Illustration Area -->
+<div class="relative w-full max-w-[280px] aspect-square mb-8 flex items-center justify-center">
+<!-- Abstract glowing background effect -->
+<div class="absolute inset-0 bg-primary/20 blur-[60px] rounded-full"></div>
+<!-- Main Image -->
+<div class="relative z-10 w-full h-full bg-contain bg-center bg-no-repeat" data-alt="Minimalist floating house key illustration in dark void" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_HxjV7k4l682V8OW4x-t2EfFSHX708fW8ZRi9iLBId7tPyeb1Xh46Vmny149Nh_uXpN4JjBYt9MpFwhkXhaM51FYASBJUzz5Bu6cxPzT9-lwW2YUpaL7fORRWUU4Yq2Oh3KsOOgyXoJRyRNn3tvdfRx43YCLL5UrSvKMEyitjVcgkCtVHO8hMkbRvqjWii2pQvVA1eWXd9qS4YVE4e5wR8w_SJmJfssGtt8hj97mu5rSOM4UdZroWC6WvSJfb3JOXBu_SRoNBBelH");'>
+</div>
+</div>
+<!-- Text Content -->
+<div class="flex flex-col items-center gap-3 text-center mb-8">
+<h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white leading-tight tracking-tight">
+                    Oups ! <br/>Cette maison n'est plus sur le marché.
+                </h1>
+<p class="text-gray-500 dark:text-gray-400 text-base font-medium leading-relaxed max-w-[320px]">
+                    La page que vous recherchez semble avoir déménagé. Vérifiez l'URL ou retournez à la page d'accueil pour trouver votre future propriété.
+                </p>
+</div>
+<!-- Actions -->
+<div class="w-full flex flex-col gap-4 max-w-[320px]">
+<button class="flex w-full items-center justify-center rounded-xl h-12 px-6 bg-primary hover:bg-primary/90 text-white text-base font-bold tracking-wide transition-all shadow-lg shadow-primary/25">
+                    Retour à l'accueil
+                </button>
+<button class="flex w-full items-center justify-center rounded-xl h-12 px-6 bg-transparent border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-900 dark:text-white text-sm font-semibold tracking-wide transition-colors gap-2">
+<span class="material-symbols-outlined text-[20px]">flag</span>
+                    Signaler un problème
+                </button>
+</div>
+</div>
+<!-- Bottom Navigation (Simplified/Dimmed context) -->
+<div class="flex gap-2 border-t border-gray-200 dark:border-[#282e39] bg-white dark:bg-[#1c1f27] px-4 pb-6 pt-3 mt-auto">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-400 dark:text-[#9da6b9] hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Accueil</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-400 dark:text-[#9da6b9] hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">search</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Recherche</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-400 dark:text-[#9da6b9] hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">favorite</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Favoris</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-gray-400 dark:text-[#9da6b9] hover:text-primary dark:hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[24px]">account_circle</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profil</p>
+</a>
+</div>
+</div>
+</body></html>

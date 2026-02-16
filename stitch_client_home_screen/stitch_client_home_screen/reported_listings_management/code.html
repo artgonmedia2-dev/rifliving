@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reported Listings Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white overflow-x-hidden w-full">
+<div class="relative flex h-full min-h-screen w-full flex-col max-w-md mx-auto bg-white dark:bg-[#101622] shadow-xl overflow-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center bg-white dark:bg-[#101622] p-4 pb-2 justify-between sticky top-0 z-20 border-b border-gray-100 dark:border-gray-800">
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em] flex-1">Reported Listings</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-[#111318] dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-[24px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Content Area -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Stats Section -->
+<div class="flex gap-3 p-4 overflow-x-auto hide-scrollbar snap-x">
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-4 border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a202e] snap-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-orange-500 text-[20px]">pending</span>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-bold uppercase tracking-wider">Pending</p>
+</div>
+<p class="text-[#111318] dark:text-white tracking-light text-2xl font-bold leading-tight">12</p>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-4 border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a202e] snap-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-500 text-[20px]">check_circle</span>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-bold uppercase tracking-wider">Actioned</p>
+</div>
+<p class="text-[#111318] dark:text-white tracking-light text-2xl font-bold leading-tight">45</p>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-4 border border-[#dbdfe6] dark:border-gray-700 bg-white dark:bg-[#1a202e] snap-start">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-red-500 text-[20px]">priority_high</span>
+<p class="text-[#616f89] dark:text-gray-400 text-xs font-bold uppercase tracking-wider">High Prio</p>
+</div>
+<p class="text-[#111318] dark:text-white tracking-light text-2xl font-bold leading-tight">5</p>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-2 px-4 pb-2 overflow-x-auto hide-scrollbar">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#111318] dark:bg-primary pl-4 pr-4 transition-colors">
+<p class="text-white text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 border border-transparent hover:border-gray-300 dark:hover:border-gray-600 pl-4 pr-4 transition-colors">
+<p class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal">Fraudulent</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 border border-transparent hover:border-gray-300 dark:hover:border-gray-600 pl-4 pr-4 transition-colors">
+<p class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal">Incorrect Price</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f0f2f4] dark:bg-gray-800 border border-transparent hover:border-gray-300 dark:hover:border-gray-600 pl-4 pr-4 transition-colors">
+<p class="text-[#111318] dark:text-gray-300 text-sm font-medium leading-normal">Sold</p>
+</button>
+</div>
+<!-- Reported Listing Cards -->
+<div class="p-4 flex flex-col gap-4">
+<!-- Card 1: High Severity -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a202e] border border-gray-100 dark:border-gray-700 shadow-sm overflow-hidden">
+<div class="flex p-3 gap-3">
+<div class="w-24 h-24 shrink-0 rounded-lg bg-gray-200 dark:bg-gray-700 bg-center bg-cover" data-alt="Modern villa exterior in Nador" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCn4hnlNFfv_U7x5jHpR22xkX9aY8grBoM43RCdMNGqf8lv2Q6mr9clQ4uDeROCwsHxRsN9xylGMcctwLe144qNNQek69U0kntMfxdhGi5EiKzw-LgkSf-nqnY2aVp9OzfDcpr-rp4M3tzPWLGOhx9vsJfMt_24n6RAADrU9KxffhwU_b3wfWGoZqCJgZns46yx010NqZkP9ouRq7P3QXsc7DpSo4lRVYeH4tKvYxlzR00_iL7Yh_x03px_0Qv2h0uKtq3KPgm1nt0u");'></div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#111318] dark:text-white text-base font-bold leading-tight line-clamp-1">Villa in Al Aroui, 200m²</h3>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-xs mt-1">ID: #8392 • Listed 2 days ago</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2 items-center">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-red-50 dark:bg-red-900/30 text-red-600 dark:text-red-400 text-xs font-bold border border-red-100 dark:border-red-800">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                                    Fraudulent
+                                </span>
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-gray-300 text-xs font-medium">
+                                    5 Reports
+                                </span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-3 border-t border-gray-100 dark:border-gray-700 divide-x divide-gray-100 dark:divide-gray-700">
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-primary group-hover:scale-110 transition-transform">visibility</span>
+<span class="text-xs font-bold text-primary">View</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-gray-500 group-hover:scale-110 transition-transform">close</span>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-400">Dismiss</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-red-500 group-hover:scale-110 transition-transform">delete</span>
+<span class="text-xs font-medium text-red-600 dark:text-red-400">Delete</span>
+</button>
+</div>
+</div>
+<!-- Card 2: Medium Severity -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a202e] border border-gray-100 dark:border-gray-700 shadow-sm overflow-hidden">
+<div class="flex p-3 gap-3">
+<div class="w-24 h-24 shrink-0 rounded-lg bg-gray-200 dark:bg-gray-700 bg-center bg-cover" data-alt="Apartment interior with sunlight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCkjlnbOxnQfQ1hEbYXL0hQHMUSfK51i6e-ouwkVhlK4ACiCbYS9f-is4yI5TB-whqCDKJG983A29usZmeV1WQBV_LbZ87-L_Yjd31eWcIRSC6-ILT7jnE3beibrUKxoVuKC-KwOUe59aFi_fTxFnNLovLkO0kjxlmmxemA2a7_Q-T3KIw4xV6Npvjerod9DfcqQMp5BRGNZaR6-YN87xVIq9coL0-mytswTUZwIQ-Mq_Xm6K6CQwugPqIe1FkFB2jSGAawTOI7t2Lj");'></div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#111318] dark:text-white text-base font-bold leading-tight line-clamp-1">Luxury Apt, Centre Ville</h3>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-xs mt-1">ID: #1029 • Listed 5 days ago</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2 items-center">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-orange-50 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 text-xs font-bold border border-orange-100 dark:border-orange-800">
+<span class="material-symbols-outlined text-[14px]">price_change</span>
+                                    Incorrect Price
+                                </span>
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-gray-300 text-xs font-medium">
+                                    2 Reports
+                                </span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-3 border-t border-gray-100 dark:border-gray-700 divide-x divide-gray-100 dark:divide-gray-700">
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-primary group-hover:scale-110 transition-transform">visibility</span>
+<span class="text-xs font-bold text-primary">View</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-gray-500 group-hover:scale-110 transition-transform">close</span>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-400">Dismiss</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-red-500 group-hover:scale-110 transition-transform">delete</span>
+<span class="text-xs font-medium text-red-600 dark:text-red-400">Delete</span>
+</button>
+</div>
+</div>
+<!-- Card 3: Sold -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1a202e] border border-gray-100 dark:border-gray-700 shadow-sm overflow-hidden">
+<div class="flex p-3 gap-3">
+<div class="w-24 h-24 shrink-0 rounded-lg bg-gray-200 dark:bg-gray-700 bg-center bg-cover" data-alt="Commercial shop front on street" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAOW26oQXcmIVUjrleI5mNwVGHOpZYBv_IzUDoZNf5ykiCtpK4CA-51QaQnW_Suu10vD-9Begviwu8RoYwXPKAliUyEIook6MIG5iSedkfbl67jg-IfTt13PKWjKuxoQUmrrW9FzfvVy46kdxrOyiSaNhzAKCOUfOlM2SVckrElkWOP4M7UwkfQGH90qfb-t2hZC7hOUG_1tkIn2hs4tTJgc0oMl_FxT8syWPSGYpD9J7sTUOUrL3h67orwuWb5XpkUG-G7bhMhv7r");'></div>
+<div class="flex flex-col flex-1 justify-between py-0.5">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="text-[#111318] dark:text-white text-base font-bold leading-tight line-clamp-1">Shop near Marché</h3>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-xs mt-1">ID: #5521 • Listed 1 week ago</p>
+</div>
+<div class="flex flex-wrap gap-2 mt-2 items-center">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-xs font-bold border border-blue-100 dark:border-blue-800">
+<span class="material-symbols-outlined text-[14px]">sell</span>
+                                    Sold
+                                </span>
+<span class="inline-flex items-center px-2 py-1 rounded-full bg-gray-100 dark:bg-gray-800 text-[#111318] dark:text-gray-300 text-xs font-medium">
+                                    1 Report
+                                </span>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="grid grid-cols-3 border-t border-gray-100 dark:border-gray-700 divide-x divide-gray-100 dark:divide-gray-700">
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-primary group-hover:scale-110 transition-transform">visibility</span>
+<span class="text-xs font-bold text-primary">View</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-gray-500 group-hover:scale-110 transition-transform">close</span>
+<span class="text-xs font-medium text-gray-600 dark:text-gray-400">Dismiss</span>
+</button>
+<button class="flex items-center justify-center gap-2 py-3 hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors group">
+<span class="material-symbols-outlined text-[20px] text-red-500 group-hover:scale-110 transition-transform">delete</span>
+<span class="text-xs font-medium text-red-600 dark:text-red-400">Delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Bottom Spacer for Tab Bar -->
+<div class="h-8"></div>
+</div>
+<!-- Bottom Navigation Bar (Simulated) -->
+<div class="flex justify-around items-center bg-white dark:bg-[#101622] border-t border-gray-200 dark:border-gray-800 h-[80px] pb-4 sticky bottom-0 z-30">
+<button class="flex flex-col items-center gap-1 w-16 pt-2 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-[24px]">dashboard</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 pt-2 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-[24px]">group</span>
+<span class="text-[10px] font-medium">Users</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 pt-2 text-primary">
+<div class="relative">
+<span class="material-symbols-outlined text-[24px] filled">flag</span>
+<span class="absolute -top-1 -right-1 flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-red-500"></span>
+</span>
+</div>
+<span class="text-[10px] font-bold">Reports</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 pt-2 text-gray-400 dark:text-gray-500">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-medium">Settings</span>
+</button>
+</div>
+</div>
+<script>
+        // Simple script to demonstrate dark mode toggling if needed, though system preference is usually detected
+        // In a real app, this would be handled by state management
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
+</body></html>

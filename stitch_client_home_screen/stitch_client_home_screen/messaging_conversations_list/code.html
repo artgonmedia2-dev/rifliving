@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Messaging Conversations List</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101622",
+                        "surface-light": "#f6f6f8",
+                        "surface-dark": "#1a2230",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white h-screen flex flex-col overflow-hidden selection:bg-primary/30">
+<!-- Top Header -->
+<header class="flex-none px-4 pt-4 pb-2 bg-background-light dark:bg-background-dark border-b border-transparent dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Messages</h1>
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 dark:bg-surface-dark text-primary hover:bg-slate-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">edit_square</span>
+</button>
+</div>
+<!-- Search Bar -->
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-slate-400" style="font-size: 20px;">search</span>
+</div>
+<input class="block w-full pl-10 pr-3 py-3 border-none rounded-xl bg-surface-light dark:bg-surface-dark text-slate-900 dark:text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-primary/50 text-base" placeholder="Search clients or properties..." type="text"/>
+</div>
+</header>
+<!-- Scrollable Content: Chat List -->
+<main class="flex-1 overflow-y-auto no-scrollbar">
+<!-- Section: Pinned/Important (Optional visualization, treating as top of list) -->
+<!-- List Item 1: Unread -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border border-slate-100 dark:border-gray-700" data-alt="Portrait of a professional man in a suit" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAHxmaln9Vg1RqlyjHl0LoMHZJZ34cP3FDBP8t1krY4IHV_JYLJ7UPON8Hp31pwMmH2TF9xInWM5tW99UIdtFuvY7R_S55RL12WDbRn4kIxdkpkDoYAhn0dW0MgbO0o3YHgHit12HqTNE9ZFsrjv_Wjui6cjcpaFwPvDjMimOpvN5MQiN2C6HTKPnGnOA_3l0HXloC-K38ftrGtndQnjHz3FYwuejTPwMrOQn9-t7JffIAVw13O5nS15sX1aHNlNiafvtdTiXg1fIzm");'></div>
+<!-- Online Status Dot -->
+<div class="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full bg-green-500 border-2 border-white dark:border-background-dark"></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Karim El-Fassi</h3>
+<span class="text-xs font-medium text-primary whitespace-nowrap">10:42 AM</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm font-medium text-slate-900 dark:text-gray-200 truncate pr-4">Is the villa in Al Matar still available?</p>
+<div class="h-5 w-5 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="text-[10px] font-bold text-white">2</span>
+</div>
+</div>
+</div>
+</div>
+<!-- List Item 2: Unread with context tag -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border border-slate-100 dark:border-gray-700" data-alt="Portrait of a woman smiling in business attire" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBsHYWteMGR0OsTKepxpJ6OGE0WM7XNQ16KYAZAY0woFarRqVULX28qMrbljlKraWtO3mOwMWsL1o7pj77HIarrHIqlnHyolxxiA6dXJKgTUfGrBf8561eIL59Scck31aAueE5ZOM4VkiEmBG_7Bpiy8QgXMuK8-tFsmucVtDI8spRHgzRQdLRPITqycmpKHUfk_J4YEjfymPrnwAS5xZveH-6nrk-CMnysn2OQye_K3Ln1OafE84r_BiZHEF_7rbrGum7dU52aLcCu");'></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Sarah Benali</h3>
+<span class="text-xs font-medium text-primary whitespace-nowrap">9:15 AM</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm font-medium text-slate-900 dark:text-gray-200 truncate pr-4">Can we schedule a visit for tomorrow?</p>
+<div class="h-3 w-3 rounded-full bg-primary shrink-0"></div>
+</div>
+</div>
+</div>
+<!-- List Item 3: Read -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border border-slate-100 dark:border-gray-700" data-alt="Portrait of a man with a beard" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKSX446MR9Z83kkqOspLhtl-rdO7uOrSGlv_3gO8Jz_vsNh20hoHjnQem4a92C9XE5QUoB9Jnh2dqL5_9Gs8Odz6MrM6gtHN0G0pYWZM5DtKMrY_DkWKPfUgolw7whjWaLiqOwuJKTQcIaUuRHgjA26OAPHX-gICbR4R4Aj_esS1IEDLIbv6JpCOy3XdwG2WYHPq0XozbsGFFjZLeCUCfQyKKvJ_mClFQsTuSsS6U1tgVG4trcKeqqK69lDFeTrlenDX19iQkGm8Eh");'></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<div class="flex items-center gap-2">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate">Mohammed</h3>
+<span class="bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 text-[10px] px-1.5 py-0.5 rounded font-semibold uppercase tracking-wide">Owner</span>
+</div>
+<span class="text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">Yesterday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-slate-500 dark:text-slate-400 truncate pr-4">Update the price to 1.2M MAD please.</p>
+</div>
+</div>
+</div>
+<!-- List Item 4: Read -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border border-slate-100 dark:border-gray-700" data-alt="Portrait of a young woman looking at camera" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCr8UiQHTxnTYYLUu-B8o4cwZBwazOgrx92CnussCtNwAv4YyZOunHqW5Z5sN2_5CYHO4I_1l-6Vw5LDg1DMpNI0aPP-lkWkagYlRCLwCnuWpQFlZspdhTIIS9rfWeWRJhv0YA0cJnLJLyTobvtrtk-cavWwzvj5VXoFDr6VbLV23mcGG-KhLbN43ikiy0youdf7KOIJSfMM03r1qAqzdETsj_oa6NKBc7WVu5ylUkNAzNkMsRjyE6nBps2uDGMP4ZzhGB1ke-z5teA");'></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Fatima Zahra</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">Yesterday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-slate-500 dark:text-slate-400 truncate pr-4">I sent the documents for the lease...</p>
+<span class="material-symbols-outlined text-slate-400" style="font-size: 16px;">done_all</span>
+</div>
+</div>
+</div>
+<!-- List Item 5: Read -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-primary/10 flex items-center justify-center border border-slate-100 dark:border-gray-700">
+<span class="text-primary font-bold text-xl">RA</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Rif Agency</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">Tuesday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-slate-500 dark:text-slate-400 truncate pr-4">New listings in Nador downtown.</p>
+</div>
+</div>
+</div>
+<!-- List Item 6: Read -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-cover bg-center border border-slate-100 dark:border-gray-700" data-alt="Portrait of a smiling man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEzC0-1Ii4X8Bq4AoG529FRulEji3PvTh45ILmp41rbOSBRkvyDXy6dbn2zqy3uhD_kaDYa-9PHYz-BIwbklSfs-41TrR25X6pdd2noVwZGxaxawIXU8RnY4I9b-TE00JHyGpBNLY8-8gH_lwtR951SimbTdWznEITI_EyEfs92WmDBQe-C671AH59GsOBjJid33NYLGvfR-a5PqnX7EcMvoCbVCbZcyK_9qaEIEuuLS9H6wQ7DTT9M-y40u2O2gggJqp0GQFWYGHc");'></div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Youssef Amrani</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">Mon</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-slate-500 dark:text-slate-400 truncate pr-4">Thanks for the info, will call you.</p>
+<span class="material-symbols-outlined text-primary" style="font-size: 16px;">done_all</span>
+</div>
+</div>
+</div>
+<!-- List Item 7: Read -->
+<div class="group flex items-center gap-4 px-4 py-3 hover:bg-slate-50 dark:hover:bg-surface-dark/50 cursor-pointer transition-colors border-b border-slate-100 dark:border-gray-800/50">
+<div class="relative shrink-0">
+<div class="h-14 w-14 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center border border-slate-100 dark:border-gray-700">
+<span class="text-orange-600 dark:text-orange-400 font-bold text-xl">NB</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="text-base font-bold text-slate-900 dark:text-white truncate pr-2">Nabil Bakkali</h3>
+<span class="text-xs text-slate-500 dark:text-slate-400 whitespace-nowrap">Sunday</span>
+</div>
+<div class="flex justify-between items-center">
+<p class="text-sm text-slate-500 dark:text-slate-400 truncate pr-4">Is the duplex price negotiable?</p>
+</div>
+</div>
+</div>
+<!-- Spacer for bottom nav -->
+<div class="h-20 w-full"></div>
+</main>
+<!-- Bottom Navigation (Semsar Role) -->
+<nav class="flex-none bg-background-light dark:bg-background-dark border-t border-slate-200 dark:border-gray-800 pb-safe pt-2">
+<div class="flex justify-around items-center h-16">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">dashboard</span>
+<span class="text-[10px] font-medium">Dashboard</span>
+</button>
+<!-- Listings -->
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">apartment</span>
+<span class="text-[10px] font-medium">Listings</span>
+</button>
+<!-- Messages (Active) -->
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-primary group relative">
+<div class="relative">
+<span class="material-symbols-outlined fill-current">chat_bubble</span>
+<span class="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 bg-primary rounded-full border-2 border-background-light dark:border-background-dark"></span>
+</div>
+<span class="text-[10px] font-bold">Messages</span>
+</button>
+<!-- Schedule -->
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">calendar_month</span>
+<span class="text-[10px] font-medium">Schedule</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center w-full h-full space-y-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

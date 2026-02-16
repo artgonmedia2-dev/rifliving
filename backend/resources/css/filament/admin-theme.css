@@ -1,0 +1,784 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ═══════════════════════════════════════════════════════════════════════════
+ * PREMIUM DESIGN SYSTEM - Rifliving Admin Dashboard
+ * Version: 3.0.0 | 2026
+ * Light theme with premium design using only two colors
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   1. DESIGN TOKENS - Two Color System
+   ───────────────────────────────────────────────────────────────────────────── */
+:root {
+    /* Primary Colors */
+    --primary-bg: #f8fafc;
+    --primary-color: #818cf8;
+    --primary-dark: #6366f1;
+    --primary-light: #a5b4fc;
+    --primary-ultra-light: #e0e7ff;
+
+    /* Background Layers */
+    --aurora-bg: #f8fafc;
+    --aurora-bg-elevated: #f1f5f9;
+    --aurora-surface: rgba(255, 255, 255, 0.95);
+    --aurora-surface-hover: rgba(255, 255, 255, 1);
+    --aurora-surface-active: rgba(255, 255, 255, 0.9);
+
+    /* Borders & Dividers */
+    --aurora-border: rgba(129, 140, 248, 0.2);
+    --aurora-border-hover: rgba(129, 140, 248, 0.35);
+    --aurora-divider: rgba(129, 140, 248, 0.1);
+
+    /* Text Hierarchy */
+    --aurora-text: #0f172a;
+    --aurora-text-secondary: #64748b;
+    --aurora-text-muted: #94a3b8;
+    --aurora-text-disabled: #cbd5e1;
+
+    /* Accent Colors (using primary color) */
+    --aurora-accent: #818cf8;
+    --aurora-accent-hover: #6366f1;
+    --aurora-accent-glow: rgba(129, 140, 248, 0.2);
+    --aurora-accent-subtle: rgba(129, 140, 248, 0.1);
+
+    /* Semantic Colors (using primary color variations) */
+    --aurora-success: #10b981;
+    --aurora-success-bg: rgba(16, 185, 129, 0.1);
+    --aurora-warning: #f59e0b;
+    --aurora-warning-bg: rgba(245, 158, 11, 0.1);
+    --aurora-danger: #ef4444;
+    --aurora-danger-bg: rgba(239, 68, 68, 0.1);
+    --aurora-info: #818cf8;
+    --aurora-info-bg: rgba(129, 140, 248, 0.1);
+
+    /* Shadows & Glows */
+    --aurora-shadow-sm: 0 2px 8px rgba(129, 140, 248, 0.08);
+    --aurora-shadow-md: 0 4px 16px rgba(129, 140, 248, 0.12);
+    --aurora-shadow-lg: 0 8px 32px rgba(129, 140, 248, 0.16);
+    --aurora-shadow-glow: 0 0 24px rgba(129, 140, 248, 0.2);
+
+    /* Geometry */
+    --aurora-radius-sm: 0.5rem;
+    --aurora-radius-md: 0.75rem;
+    --aurora-radius-lg: 1rem;
+    --aurora-radius-xl: 1.5rem;
+
+    /* Transitions */
+    --aurora-transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --aurora-transition-base: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    --aurora-transition-slow: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Typography */
+    --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   2. BASE STYLES
+   ───────────────────────────────────────────────────────────────────────────── */
+html {
+    font-family: var(--font-family) !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    background: var(--aurora-bg) !important;
+    color: var(--aurora-text) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--aurora-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(129, 140, 248, 0.3);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--aurora-accent);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   3. FILAMENT LAYOUT STRUCTURE - Proper Grid/Flex Fix
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Ensure Filament's layout container uses proper flex */
+.fi-layout {
+    display: flex !important;
+    min-height: 100vh !important;
+    width: 100% !important;
+}
+
+/* Main content container takes remaining space */
+.fi-main-ctn {
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Sidebar close overlay for mobile */
+.fi-sidebar-close-overlay {
+    z-index: 39 !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   4. SIDEBAR - Premium Glass Panel
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-sidebar {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    border-right: 1px solid var(--aurora-border) !important;
+    box-shadow: 2px 0 16px rgba(129, 140, 248, 0.05) !important;
+    flex-shrink: 0 !important;
+    overflow-y: auto !important;
+}
+
+/* Sidebar Header */
+.fi-sidebar-header {
+    padding: 1.5rem !important;
+    border-bottom: 1px solid var(--aurora-divider) !important;
+    background: transparent !important;
+    /* Let sidebar background show through */
+}
+
+/* Navigation Groups */
+.fi-sidebar-group-label {
+    color: var(--aurora-accent) !important;
+    opacity: 0.8 !important;
+    /* Increased visibility */
+    font-size: 0.7rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    padding: 1rem 1rem 0.5rem !important;
+}
+
+/* Navigation Items */
+.fi-sidebar-item {
+    margin: 0.25rem 0.75rem !important;
+    border-radius: var(--aurora-radius-md) !important;
+    transition: all var(--aurora-transition-base) !important;
+}
+
+.fi-sidebar-item-button {
+    padding: 0.75rem 1rem !important;
+    border-radius: var(--aurora-radius-md) !important;
+    color: var(--aurora-text-secondary) !important;
+    transition: all var(--aurora-transition-base) !important;
+    position: relative;
+}
+
+.fi-sidebar-item-button:hover {
+    background: rgba(129, 140, 248, 0.05) !important;
+    color: var(--aurora-text) !important;
+    transform: translateX(4px);
+}
+
+/* Active Navigation Item */
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    background: linear-gradient(135deg, rgba(129, 140, 248, 0.1) 0%, rgba(129, 140, 248, 0.05) 100%) !important;
+    color: var(--aurora-accent) !important;
+    box-shadow: 0 2px 8px rgba(129, 140, 248, 0.1) !important;
+    border-left: 3px solid var(--aurora-accent) !important;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 60%;
+    background: var(--aurora-accent);
+    border-radius: 0 2px 2px 0;
+    box-shadow: 0 0 8px rgba(129, 140, 248, 0.4);
+}
+
+/* Sidebar Icons */
+.fi-sidebar-item-icon {
+    width: 1.25rem !important;
+    height: 1.25rem !important;
+    opacity: 0.8;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-sidebar-item-button:hover .fi-sidebar-item-icon {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   5. TOPBAR - Premium Glass Header
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-topbar {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 1) 0%, rgba(248, 250, 252, 0.98) 100%) !important;
+    backdrop-filter: blur(20px) saturate(180%) !important;
+    border-bottom: 1px solid var(--aurora-border) !important;
+    box-shadow: 0 2px 16px rgba(129, 140, 248, 0.05) !important;
+}
+
+.fi-topbar nav {
+    padding: 0.75rem 1.5rem !important;
+}
+
+/* User Menu Button */
+.fi-user-menu-trigger {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-lg) !important;
+    padding: 0.5rem 1rem !important;
+    transition: all var(--aurora-transition-base) !important;
+}
+
+.fi-user-menu-trigger:hover {
+    background: var(--aurora-surface-hover) !important;
+    border-color: var(--aurora-border-hover) !important;
+    box-shadow: var(--aurora-shadow-md) !important;
+}
+
+/* User Avatar */
+.fi-avatar {
+    border: 2px solid var(--aurora-accent) !important;
+    box-shadow: 0 0 12px rgba(129, 140, 248, 0.15) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   6. MAIN CONTENT AREA
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-main {
+    background: var(--aurora-bg) !important;
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    overflow-x: hidden !important;
+}
+
+.fi-main>div {
+    padding: 1.5rem 2rem !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+/* Page Header */
+.fi-header {
+    margin-bottom: 2rem !important;
+}
+
+.fi-header-heading {
+    color: var(--aurora-text) !important;
+    font-weight: 700 !important;
+    font-size: 1.75rem !important;
+    letter-spacing: -0.02em !important;
+}
+
+.fi-header-subheading {
+    color: var(--aurora-text-secondary) !important;
+    font-size: 0.95rem !important;
+}
+
+/* Breadcrumbs */
+.fi-breadcrumbs {
+    padding: 0.75rem 0 !important;
+}
+
+.fi-breadcrumbs-item {
+    color: var(--aurora-text-muted) !important;
+    font-size: 0.85rem !important;
+}
+
+.fi-breadcrumbs-item:hover {
+    color: var(--aurora-accent) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   6. CARDS & WIDGETS - Premium Floating Panels
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-wi-stats-overview-stat,
+.fi-section,
+.fi-ta,
+.fi-fo,
+.fi-card {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-lg) !important;
+    box-shadow: var(--aurora-shadow-md) !important;
+    transition: all var(--aurora-transition-base) !important;
+    overflow: hidden;
+}
+
+.fi-wi-stats-overview-stat:hover,
+.fi-section:hover,
+.fi-card:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--aurora-shadow-lg) !important;
+    border-color: var(--aurora-border-hover) !important;
+}
+
+/* Widget Stat Value */
+.fi-wi-stats-overview-stat-value {
+    color: var(--aurora-text) !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.03em !important;
+}
+
+.fi-wi-stats-overview-stat-label {
+    color: var(--aurora-text-secondary) !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   7. TABLES - Modern Data Grid
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-ta-table {
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+}
+
+/* Table Header */
+.fi-ta-header-cell {
+    background: var(--aurora-bg-elevated) !important;
+    color: var(--aurora-text-muted) !important;
+    font-size: 0.75rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.05em !important;
+    text-transform: uppercase !important;
+    padding: 1rem 1.25rem !important;
+    border-bottom: 1px solid var(--aurora-border) !important;
+    position: sticky !important;
+    top: 0 !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+/* Table Rows */
+.fi-ta-row {
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-ta-row:hover {
+    background: var(--aurora-surface-hover) !important;
+}
+
+.fi-ta-row:hover td:first-child {
+    box-shadow: inset 3px 0 0 var(--aurora-accent) !important;
+}
+
+/* Table Cells */
+.fi-ta-cell {
+    padding: 1rem 1.25rem !important;
+    color: var(--aurora-text-secondary) !important;
+    border-bottom: 1px solid var(--aurora-divider) !important;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-ta-row:hover .fi-ta-cell {
+    color: var(--aurora-text) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   8. BUTTONS - Premium Gradient & Glow
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-btn {
+    border-radius: var(--aurora-radius-md) !important;
+    font-weight: 600 !important;
+    font-size: 0.875rem !important;
+    padding: 0.625rem 1.25rem !important;
+    transition: all var(--aurora-transition-fast) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Primary Button */
+.fi-btn-primary,
+.fi-btn[wire\:click*="create"],
+button[type="submit"].fi-btn {
+    background: linear-gradient(135deg, var(--aurora-accent) 0%, var(--aurora-accent-hover) 100%) !important;
+    color: white !important;
+    border: none !important;
+    box-shadow: 0 4px 14px rgba(129, 140, 248, 0.2) !important;
+}
+
+.fi-btn-primary:hover,
+.fi-btn[wire\:click*="create"]:hover,
+button[type="submit"].fi-btn:hover {
+    transform: translateY(-1px) scale(1.02) !important;
+    box-shadow: 0 6px 20px rgba(129, 140, 248, 0.25), 0 0 24px rgba(129, 140, 248, 0.15) !important;
+}
+
+.fi-btn-primary:active,
+.fi-btn[wire\:click*="create"]:active,
+button[type="submit"].fi-btn:active {
+    transform: scale(0.98) !important;
+}
+
+/* Secondary/Gray Button */
+.fi-btn-gray,
+.fi-btn-secondary {
+    background: var(--aurora-surface) !important;
+    color: var(--aurora-text-secondary) !important;
+    border: 1px solid var(--aurora-border) !important;
+}
+
+.fi-btn-gray:hover,
+.fi-btn-secondary:hover {
+    background: var(--aurora-surface-hover) !important;
+    color: var(--aurora-text) !important;
+    border-color: var(--aurora-border-hover) !important;
+}
+
+/* Danger Button */
+.fi-btn-danger {
+    background: linear-gradient(135deg, var(--aurora-danger) 0%, #b91c1c 100%) !important;
+    box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3) !important;
+}
+
+/* Icon Buttons */
+.fi-icon-btn {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-md) !important;
+    color: var(--aurora-text-secondary) !important;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-icon-btn:hover {
+    background: var(--aurora-surface-hover) !important;
+    color: var(--aurora-accent) !important;
+    transform: scale(1.05) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   9. FORMS & INPUTS - Premium Fields
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-input,
+.fi-select,
+.fi-textarea {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-md) !important;
+    color: var(--aurora-text) !important;
+    padding: 0.75rem 1rem !important;
+    font-size: 0.95rem !important;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-input:focus,
+.fi-select:focus,
+.fi-textarea:focus {
+    outline: none !important;
+    border-color: var(--aurora-accent) !important;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15) !important;
+}
+
+.fi-input::placeholder {
+    color: var(--aurora-text-muted) !important;
+}
+
+/* Form Labels */
+.fi-fo-field-wrp label,
+.fi-input-wrp label {
+    color: var(--aurora-text-secondary) !important;
+    font-size: 0.85rem !important;
+    font-weight: 500 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   10. BADGES & TAGS
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-badge {
+    border-radius: 9999px !important;
+    font-size: 0.75rem !important;
+    font-weight: 600 !important;
+    padding: 0.25rem 0.75rem !important;
+}
+
+.fi-badge-success {
+    background: var(--aurora-success-bg) !important;
+    color: var(--aurora-success) !important;
+}
+
+.fi-badge-warning {
+    background: var(--aurora-warning-bg) !important;
+    color: var(--aurora-warning) !important;
+}
+
+.fi-badge-danger {
+    background: var(--aurora-danger-bg) !important;
+    color: var(--aurora-danger) !important;
+}
+
+.fi-badge-info,
+.fi-badge-primary {
+    background: var(--aurora-accent-subtle) !important;
+    color: var(--aurora-accent) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   11. MODALS & DROPDOWNS
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-modal {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-xl) !important;
+    box-shadow: var(--aurora-shadow-lg) !important;
+}
+
+.fi-modal-header {
+    border-bottom: 1px solid var(--aurora-divider) !important;
+    padding: 1.5rem !important;
+}
+
+.fi-modal-content {
+    padding: 1.5rem !important;
+}
+
+.fi-modal-footer {
+    border-top: 1px solid var(--aurora-divider) !important;
+    padding: 1rem 1.5rem !important;
+    background: var(--aurora-bg-elevated) !important;
+}
+
+/* Dropdown Menus */
+.fi-dropdown-panel {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-lg) !important;
+    box-shadow: var(--aurora-shadow-lg) !important;
+    backdrop-filter: blur(20px) !important;
+    overflow: hidden;
+}
+
+.fi-dropdown-list-item {
+    padding: 0.75rem 1rem !important;
+    color: var(--aurora-text-secondary) !important;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-dropdown-list-item:hover {
+    background: var(--aurora-surface-hover) !important;
+    color: var(--aurora-text) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   12. NOTIFICATIONS & ALERTS
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-no {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-lg) !important;
+    box-shadow: var(--aurora-shadow-lg) !important;
+}
+
+.fi-no-success {
+    border-left: 4px solid var(--aurora-success) !important;
+}
+
+.fi-no-danger {
+    border-left: 4px solid var(--aurora-danger) !important;
+}
+
+.fi-no-warning {
+    border-left: 4px solid var(--aurora-warning) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   13. PAGINATION
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-pagination {
+    padding: 1rem !important;
+    border-top: 1px solid var(--aurora-divider) !important;
+}
+
+.fi-pagination-item {
+    background: var(--aurora-surface) !important;
+    border: 1px solid var(--aurora-border) !important;
+    border-radius: var(--aurora-radius-sm) !important;
+    color: var(--aurora-text-secondary) !important;
+    padding: 0.5rem 0.75rem !important;
+    transition: all var(--aurora-transition-fast) !important;
+}
+
+.fi-pagination-item:hover {
+    background: var(--aurora-surface-hover) !important;
+    color: var(--aurora-text) !important;
+}
+
+.fi-pagination-item-active {
+    background: var(--aurora-accent) !important;
+    border-color: var(--aurora-accent) !important;
+    color: white !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   14. LOADING STATES & ANIMATIONS
+   ───────────────────────────────────────────────────────────────────────────── */
+@keyframes aurora-pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes aurora-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes aurora-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fi-loading-indicator {
+    animation: aurora-spin 1s linear infinite !important;
+    color: var(--aurora-accent) !important;
+}
+
+/* Skeleton Loading */
+.fi-skeleton {
+    background: linear-gradient(90deg,
+            var(--aurora-surface) 25%,
+            var(--aurora-surface-hover) 50%,
+            var(--aurora-surface) 75%) !important;
+    background-size: 200% 100% !important;
+    animation: aurora-pulse 1.5s ease-in-out infinite !important;
+    border-radius: var(--aurora-radius-sm) !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   15. EMPTY STATES
+   ───────────────────────────────────────────────────────────────────────────── */
+.fi-ta-empty-state {
+    padding: 4rem 2rem !important;
+    text-align: center !important;
+}
+
+.fi-ta-empty-state-icon {
+    color: var(--aurora-text-muted) !important;
+    width: 4rem !important;
+    height: 4rem !important;
+    margin: 0 auto 1.5rem !important;
+    opacity: 0.5;
+}
+
+.fi-ta-empty-state-heading {
+    color: var(--aurora-text) !important;
+    font-size: 1.25rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.fi-ta-empty-state-description {
+    color: var(--aurora-text-muted) !important;
+    max-width: 24rem !important;
+    margin: 0 auto !important;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   16. RESPONSIVE ADJUSTMENTS
+   ───────────────────────────────────────────────────────────────────────────── */
+
+/* Tablet & smaller screens */
+@media (max-width: 1024px) {
+    .fi-main>div {
+        padding: 1rem !important;
+    }
+
+    .fi-header-heading {
+        font-size: 1.5rem !important;
+    }
+
+    /* On mobile/tablet, sidebar overlays the content */
+    .fi-sidebar {
+        position: fixed !important;
+        inset-block: 0 !important;
+        inset-inline-start: 0 !important;
+        z-index: 50 !important;
+        box-shadow: 20px 0 60px rgba(0, 0, 0, 0.15) !important;
+    }
+
+    .fi-sidebar-close-overlay {
+        position: fixed !important;
+        inset: 0 !important;
+        z-index: 49 !important;
+        background: rgba(0, 0, 0, 0.3) !important;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 640px) {
+    .fi-sidebar {
+        background: var(--aurora-surface) !important;
+        width: 280px !important;
+    }
+
+    .fi-main>div {
+        padding: 0.75rem !important;
+    }
+
+    .fi-btn {
+        padding: 0.5rem 1rem !important;
+        font-size: 0.8rem !important;
+    }
+
+    .fi-header-heading {
+        font-size: 1.25rem !important;
+    }
+
+    .fi-wi-stats-overview-stat-value {
+        font-size: 1.5rem !important;
+    }
+
+    .fi-ta-header-cell {
+        padding: 0.625rem 0.75rem !important;
+        font-size: 0.65rem !important;
+    }
+
+    .fi-ta-cell {
+        padding: 0.625rem 0.75rem !important;
+        font-size: 0.8rem !important;
+    }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   17. PRINT STYLES
+   ───────────────────────────────────────────────────────────────────────────── */
+@media print {
+
+    .fi-sidebar,
+    .fi-topbar {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+    }
+}

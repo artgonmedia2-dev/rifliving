@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Demo Journey Map</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-hidden max-w-md mx-auto border-x border-gray-800 shadow-2xl">
+<!-- Top App Bar -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50 border-b border-gray-800">
+<div class="text-gray-900 dark:text-white flex size-12 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Journey Map</h2>
+<div class="flex w-12 items-center justify-end">
+<p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0 cursor-pointer">Close</p>
+</div>
+</div>
+<!-- Header Section -->
+<div class="flex flex-col bg-background-light dark:bg-background-dark px-6 pt-6 pb-4">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-2 py-1 rounded bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider">Demo Flow</span>
+</div>
+<h1 class="text-gray-900 dark:text-white tracking-tight text-[32px] font-extrabold leading-tight">Product Demo Journey</h1>
+<p class="text-gray-500 dark:text-gray-400 text-base font-medium leading-normal pt-2">
+            Complete end-to-end user flow for the Nador Real Estate SaaS platform.
+        </p>
+</div>
+<!-- Stats / Overview -->
+<div class="grid grid-cols-2 gap-3 px-6 pb-6">
+<div class="bg-white dark:bg-[#1C2333] p-3 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center gap-3">
+<div class="bg-primary/20 p-2 rounded-lg text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">layers</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Total Steps</p>
+<p class="text-lg text-gray-900 dark:text-white font-bold">06</p>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1C2333] p-3 rounded-xl border border-gray-200 dark:border-gray-800 flex items-center gap-3">
+<div class="bg-emerald-500/20 p-2 rounded-lg text-emerald-500 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</div>
+<div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Status</p>
+<p class="text-lg text-gray-900 dark:text-white font-bold">Complete</p>
+</div>
+</div>
+</div>
+<!-- Horizontal Timeline Scroll Area -->
+<div class="flex flex-col flex-1 bg-background-light dark:bg-background-dark overflow-hidden">
+<div class="px-6 pb-2">
+<h3 class="text-gray-900 dark:text-white text-lg font-bold">Flow Timeline</h3>
+</div>
+<!-- Scroll Container -->
+<div class="flex overflow-x-auto hide-scrollbar snap-x snap-mandatory px-6 gap-4 pb-8 pt-2">
+<!-- Step 1: Onboarding -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">1</div>
+<div class="h-[2px] flex-1 bg-primary/30 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Modern minimal login screen interface on a phone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgvSZMw_dzgebCkoidZY_4y1eu0Fim9azayKO68fWn1qi50PwqNIAeqekTZVyBDYQtnPqpIjuWkRpciNSUXNdqjzFlU9guaL8Wp2n-StwpVefCSAq_ANtVXjdLH0EAXMdJfFHk7WVrKI3cXmAGa99SSmUmRZXaIFe5aTx13A8k8kkKc2oOpMxJvgckBepmTLFi2bveVFlpbOLYCPsiBNWsv_5ldbr4IaxXe4WOFkZug4h6yqWpPcL4sxBVBmLhHxkZasEAHRmt8e3p");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">door_open</span>
+</div>
+<h4 class="text-white text-xl font-bold">Onboarding</h4>
+<p class="text-gray-300 text-sm">User welcome &amp; authentication</p>
+</div>
+</div>
+</div>
+<!-- Step 2: Discovery -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">2</div>
+<div class="h-[2px] flex-1 bg-primary/30 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Map interface with property pins on a dark background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBnpQwFKxyU08UmxNktlTzK_EnFCqI0GMmtJ4qJo3aeHMXVYXjf1sR7jAKZG6v0ev-9pzZLSCS3UipsW3lUkyGfB3n7C31IFLkfvHiYBMV45IH9JQz3bVe01xHhvs6ttXDmmQ0fb9WHi0ys2GPuuWVTQaFchX69GyEGf--biKmQx5DohuIzmrPaIap3Z7LCb_Oq6mV4JqBS1aM__PzjRfwGBbDrV14_nHOQ56bC9bqqSNC_-GGKaDpUQ3DBiF5GL6dRYoC1b4XxhDtw");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">search</span>
+</div>
+<h4 class="text-white text-xl font-bold">Discovery</h4>
+<p class="text-gray-300 text-sm">Property search &amp; listing feed</p>
+</div>
+</div>
+</div>
+<!-- Step 3: Operations -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">3</div>
+<div class="h-[2px] flex-1 bg-primary/30 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Chat interface with message bubbles on a mobile screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlEdNzOiP63LOztrGri_VUFlt1cm1HYP_JhJz7MoXzQI8B_QsAMkCbV8KFyaKP54a_CHRDjNw0ljLySNRxLjV9_3mgBugP4WxI4hjTTzRznPOHQQwSac9tQ0NMjRxr4oKlTEuW4KsqJ2w0IUgqjX9ouf_PwlPnvo4SdVkOdiTalulgsFa63UiIbgODYnDypX0N3-o1BFhV1IOjB51omZkS0CbAtX9iKlfsKqcfLjqZj_E9kbNDkWeBGIZ8aBiyESBrosqr0PEYa7TF");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">chat</span>
+</div>
+<h4 class="text-white text-xl font-bold">Operations</h4>
+<p class="text-gray-300 text-sm">Visits scheduling &amp; chat</p>
+</div>
+</div>
+</div>
+<!-- Step 4: Trust -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">4</div>
+<div class="h-[2px] flex-1 bg-primary/30 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Digital ID verification screen with shield icon" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOU6FM6APt0gfRFwUBmLqevXd8R6xkk1PfFL0thq8l4OnPkTmADnlCnLFHWPVgQquBLHPUXlAQ9pjab4IaG2m4g2UmXP8gM6VZt0PFhuarH543SKDxPQVnFwx-UEfvF0-XcG-7wVgWXjC_FTBEFsEd_fNIg2R4tfuzpyOpZVELcY-L7DjL5DWznJt5PzYedSkMwbb2CT0XABjCirBYmy2BoBLq_cqUp2amDkhBKBU70Xxw9w227pw1cf-yATkXIfA1UULdPZX-OkjT");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">verified_user</span>
+</div>
+<h4 class="text-white text-xl font-bold">Trust</h4>
+<p class="text-gray-300 text-sm">Identity verification flow</p>
+</div>
+</div>
+</div>
+<!-- Step 5: Monetization -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">5</div>
+<div class="h-[2px] flex-1 bg-primary/30 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Payment processing screen with credit card details" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCHj0zy061XeismtEilzF-TBSBsTuZXnZD82d_qclymCizX8DSz-ZQ2glXAZNtguEpyM-bSH34XIIMIYN43PCNPrscZ3i3Z5OmASoyt6WK0t-IIjSb_jGG-pXs9sKC700_C05V47rLC_swKvbq8PzPKXRz8VQwztVsiUdL39lSSe-12la5947EDjPBgZE8vPqkRmBDwmNV0yFKw5kiKyS8DlmJS2IlW7VyitbmntdaJ2iWJy6QlFRbflUWLinH01y_xyKCVJyFrpKhW");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">payments</span>
+</div>
+<h4 class="text-white text-xl font-bold">Monetization</h4>
+<p class="text-gray-300 text-sm">Secure payments &amp; billing</p>
+</div>
+</div>
+</div>
+<!-- Step 6: Management -->
+<div class="snap-center shrink-0 w-[280px] flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-8 rounded-full bg-primary text-white font-bold text-sm shadow-[0_0_10px_rgba(19,91,236,0.5)]">6</div>
+<div class="h-[2px] flex-1 bg-gray-700 rounded-full"></div>
+</div>
+<div class="group relative aspect-[9/16] w-full overflow-hidden rounded-xl bg-gray-800 border border-gray-700 shadow-xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Admin dashboard with graphs and data tables" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2cOCPzrnQ2ojSBH_lJXn4dmTK4zf1t2c8SvSB-qTcReVWo2iGmBI42Mw1u5uzTwW0IXBI1hEEtVWuCMAmBcDBgGkqiTXqgSjV2LE-_FTIEZ_leIFLbHl1LvLvBxwDZdK1GoxbrL0QpE46F4h_LRwpzpZ2UmkkMZs_oC7uEpBLaUBZ4yGTUnkYsOG02npv8X431UfHLJt8ayRKG3DKCG_6zTxDb3Is_khY-qbu0RPl67BM-PNl0Vuq5eqnfDKxLDWuRxTND-W18RDe");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent p-5 flex flex-col justify-end">
+<div class="mb-1 p-2 bg-primary/90 w-fit rounded-lg backdrop-blur-sm">
+<span class="material-symbols-outlined text-white text-[24px]">dashboard</span>
+</div>
+<h4 class="text-white text-xl font-bold">Management</h4>
+<p class="text-gray-300 text-sm">Admin dashboard &amp; controls</p>
+</div>
+</div>
+</div>
+<div class="w-2 shrink-0"></div> <!-- Spacer -->
+</div>
+</div>
+<!-- Footer / Action Area -->
+<div class="bg-background-light dark:bg-background-dark p-6 border-t border-gray-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-lg shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">restart_alt</span>
+            Restart Demo
+        </button>
+<p class="text-center text-gray-500 dark:text-gray-400 text-xs mt-4">
+            Built for Nador Real Estate • v2.4.0
+        </p>
+</div>
+</div>
+</body></html>

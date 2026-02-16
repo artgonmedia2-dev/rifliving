@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Centre d'Exportation - Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "card-dark": "#1a2130",
+                        "input-dark": "#252b3b",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen flex flex-col overflow-x-hidden antialiased selection:bg-primary/30">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-colors duration-200">
+<div class="flex items-center justify-between px-4 py-3">
+<button class="flex items-center justify-center p-2 -ml-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-gray-800 dark:text-white">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold leading-tight">Centre d'Exportation</h1>
+<button class="flex items-center justify-center p-2 -mr-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors relative">
+<span class="material-symbols-outlined text-gray-800 dark:text-white">history</span>
+<!-- Notification dot -->
+<span class="absolute top-2 right-2 flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
+</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col gap-6 p-4 pb-24">
+<!-- Status Indicator -->
+<div class="flex items-center justify-between bg-primary/10 border border-primary/20 rounded-lg p-3">
+<div class="flex items-center gap-3">
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-gray-900 dark:text-gray-100">Dernier export réussi</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Il y a 12 minutes • PDF</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-green-500 text-lg">check_circle</span>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="text-xl font-bold px-1">Sélection des Données</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400 px-1">Choisissez les catégories à exporter.</p>
+</div>
+<!-- Export Cards List -->
+<div class="flex flex-col gap-4">
+<!-- Card 1: Utilisateurs -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-card-dark border border-gray-200 dark:border-gray-800 p-4 shadow-sm transition-all hover:border-primary/50">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/30 text-primary">
+<span class="material-symbols-outlined">group</span>
+</div>
+<div>
+<h3 class="font-bold text-base">Utilisateurs</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Clients, Propriétaires, Semsars</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary/20 dark:peer-focus:ring-primary/30 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Card Content (Visible when checked ideally, but kept visible for demo) -->
+<div class="space-y-4 pt-2 border-t border-gray-100 dark:border-gray-700/50">
+<!-- Date Range -->
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">De</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-input-dark border-gray-200 dark:border-gray-700 rounded-lg text-sm px-3 py-2 text-gray-900 dark:text-white focus:ring-primary focus:border-primary" type="date" value="2023-10-01"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">À</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-input-dark border-gray-200 dark:border-gray-700 rounded-lg text-sm px-3 py-2 text-gray-900 dark:text-white focus:ring-primary focus:border-primary" type="date" value="2023-10-31"/>
+</div>
+</div>
+</div>
+<!-- Format Selection -->
+<div class="flex items-center justify-between bg-gray-50 dark:bg-input-dark/50 p-1 rounded-lg">
+<button class="flex-1 py-1.5 text-xs font-bold rounded-md bg-white dark:bg-card-dark text-primary shadow-sm transition-all text-center">Excel (.xlsx)</button>
+<button class="flex-1 py-1.5 text-xs font-medium rounded-md text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-all text-center">PDF</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Annonces Immobilières -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-card-dark border border-gray-200 dark:border-gray-800 p-4 shadow-sm transition-all hover:border-primary/50">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined">real_estate_agent</span>
+</div>
+<div>
+<h3 class="font-bold text-base">Annonces</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Ventes, Locations, Terrains</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary/20 dark:peer-focus:ring-primary/30 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Collapsed state simulation (opacity reduced for unchecked look in static design) -->
+<div class="opacity-50 pointer-events-none space-y-4 pt-2 border-t border-gray-100 dark:border-gray-700/50">
+<div class="grid grid-cols-2 gap-3">
+<div class="h-9 bg-gray-100 dark:bg-input-dark rounded-lg"></div>
+<div class="h-9 bg-gray-100 dark:bg-input-dark rounded-lg"></div>
+</div>
+</div>
+</div>
+<!-- Card 3: Transactions Financières -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-card-dark border border-gray-200 dark:border-gray-800 p-4 shadow-sm transition-all hover:border-primary/50 ring-1 ring-primary/50">
+<!-- Active Indicator Strip -->
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary"></div>
+<div class="flex items-start justify-between mb-4 pl-2">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h3 class="font-bold text-base text-primary dark:text-white">Transactions</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Commissions, Paiements</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary/20 dark:peer-focus:ring-primary/30 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="space-y-4 pt-2 border-t border-gray-100 dark:border-gray-700/50 pl-2">
+<!-- Date Range -->
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">De</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-input-dark border-gray-200 dark:border-gray-700 rounded-lg text-sm px-3 py-2 text-gray-900 dark:text-white focus:ring-primary focus:border-primary" type="date" value="2023-01-01"/>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-gray-500 dark:text-gray-400">À</label>
+<div class="relative">
+<input class="w-full bg-gray-50 dark:bg-input-dark border-gray-200 dark:border-gray-700 rounded-lg text-sm px-3 py-2 text-gray-900 dark:text-white focus:ring-primary focus:border-primary" type="date" value="2023-12-31"/>
+</div>
+</div>
+</div>
+<!-- Format Selection -->
+<div class="flex items-center justify-between bg-gray-50 dark:bg-input-dark/50 p-1 rounded-lg">
+<button class="flex-1 py-1.5 text-xs font-medium rounded-md text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-all text-center">Excel (.xlsx)</button>
+<button class="flex-1 py-1.5 text-xs font-bold rounded-md bg-white dark:bg-card-dark text-primary shadow-sm transition-all text-center">PDF</button>
+</div>
+</div>
+</div>
+<!-- Card 4: Statistiques -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-card-dark border border-gray-200 dark:border-gray-800 p-4 shadow-sm transition-all hover:border-primary/50">
+<div class="flex items-start justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<div>
+<h3 class="font-bold text-base">Statistiques</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Visites, Clics, Engagement</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary/20 dark:peer-focus:ring-primary/30 rounded-full peer dark:bg-gray-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<!-- Collapsed state simulation -->
+<div class="opacity-50 pointer-events-none space-y-4 pt-2 border-t border-gray-100 dark:border-gray-700/50">
+<div class="grid grid-cols-2 gap-3">
+<div class="h-9 bg-gray-100 dark:bg-input-dark rounded-lg"></div>
+<div class="h-9 bg-gray-100 dark:bg-input-dark rounded-lg"></div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/90 dark:bg-background-dark/95 backdrop-blur-xl border-t border-gray-200 dark:border-gray-800 z-40">
+<div class="flex flex-col gap-3 max-w-md mx-auto">
+<div class="flex justify-between items-center px-1">
+<span class="text-sm text-gray-500 dark:text-gray-400">Total sélectionné</span>
+<span class="text-sm font-bold text-gray-900 dark:text-white">2 fichiers</span>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 bg-primary hover:bg-primary/90 active:scale-[0.98] transition-all text-white gap-2 text-base font-bold shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined">download</span>
+                Générer et Télécharger
+            </button>
+</div>
+</div>
+</body></html>

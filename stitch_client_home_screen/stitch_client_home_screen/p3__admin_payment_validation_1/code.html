@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Validation des Paiements - Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#3B82F6", // Brighter blue for dark mode
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#0B0F15", // Very deep, rich dark
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#161B26", // Slightly lighter for contrast
+                        "surface-highlight": "#1F2937", // For hover states
+                        "success": "#10B981",
+                        "danger": "#EF4444",
+                        "border-dark": "#272E3F", // Custom border color
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-gray-900 dark:text-gray-100 transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl dark:shadow-black/50 border-x dark:border-border-dark/50">
+<div class="sticky top-0 z-50 flex items-center bg-surface-light dark:bg-surface-dark/95 backdrop-blur-md p-4 pb-3 justify-between border-b border-gray-200 dark:border-border-dark">
+<div class="text-gray-900 dark:text-white flex size-10 shrink-0 items-center justify-center cursor-pointer rounded-lg hover:bg-gray-100 dark:hover:bg-surface-highlight transition-colors">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</div>
+<h2 class="text-gray-900 dark:text-white text-[17px] font-bold leading-tight tracking-tight flex-1 text-center">
+        Validation des Paiements
+    </h2>
+<div class="flex size-10 items-center justify-center">
+<button class="relative flex items-center justify-center rounded-lg hover:bg-gray-100 dark:hover:bg-surface-highlight transition-colors p-2">
+<span class="material-symbols-outlined text-gray-900 dark:text-white text-[22px]">notifications</span>
+<span class="absolute top-2.5 right-2.5 h-2 w-2 rounded-full bg-danger border border-white dark:border-surface-dark"></span>
+</button>
+</div>
+</div>
+<div class="px-4 py-4 bg-surface-light dark:bg-surface-dark border-b border-transparent dark:border-border-dark">
+<label class="flex flex-col h-11 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full shadow-sm dark:shadow-none">
+<div class="text-gray-400 dark:text-gray-500 flex border border-r-0 border-gray-200 dark:border-border-dark bg-gray-50 dark:bg-background-dark items-center justify-center pl-3.5 rounded-l-lg">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-lg text-gray-900 dark:text-white focus:outline-0 focus:ring-1 focus:ring-primary/50 focus:border-primary/50 border-l-0 border-gray-200 dark:border-border-dark bg-gray-50 dark:bg-background-dark h-full placeholder:text-gray-400 dark:placeholder:text-gray-600 px-3 pl-2 text-sm font-medium leading-normal transition-all" placeholder="Rechercher un utilisateur..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-2.5 px-4 pb-4 pt-1 overflow-x-auto hide-scrollbar bg-surface-light dark:bg-surface-dark border-b border-gray-200 dark:border-border-dark">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-900 dark:bg-primary pl-4 pr-4 transition-transform active:scale-95 shadow-sm">
+<p class="text-white text-xs font-bold leading-normal">Tout</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-surface-highlight border border-transparent dark:border-border-dark pl-4 pr-4 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700/50">
+<p class="text-gray-900 dark:text-gray-300 text-xs font-semibold leading-normal">Semsar</p>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-gray-100 dark:bg-surface-highlight border border-transparent dark:border-border-dark pl-4 pr-4 transition-colors hover:bg-gray-200 dark:hover:bg-gray-700/50">
+<p class="text-gray-900 dark:text-gray-300 text-xs font-semibold leading-normal">Propriétaire</p>
+</button>
+</div>
+<div class="px-4 py-4 flex justify-between items-center bg-background-light dark:bg-background-dark">
+<p class="text-gray-500 dark:text-gray-400 text-xs font-bold uppercase tracking-wider leading-normal">3 paiements en attente</p>
+<button class="text-primary text-xs font-bold hover:text-primary/80 transition-colors uppercase tracking-wide">Rafraîchir</button>
+</div>
+<div class="flex flex-col gap-3 px-4 pb-20">
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-lg shadow-sm dark:shadow-none border border-gray-200 dark:border-border-dark overflow-hidden transition-all hover:border-gray-300 dark:hover:border-gray-600">
+<div class="p-4 flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 rounded-full bg-gray-200 dark:bg-gray-700 bg-cover bg-center shrink-0 ring-2 ring-white dark:ring-surface-highlight" data-alt="Portrait of Karim El Idrissi" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgRjRNwZMsSu-nE-z8U8s5Rkl68KPgsbO4w3bQUekvOoqMWv3z_J28OPiwe9w5UICv12l_XhZk5YeGEaXGuS-wgODf8tLBnXsvyTuQbiVhOpl6ACJDAUBy_OO5WrWyHhZtsZPGvMTo4Hzn5crAKZSB0vnrtOXw4IfQ9sWUhqiuTVtCw5FBIH0JQTMmsGmBLvOhC4ylPyY07mIrGsO-1Dc9wGgETn4QBasRd0sr8b3wOXC73ZAsyc1hf0HpL01FvUAKOPjZXqw-nmjO');"></div>
+<div class="flex-1 min-w-0 pt-0.5">
+<h3 class="text-gray-900 dark:text-white text-[15px] font-bold leading-tight truncate">Karim El Idrissi</h3>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wide border border-blue-100 dark:border-blue-800/30">Semsar</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-white bg-primary px-2 py-1 rounded text-xs font-bold shadow-sm shadow-primary/20">300 DH</span>
+<span class="text-[11px] text-gray-500 dark:text-gray-500 font-medium mt-1">10:30 AM</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-1">
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Plan</span>
+<span class="text-xs font-bold text-gray-900 dark:text-gray-200">Pack Illimité</span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark items-start">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Preuve</span>
+<button class="flex items-center gap-1.5 text-primary text-xs font-bold hover:underline">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                        Voir le reçu
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-1">
+<button class="group flex items-center justify-center h-10 rounded-md bg-transparent hover:bg-danger/10 border border-danger/30 dark:border-danger/30 hover:border-danger text-danger transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">close</span>
+                    Rejeter
+                </button>
+<button class="group flex items-center justify-center h-10 rounded-md bg-success hover:bg-success/90 text-white shadow-lg shadow-success/20 transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">check</span>
+                    Approuver
+                </button>
+</div>
+</div>
+</div>
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-lg shadow-sm dark:shadow-none border border-gray-200 dark:border-border-dark overflow-hidden transition-all hover:border-gray-300 dark:hover:border-gray-600">
+<div class="p-4 flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 rounded-full bg-indigo-50 dark:bg-indigo-900/20 flex items-center justify-center shrink-0 text-indigo-600 dark:text-indigo-400 font-bold text-sm ring-2 ring-white dark:ring-surface-highlight border border-indigo-100 dark:border-indigo-800/30">
+                    FB
+                </div>
+<div class="flex-1 min-w-0 pt-0.5">
+<h3 class="text-gray-900 dark:text-white text-[15px] font-bold leading-tight truncate">Fatima Benali</h3>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-purple-50 dark:bg-purple-900/20 text-purple-600 dark:text-purple-400 text-[10px] font-bold uppercase tracking-wide border border-purple-100 dark:border-purple-800/30">Propriétaire</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-white bg-primary px-2 py-1 rounded text-xs font-bold shadow-sm shadow-primary/20">150 DH</span>
+<span class="text-[11px] text-gray-500 dark:text-gray-500 font-medium mt-1">Hier, 18:45</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-1">
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Plan</span>
+<span class="text-xs font-bold text-gray-900 dark:text-gray-200">Pack Standard</span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark items-start">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Preuve</span>
+<button class="flex items-center gap-1.5 text-primary text-xs font-bold hover:underline">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                        Voir le reçu
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-1">
+<button class="group flex items-center justify-center h-10 rounded-md bg-transparent hover:bg-danger/10 border border-danger/30 dark:border-danger/30 hover:border-danger text-danger transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">close</span>
+                    Rejeter
+                </button>
+<button class="group flex items-center justify-center h-10 rounded-md bg-success hover:bg-success/90 text-white shadow-lg shadow-success/20 transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">check</span>
+                    Approuver
+                </button>
+</div>
+</div>
+</div>
+<div class="flex flex-col bg-surface-light dark:bg-surface-dark rounded-lg shadow-sm dark:shadow-none border border-gray-200 dark:border-border-dark overflow-hidden transition-all hover:border-gray-300 dark:hover:border-gray-600">
+<div class="p-4 flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<div class="h-10 w-10 rounded-full bg-gray-200 dark:bg-gray-700 bg-cover bg-center shrink-0 ring-2 ring-white dark:ring-surface-highlight" data-alt="Portrait of Youssef Amrani" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaBJ9dWYj32e7x16p1aD26FtcK6UkB89pTj-WM91jvVRpb0MUn5V5-oJmCmCuC4RY6hYKYrzt460uaqmSp6yCRmWSSMwH5GS_4eVJ9ferbbUR32Z2lY9rs7RrsLXZmZr3NJl0nYoPbNWtNCxba-upG-H_HAyZP08FykCvB6HsBaPHnXeAj-sOVbqBmS8WEWYxtT6mobn3a4DlyuUH6b9YO_viO5DAXID8aGfYwi4TjRgHkyZBUNu6-v5fZmjcU9RFjaP1MN3bvXg1A');"></div>
+<div class="flex-1 min-w-0 pt-0.5">
+<h3 class="text-gray-900 dark:text-white text-[15px] font-bold leading-tight truncate">Youssef Amrani</h3>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="px-1.5 py-0.5 rounded bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wide border border-blue-100 dark:border-blue-800/30">Semsar</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-white bg-primary px-2 py-1 rounded text-xs font-bold shadow-sm shadow-primary/20">500 DH</span>
+<span class="text-[11px] text-gray-500 dark:text-gray-500 font-medium mt-1">23 Oct, 14:20</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 pt-1">
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Plan</span>
+<span class="text-xs font-bold text-gray-900 dark:text-gray-200">Pack Premium</span>
+</div>
+<div class="flex flex-col gap-1.5 p-2.5 rounded-lg bg-gray-50 dark:bg-background-dark border border-gray-100 dark:border-border-dark items-start">
+<span class="text-[10px] text-gray-500 dark:text-gray-500 font-bold uppercase tracking-wider">Preuve</span>
+<button class="flex items-center gap-1.5 text-primary text-xs font-bold hover:underline">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+                        Voir le reçu
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 mt-1">
+<button class="group flex items-center justify-center h-10 rounded-md bg-transparent hover:bg-danger/10 border border-danger/30 dark:border-danger/30 hover:border-danger text-danger transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">close</span>
+                    Rejeter
+                </button>
+<button class="group flex items-center justify-center h-10 rounded-md bg-success hover:bg-success/90 text-white shadow-lg shadow-success/20 transition-all font-bold text-xs uppercase tracking-wide gap-1.5">
+<span class="material-symbols-outlined text-[18px] group-hover:scale-110 transition-transform">check</span>
+                    Approuver
+                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

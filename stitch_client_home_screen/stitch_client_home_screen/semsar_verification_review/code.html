@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Semsar Verification Review</title>
+<!-- Google Fonts: Manrope -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                        "success": "#10b981", // Emerald 500
+                        "danger": "#ef4444",  // Red 500
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-24"> <!-- pb-24 for fixed footer space -->
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-white dark:bg-background-dark px-4 py-3 shadow-sm dark:border-b dark:border-slate-800">
+<button class="flex size-10 items-center justify-center rounded-full text-slate-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold leading-tight text-slate-900 dark:text-white">Verification Request</h1>
+<div class="flex items-center justify-end">
+<span class="inline-flex items-center rounded-full bg-orange-100 px-2.5 py-0.5 text-xs font-medium text-orange-800 dark:bg-orange-900/30 dark:text-orange-300">
+                    Pending
+                </span>
+</div>
+</header>
+<!-- ProfileHeader -->
+<section class="mt-4 px-4">
+<div class="flex flex-col gap-4 rounded-xl bg-white p-4 shadow-sm dark:bg-[#1a2230] sm:flex-row sm:items-center sm:justify-between">
+<div class="flex items-center gap-4">
+<div class="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border-2 border-white shadow-sm dark:border-slate-700">
+<img alt="Portrait of applicant Ahmed Benali" class="h-full w-full object-cover" data-alt="Portrait of applicant Ahmed Benali" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrSEBC4IPeHECBI48evVXtHHMMZqdDCrZ05BuAVumFxXz793Cl3xIR71KSq7ufoTvjEhjpDmkYK4yAIhV7ykfobKM28p6ByugGqhQpCy9QQbUtmrbyz5n5fgurubQiLRVtJNy0ErvV5qi9OBMHNSvpqjSEccHTMTJxgzrWfL0lRA_AHPKTsr388IVuq2s266D1cMPGlwpCjx-oMXzO53LrFLBmviy3tOwc887AOQM8FZ9mdFDGssvMFJ7eM4LLesBqz6GovCAFVQSd"/>
+</div>
+<div class="flex flex-col justify-center">
+<h2 class="text-xl font-bold text-slate-900 dark:text-white">Ahmed Benali</h2>
+<div class="mt-1 flex flex-col gap-1 text-sm text-slate-500 dark:text-slate-400 sm:flex-row sm:gap-3">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+                                Semsar ID: #8291
+                            </span>
+<span class="hidden sm:block">•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                                Applied: Oct 24, 2023
+                            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Registration Details (DescriptionList) -->
+<section class="mt-6">
+<h3 class="px-4 pb-2 text-lg font-bold leading-tight text-slate-900 dark:text-white">Registration Details</h3>
+<div class="mx-4 overflow-hidden rounded-xl bg-white shadow-sm dark:bg-[#1a2230]">
+<div class="grid grid-cols-[1fr_1.5fr] gap-y-4 p-5 sm:grid-cols-[1fr_2fr]">
+<div class="col-span-2 grid grid-cols-subgrid border-b border-slate-100 py-3 last:border-0 dark:border-slate-700/50">
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400">CIN Number</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-white">JB123456</p>
+</div>
+<div class="col-span-2 grid grid-cols-subgrid border-b border-slate-100 py-3 last:border-0 dark:border-slate-700/50">
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400">Date of Birth</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-white">12/05/1985</p>
+</div>
+<div class="col-span-2 grid grid-cols-subgrid py-3">
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400">Address</p>
+<p class="text-sm font-semibold text-slate-900 dark:text-white">Hay Al Matar, Nador</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Identity Documents -->
+<section class="mt-6">
+<h3 class="px-4 pb-2 text-lg font-bold leading-tight text-slate-900 dark:text-white">Identity Documents</h3>
+<div class="mx-4 flex flex-col gap-4">
+<!-- Front Side -->
+<div class="group relative overflow-hidden rounded-xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-[#1a2230]">
+<div class="mb-2 flex items-center justify-between">
+<span class="text-sm font-bold text-slate-700 dark:text-slate-200">Carte Nationale (Front)</span>
+<span class="material-symbols-outlined text-slate-400" style="font-size: 20px;">visibility</span>
+</div>
+<div class="relative aspect-[1.586/1] w-full overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
+<img alt="Front side of Moroccan National ID Card" class="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105" data-alt="Front side of Moroccan National ID Card" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtzM195jpvEVXpMQDyZE1Vtwt--wZbTFKnWOfDEFqvdsv8bUhGXCZpSPY9p-v6iieYfk9UTSuK89MBVZ2EPRt8Moedp7plVC-_ydDt1Mi0lWMs0d9dps9KQ3IjztPiZj9E9vDttW9Brb4QAzB2wcyXQTZ4UTXxR66km4ZVPR9_MHLr4C4bKkbWjdMYcxpsXAW6GYkqlKPpVvO1OGPF3fUs3cbu8B0PKi3mWQJGYNU5nJXmw8WlWsNO3rh2rf7RmFsPHNN9gsgsAqG-"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10 opacity-0 transition-opacity group-hover:opacity-100">
+<button class="rounded-full bg-white/90 p-3 text-primary shadow-lg backdrop-blur-sm dark:bg-slate-900/90">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Back Side -->
+<div class="group relative overflow-hidden rounded-xl bg-white p-3 shadow-sm transition-all hover:shadow-md dark:bg-[#1a2230]">
+<div class="mb-2 flex items-center justify-between">
+<span class="text-sm font-bold text-slate-700 dark:text-slate-200">Carte Nationale (Back)</span>
+<span class="material-symbols-outlined text-slate-400" style="font-size: 20px;">visibility</span>
+</div>
+<div class="relative aspect-[1.586/1] w-full overflow-hidden rounded-lg bg-slate-100 dark:bg-slate-800">
+<img alt="Back side of Moroccan National ID Card with barcode" class="h-full w-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105" data-alt="Back side of Moroccan National ID Card with barcode" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN41SoCc59m3l48Ic3ZGIoNGMYrI__BXEUJNfOUujW6_6b1uIAaFLdjSv3FWMhXv_Al9gPNcBQaao0XAI2OvCX8-EOYrAOVWReOyDjyhPTwxY7sv9v8KaSaMYv8FeInD2CSAGgXeOxHZnXADeFb_Hp-tAW0KQ_aYkl47racIFMboZD0QK5Qq9YwB8d5VaMBPuGRwnMYmXRDV0utybugqRQtp06WoXk-EnN4beG8coLHsyYcVMXqRVDKMNmrwNlpdHdU4WFYxLhr_cL"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10 opacity-0 transition-opacity group-hover:opacity-100">
+<button class="rounded-full bg-white/90 p-3 text-primary shadow-lg backdrop-blur-sm dark:bg-slate-900/90">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Admin Notes / Rejection Reason -->
+<section class="mt-6 mb-4 px-4">
+<h3 class="pb-2 text-lg font-bold leading-tight text-slate-900 dark:text-white">Admin Decision Notes</h3>
+<div class="rounded-xl bg-white p-4 shadow-sm dark:bg-[#1a2230]">
+<label class="sr-only" for="notes">Internal notes or rejection reason</label>
+<textarea class="block w-full rounded-lg border-slate-200 bg-slate-50 p-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-primary dark:border-slate-700 dark:bg-slate-800/50 dark:text-white dark:placeholder:text-slate-500" id="notes" placeholder="Enter reason for rejection or internal verification notes..." rows="4"></textarea>
+<p class="mt-2 text-xs text-slate-400 dark:text-slate-500">Provide a reason if rejecting. This will be sent to the Semsar.</p>
+</div>
+</section>
+<!-- Fixed Bottom Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-40 flex flex-col gap-3 border-t border-slate-200 bg-white/90 p-4 backdrop-blur-md dark:border-slate-800 dark:bg-[#101622]/95 sm:flex-row sm:justify-end">
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg border border-danger/20 bg-red-50 px-6 py-3.5 text-sm font-bold text-danger transition-colors hover:bg-red-100 active:bg-red-200 dark:border-red-900/30 dark:bg-red-900/10 dark:text-red-400 dark:hover:bg-red-900/20 sm:flex-none sm:w-auto sm:min-w-[140px]">
+<span class="material-symbols-outlined text-[20px]">block</span>
+                Reject Request
+            </button>
+<button class="flex flex-1 items-center justify-center gap-2 rounded-lg bg-success px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-success/20 transition-all hover:bg-emerald-600 hover:shadow-success/30 active:scale-[0.98] sm:flex-none sm:w-auto sm:min-w-[180px]">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+                Approve &amp; Badge
+            </button>
+</div>
+</div>
+</body></html>

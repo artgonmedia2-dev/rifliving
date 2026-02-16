@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Property Comparison View</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex flex-col min-h-screen max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl overflow-hidden">
+<header class="sticky top-0 z-30 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between p-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-gray-500 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight flex-1 text-center pr-10">Compare Properties</h2>
+</div>
+</header>
+<main class="flex-1 relative overflow-hidden flex flex-col">
+<div class="overflow-x-auto flex-1 pb-24 no-scrollbar"> 
+<div class="inline-block min-w-full align-middle">
+<table class="min-w-full border-separate border-spacing-0">
+<thead>
+<tr>
+<th class="sticky left-0 z-20 w-[88px] bg-white dark:bg-background-dark border-b border-gray-100 dark:border-gray-800 p-2 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.1)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center h-full text-gray-400">
+<span class="text-[10px] font-bold uppercase tracking-wider">Features</span>
+</div>
+</th>
+<th class="min-w-[160px] w-[160px] p-0 border-b border-gray-100 dark:border-gray-800 align-top group">
+<div class="relative h-36 w-full">
+<img alt="Property 1" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbZj2gID2fP2rO0VxOE1gu9piltFM_UEEbbL-uoDefhM28SYek-dObd5ICew20pkCR60yM-tAtJTf0ST2HwNz-8z8skEWpwM_SQwpP8YsnE8IUZN15nzfEERusRNnzu2iUnUNX8d3H7D13rQl6maRuOVX1TaLBQ21pn9bZc65S9blQspEjSf5zKAgLTvrScwFbSlztr6CphI8SEXp1Vf5ea83ApoyCyQlcR5jZnhAYqpeYeZc7PAzfXwtjH2TTGLhCayoW-wTAPXm8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3">
+<p class="text-white text-sm font-bold truncate">Villa Al Matar</p>
+<p class="text-white/80 text-[10px] truncate">Ref: #VL293</p>
+</div>
+<button class="absolute top-2 right-2 bg-black/20 hover:bg-black/40 backdrop-blur-sm rounded-full p-1 text-white transition-colors">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</th>
+<th class="min-w-[160px] w-[160px] p-0 border-b border-gray-100 dark:border-gray-800 align-top group border-l border-white/10">
+<div class="relative h-36 w-full">
+<img alt="Property 2" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0j28ojec4U4WP7WJ9Hca8pta36nGKNngn52LUoKDXXkopK1A5MLes5Cy303qsOarBdQ8F7W0bgq5D2XNrayBeTTeZdN-5-HEdX20-cXyzR8SKlTHik0jJoaHYkzOKkaXQUOAS4NGETlSBmyjHRLSjJX8eVjtXGgGNUqMUZ_FeG3ghi6_8067HHvWb2xUwuHwFRy_ia4iXqnrUnYt7GVsewRVz4n3iJwYSmat5-gEbHLDG3sLVdbMQ4KdNX6Xiwv2MxcdKh78bgATT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3">
+<p class="text-white text-sm font-bold truncate">Apt Centre Ville</p>
+<p class="text-white/80 text-[10px] truncate">Ref: #AP402</p>
+</div>
+<button class="absolute top-2 right-2 bg-black/20 hover:bg-black/40 backdrop-blur-sm rounded-full p-1 text-white transition-colors">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</th>
+<th class="min-w-[160px] w-[160px] p-0 border-b border-gray-100 dark:border-gray-800 align-top group border-l border-white/10">
+<div class="relative h-36 w-full">
+<img alt="Property 3" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqk_GLLHBz5JrhYAT373Kjt5_OYAdb84YerQPZleSPdSnWvblrL2Zt8IJC7nAh8x1vqftAI-iqCr2PZSBXwv8PJcKKa-hjW4NKaJvvmmCtthpruQNX74uXuaw05fxazNmYx0Kab88FiZgGxqxDSnkIlw7n7HMqFKi3Iebi8KZB5N1UF9FrW3IO8c65jOom6g_HmWwJYQyuW2BcETEmq4Lw8oEsPCIN5IEw0GUu1l3EGlYUPe9jI6T_X1_5vClGU1zaykgPfxpVyjt5"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3">
+<p class="text-white text-sm font-bold truncate">Duplex Corniche</p>
+<p class="text-white/80 text-[10px] truncate">Ref: #DP991</p>
+</div>
+<button class="absolute top-2 right-2 bg-black/20 hover:bg-black/40 backdrop-blur-sm rounded-full p-1 text-white transition-colors">
+<span class="material-symbols-outlined text-sm">close</span>
+</button>
+</div>
+</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<tr class="group">
+<td class="sticky left-0 z-10 bg-gray-50 dark:bg-[#151b26] p-4 border-b border-gray-100 dark:border-gray-800 font-medium text-gray-500 dark:text-gray-400 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xl">attach_money</span>
+<span class="text-[10px] uppercase font-bold tracking-tight">Price</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-[#111318] dark:text-white font-bold text-base">2.5M MAD</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle bg-green-50/60 dark:bg-green-900/10 border-x border-green-100 dark:border-green-900/30">
+<span class="text-green-700 dark:text-green-400 font-bold text-base">1.2M MAD</span>
+<div class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-green-100 dark:bg-green-900/40 text-[9px] text-green-700 dark:text-green-300 font-bold mt-1 uppercase tracking-wide">
+                                        Best Deal
+                                    </div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-[#111318] dark:text-white font-bold text-base">1.8M MAD</span>
+</td>
+</tr>
+<tr>
+<td class="sticky left-0 z-10 bg-gray-50 dark:bg-[#151b26] p-4 border-b border-gray-100 dark:border-gray-800 font-medium text-gray-500 dark:text-gray-400 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xl">square_foot</span>
+<span class="text-[10px] uppercase font-bold tracking-tight">Area</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle bg-green-50/60 dark:bg-green-900/10 border-x border-green-100 dark:border-green-900/30">
+<span class="text-green-700 dark:text-green-400 font-bold text-base">300 m²</span>
+<div class="text-[10px] text-green-600 dark:text-green-400 font-semibold mt-1">Largest</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-gray-600 dark:text-gray-300 font-medium">120 m²</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-gray-600 dark:text-gray-300 font-medium">180 m²</span>
+</td>
+</tr>
+<tr>
+<td class="sticky left-0 z-10 bg-gray-50 dark:bg-[#151b26] p-4 border-b border-gray-100 dark:border-gray-800 font-medium text-gray-500 dark:text-gray-400 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xl">bed</span>
+<span class="text-[10px] uppercase font-bold tracking-tight">Rooms</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle bg-green-50/60 dark:bg-green-900/10 border-x border-green-100 dark:border-green-900/30">
+<span class="text-green-700 dark:text-green-400 font-bold text-base">5 Rooms</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-gray-600 dark:text-gray-300 font-medium">3 Rooms</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-gray-600 dark:text-gray-300 font-medium">4 Rooms</span>
+</td>
+</tr>
+<tr>
+<td class="sticky left-0 z-10 bg-gray-50 dark:bg-[#151b26] p-4 border-b border-gray-100 dark:border-gray-800 font-medium text-gray-500 dark:text-gray-400 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xl">location_on</span>
+<span class="text-[10px] uppercase font-bold tracking-tight">Loc.</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-[#111318] dark:text-white font-medium block w-24 mx-auto leading-tight">Al Matar</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-[#111318] dark:text-white font-medium block w-24 mx-auto leading-tight">Centre Ville</span>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<span class="text-[#111318] dark:text-white font-medium block w-24 mx-auto leading-tight">Corniche</span>
+</td>
+</tr>
+<tr>
+<td class="sticky left-0 z-10 bg-gray-50 dark:bg-[#151b26] p-4 border-b border-gray-100 dark:border-gray-800 font-medium text-gray-500 dark:text-gray-400 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+<div class="flex flex-col items-center justify-center gap-1">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="text-[10px] uppercase font-bold tracking-tight">Semsar</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<div class="flex items-center justify-center gap-1">
+<span class="text-[#111318] dark:text-white font-bold">4.2</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm">star</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle">
+<div class="flex items-center justify-center gap-1">
+<span class="text-[#111318] dark:text-white font-bold">4.5</span>
+<span class="material-symbols-outlined text-yellow-400 text-sm">star</span>
+</div>
+</td>
+<td class="p-4 text-center border-b border-gray-100 dark:border-gray-800 align-middle bg-green-50/60 dark:bg-green-900/10 border-x border-green-100 dark:border-green-900/30">
+<div class="flex items-center justify-center gap-1">
+<span class="text-green-700 dark:text-green-400 font-bold">4.9</span>
+<span class="material-symbols-outlined text-green-600 dark:text-green-400 text-sm">star</span>
+</div>
+<div class="text-[10px] text-green-600 dark:text-green-400 font-semibold mt-1">Top Rated</div>
+</td>
+</tr>
+<tr>
+<td class="sticky left-0 z-10 bg-white dark:bg-background-dark p-4 border-t border-gray-100 dark:border-gray-800 shadow-[2px_0_5px_-2px_rgba(0,0,0,0.05)] dark:shadow-none">
+</td>
+<td class="p-4 text-center align-top border-t border-gray-100 dark:border-gray-800">
+<button class="w-full bg-primary hover:bg-blue-600 text-white text-xs font-bold py-3 px-2 rounded-xl shadow-sm transition-transform active:scale-95">
+                                        Book Visit
+                                    </button>
+</td>
+<td class="p-4 text-center align-top border-t border-gray-100 dark:border-gray-800">
+<button class="w-full bg-primary hover:bg-blue-600 text-white text-xs font-bold py-3 px-2 rounded-xl shadow-sm transition-transform active:scale-95">
+                                        Book Visit
+                                    </button>
+</td>
+<td class="p-4 text-center align-top border-t border-gray-100 dark:border-gray-800">
+<button class="w-full bg-primary hover:bg-blue-600 text-white text-xs font-bold py-3 px-2 rounded-xl shadow-sm transition-transform active:scale-95">
+                                        Book Visit
+                                    </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

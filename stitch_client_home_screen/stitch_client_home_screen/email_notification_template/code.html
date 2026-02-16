@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Visit Confirmed Notification</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#135bec",
+              "background-light": "#f6f6f8",
+              "background-dark": "#101622",
+              "card-light": "#ffffff",
+              "card-dark": "#1c2431",
+              "text-main-light": "#111318",
+              "text-main-dark": "#e2e8f0",
+              "text-sub-light": "#616f89",
+              "text-sub-dark": "#94a3b8",
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display min-h-screen flex justify-center p-4">
+<!-- Main Email Container (Simulated Mobile Screen) -->
+<div class="w-full max-w-md bg-white dark:bg-card-dark rounded-2xl shadow-xl overflow-hidden my-4 relative flex flex-col">
+<!-- Header / Logo -->
+<div class="pt-8 pb-4 flex justify-center items-center">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[20px]">apartment</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-text-main-light dark:text-text-main-dark">NadorEstate</span>
+</div>
+</div>
+<!-- Success Status -->
+<div class="px-6 py-4 text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 mb-4">
+<span class="material-symbols-outlined text-4xl">check_circle</span>
+</div>
+<h1 class="text-2xl font-extrabold text-text-main-light dark:text-text-main-dark mb-2">Visit Confirmed!</h1>
+<p class="text-text-sub-light dark:text-text-sub-dark text-base leading-relaxed">
+                Hello Jane, your visit has been scheduled successfully. The broker has confirmed the appointment.
+            </p>
+</div>
+<!-- Property Card -->
+<div class="px-4 py-2">
+<div class="bg-background-light dark:bg-background-dark/50 rounded-xl p-4 border border-gray-100 dark:border-gray-800">
+<!-- Property Image -->
+<div class="w-full aspect-video bg-cover bg-center rounded-lg mb-4 relative overflow-hidden" data-alt="Modern apartment interior with bright lighting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHxlTao7BKcggTZrhHOltfvzcQBYKFWVyLd6DeVVPq7FrT_nuIk1qUZBfKLz8eiNITeH1jvgb_lC6_vy3J0a6Mja-zMFs4G-xnGAgbftYFGupciExhV04v-aMEuOnFHqP3QGFamA4fgr6ixTeUDbZpZFhId7rgUNq3Jqk5vI5kyArTLH_pgGTNbE-x3zusfnLcRMs_Sx6tie8IbAZxutAVVNkrL4-uH2miyWtsiinimHS339PKaEn5O6RmaqgFr04I76LsAPsGRhpa");'>
+<div class="absolute top-2 right-2 bg-white/90 dark:bg-black/70 px-2 py-1 rounded text-xs font-bold text-text-main-light dark:text-white backdrop-blur-sm">
+                         For Sale
+                     </div>
+</div>
+<!-- Property Details -->
+<div class="flex flex-col gap-1 mb-4">
+<h2 class="text-lg font-bold text-text-main-light dark:text-text-main-dark leading-tight">3 Bedroom Apartment</h2>
+<p class="text-text-sub-light dark:text-text-sub-dark text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+                        Quartier Administratif, Nador
+                    </p>
+<p class="text-primary font-bold text-lg mt-1">1,200,000 MAD</p>
+</div>
+<!-- Visit Details Grid -->
+<div class="grid grid-cols-2 gap-3 border-t border-gray-200 dark:border-gray-700 pt-4">
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+</div>
+<div>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark font-medium uppercase tracking-wide">Date</p>
+<p class="text-sm font-semibold text-text-main-light dark:text-text-main-dark">Wed, Oct 24</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+</div>
+<div>
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark font-medium uppercase tracking-wide">Time</p>
+<p class="text-sm font-semibold text-text-main-light dark:text-text-main-dark">14:30 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Agent Profile -->
+<div class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gray-200 dark:bg-gray-700 bg-cover bg-center" data-alt="Portrait of a smiling real estate agent" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBi_3V6bo9unHk_zumrjKmSBE0E4EV0uBAPv5bIRysn2UXXPqUf9LTEduvOwfYZiqnCgQX7B69LZmD7ebzwvsX7dtPfa314HKw_tgz2m-VbT4hzGvpoeuTKOFgADnI9iQmdVL1brCYeBpb6FQg2YDt_9j8jMPp_bKbkB5WtjxpmYqaNrD8d0MXP49dxMqC4P-ARPC4f2jLBgaACzqpUXbyp-bWBaX876Rkl6kGbis9MqRw6twV1jQK-jViCf7BOsG3M3NAJVfBXuYiQ");'></div>
+<div class="flex flex-col">
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark">Your Agent</p>
+<p class="text-sm font-bold text-text-main-light dark:text-text-main-dark">Ahmed Benali</p>
+</div>
+<div class="ml-auto flex gap-2">
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 text-text-sub-light dark:text-text-sub-dark flex items-center justify-center hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-gray-100 dark:bg-gray-800 text-text-sub-light dark:text-text-sub-dark flex items-center justify-center hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[18px]">call</span>
+</button>
+</div>
+</div>
+</div>
+<!-- CTA Button -->
+<div class="px-6 pb-6 pt-2">
+<button class="w-full bg-primary hover:bg-blue-700 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg shadow-blue-500/30 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span>View Visit in App</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+<p class="text-center text-xs text-text-sub-light dark:text-text-sub-dark mt-4">
+                Need to reschedule? <a class="text-primary hover:underline font-medium" href="#">Click here</a>
+</p>
+</div>
+<!-- Footer -->
+<div class="bg-background-light dark:bg-background-dark/30 mt-auto py-6 px-6 border-t border-gray-100 dark:border-gray-800 text-center">
+<p class="text-xs text-text-sub-light dark:text-text-sub-dark mb-4">
+                Questions? <a class="underline" href="#">Contact Support</a>
+</p>
+<div class="flex justify-center gap-4 mb-4">
+<a class="text-text-sub-light dark:text-text-sub-dark hover:text-primary transition-colors" href="#">
+<span class="sr-only">Facebook</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path>
+</svg>
+</a>
+<a class="text-text-sub-light dark:text-text-sub-dark hover:text-primary transition-colors" href="#">
+<span class="sr-only">Instagram</span>
+<svg aria-hidden="true" class="h-5 w-5" fill="currentColor" viewbox="0 0 24 24">
+<path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.409-.06 3.809-.06zm0 1.8c-2.43 0-2.742.01-3.694.054-.954.044-1.474.204-1.817.338a3.102 3.102 0 00-1.15.748 3.102 3.102 0 00-.749 1.15c-.133.343-.294.864-.338 1.817-.043.952-.054 1.263-.054 3.694s.01 2.742.054 3.694c.044.954.204 1.474.338 1.817.202.523.493.96.908 1.258a3.102 3.102 0 001.15.749c.343.133.864.294 1.817.338.952.043 1.263.054 3.694.054s2.742-.01 3.694-.054c.954-.044 1.474-.204 1.817-.338a3.102 3.102 0 001.15-.749 3.102 3.102 0 00.748-1.15c.134-.343.295-.864.339-1.817.043-.952.054-1.263.054-3.694s-.01-2.742-.054-3.694c-.044-.954-.204-1.474-.338-1.817a3.102 3.102 0 00-.749-1.15 3.102 3.102 0 00-1.15-.749c-.343-.133-.864-.294-1.817-.338-.952-.043-1.263-.054-3.694-.054zm0 4.542a4.458 4.458 0 110 8.916 4.458 4.458 0 010-8.916zm0 1.8a2.658 2.658 0 100 5.316 2.658 2.658 0 000-5.316zm5.836-5.185a1.198 1.198 0 110 2.396 1.198 1.198 0 010-2.396z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+<p class="text-[10px] text-gray-400">
+                © 2024 NadorEstate. All rights reserved.<br/>
+                Hay Al Matar, Nador, Morocco
+            </p>
+</div>
+</div>
+</body></html>

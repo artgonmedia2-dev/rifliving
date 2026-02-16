@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Favorites List</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "secondary": "#2c3e50",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>body {
+    min-height: max(884px, 100dvh)
+    }.custom-checkbox:checked {
+    background-color: #135bec;
+    border-color: #135bec;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCUlExTxRt-_2_DduBFD7rzAmT8qTNzLt_Uxhte0qYgQ7tIq378NWl08diXIMvQaN30VrbhZgj7cbCnni8Qe-_Z_8cDjZVdU87O5EaHuPkCGD4-ojJHX3IsjUHHV-oW3AT4Cx6-_cFggrHzDRQt4y6obh6s1YJfshsVIa2JZPfL9VQMLlSRTLfuRj5_VBNsyVVb62k0YQhH5rJH_j48TK0BaNN7y_L3GZnxwvdi2NIfXBiSTVsTi5zzmYds0FdTzifOfvZG8KO0hNkh)
+    }
+.filled-icon {
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex flex-col min-h-screen max-w-md mx-auto bg-gray-50 dark:bg-background-dark shadow-xl overflow-hidden pb-24">
+<header class="sticky top-0 z-20 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full h-8 w-8 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight tracking-tight">My Favorites</h2>
+</div>
+<div class="flex items-center justify-end gap-2">
+<button class="flex items-center justify-center rounded-full h-10 w-10 text-[#111318] dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors relative">
+<span class="material-symbols-outlined text-2xl">tune</span>
+</button>
+</div>
+</div>
+<div class="px-4 pb-3 overflow-x-auto no-scrollbar">
+<div class="flex gap-2">
+<button class="px-4 py-1.5 rounded-full bg-primary text-white text-sm font-semibold shadow-sm shadow-primary/30">All (8)</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-gray-700 text-sm font-medium">Villas</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-gray-700 text-sm font-medium">Apartments</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-gray-700 text-sm font-medium">Land</button>
+</div>
+</div>
+</header>
+<main class="flex-1 p-4 space-y-4">
+<div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-primary dark:border-primary/50 relative group transition-all duration-300">
+<div class="relative h-48 w-full">
+<img alt="Modern Villa" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvBcjjYTZQScpbXBoFXnn2-UQtDO3pRzwMtxlBtRpYXmBcguta1ItR7guv7uuFEnBABtatrxmCkV7kpg8rU-osvxZz64iSyWnTZOP3VIQlil6nNNpZ7C_XIgSKjSczz6cd5YBqlcsKVR9itQ8Q4oGAi4Wyokn7x1BhZ60dkx4QQDV68_ymMx7e8ulggqD2mi9Sh8jPD-Fe7e8EFNd43l7PLXo_n9ux0dw3uBMzH02oLSntlOa8V436rvpJc5G3S5Vdn4zoLDzATz41"/>
+<button class="absolute top-3 right-3 p-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm rounded-full text-red-500 shadow-sm hover:scale-110 transition-transform">
+<span class="material-symbols-outlined filled-icon text-xl leading-none">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-white font-bold text-sm">MAD 2,500,000</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-gray-900 dark:text-white font-bold text-lg leading-tight">Modern Villa Nador</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+                                Al Matar, Nador
+                            </p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-gray-600 dark:text-gray-400 text-sm mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bed</span>
+<span>4</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bathtub</span>
+<span>3</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">square_foot</span>
+<span>250m²</span>
+</div>
+</div>
+<div class="pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="custom-checkbox w-5 h-5 rounded border-gray-300 text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-medium text-primary">Compare</span>
+</label>
+<span class="text-xs text-green-600 bg-green-50 dark:bg-green-900/20 px-2 py-1 rounded font-medium">Available</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-primary dark:border-primary/50 relative group transition-all duration-300">
+<div class="relative h-48 w-full">
+<img alt="Luxury Apartment" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYBUZoTAnZRLOv57oJ4ZHWdWXqlFwDe4ez-vriV2eqyQHtlHvPlt1dGiKf7Gdz_X5_1IyAnR4bAMgg_daLM7mYDM9hJtAIVQZZGd76JUwJ32-o3h-0nEqhfuX_pY84W_9G3TFn3Ca_INaTxjga3r1b31AKW_G3ap03RfBjCs_dvILXQNNyPU_80SFBWRy3LtXTsv6HR4eWLSW3QcnDWnPYnDgq6BPyL_4m5GI0Tkti4iMAF7SrciaWAqXTgNlgS351bw5pJ5zeAgOv"/>
+<button class="absolute top-3 right-3 p-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm rounded-full text-red-500 shadow-sm hover:scale-110 transition-transform">
+<span class="material-symbols-outlined filled-icon text-xl leading-none">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-white font-bold text-sm">MAD 1,800,000</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-gray-900 dark:text-white font-bold text-lg leading-tight">Sea View Apartment</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+                                Corniche, Nador
+                            </p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-gray-600 dark:text-gray-400 text-sm mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bed</span>
+<span>3</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bathtub</span>
+<span>2</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">square_foot</span>
+<span>145m²</span>
+</div>
+</div>
+<div class="pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<input checked="" class="custom-checkbox w-5 h-5 rounded border-gray-300 text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-medium text-primary">Compare</span>
+</label>
+<span class="text-xs text-green-600 bg-green-50 dark:bg-green-900/20 px-2 py-1 rounded font-medium">Available</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-transparent dark:border-gray-800 relative group transition-all duration-300">
+<div class="relative h-48 w-full">
+<img alt="Cozy Studio" class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7Leig60-s0PBjnPB4LlNaaAPjn-MqAP08Z8kp7XzxHMEdvFmx55Lnnu93hHpAEkyW3PQk5q-BQ6scSihviId8oz9_ObWjkbY4SuDe9-rIny5oGr3gM6gGwFjAxC6EQRZbweeZx1wFPAkFaLD2BqVsbKQXSh3xR6sisWTtSZJFtvO7U5nmcC-7_KBmJI3v5kSX9IfkzjJQmHED_74VbvoiUu-JVlP3cJfu9XrPeYet4f8P7no-UYYuTbtL6reUFAbCTL3ZPslaqmqM"/>
+<button class="absolute top-3 right-3 p-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm rounded-full text-red-500 shadow-sm hover:scale-110 transition-transform">
+<span class="material-symbols-outlined filled-icon text-xl leading-none">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-white font-bold text-sm">MAD 850,000</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-gray-900 dark:text-white font-bold text-lg leading-tight">Downtown Duplex</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+                                Centre Ville, Nador
+                            </p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-gray-600 dark:text-gray-400 text-sm mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bed</span>
+<span>2</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">bathtub</span>
+<span>2</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">square_foot</span>
+<span>110m²</span>
+</div>
+</div>
+<div class="pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer select-none group/check">
+<input class="custom-checkbox w-5 h-5 rounded border-gray-300 text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-medium text-gray-500 group-hover/check:text-gray-700 dark:group-hover/check:text-gray-300">Compare</span>
+</label>
+<span class="text-xs text-orange-600 bg-orange-50 dark:bg-orange-900/20 px-2 py-1 rounded font-medium">Under Offer</span>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-2xl overflow-hidden shadow-sm border border-transparent dark:border-gray-800 relative group transition-all duration-300">
+<div class="relative h-48 w-full">
+<img alt="Commercial Space" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrDm-nNzIVyGByFbaGRAOAslCHGV2MxkS8r7oNgLpMbS1rmFL6kiUCCD8wzv00ynz-RVlHFiQ6Fpf4RDOW_pQqLydMCiIVGsQMlNWFADhXubHz268el8ULk0cLcWnvnqFv_D2OgK3jJZ5Dp3h9tjmS9WKoxxpFECMPnw7FOdnWpeuk3nn3RM__sgAOTGle1Ltw5yXgsJWKLvF8fAnU2um1THnpXBoerW9zUEQMKnqCZI0U4en0Q_gGXLhb0Dq6KUFdm1vfEPa5W8Wv"/>
+<button class="absolute top-3 right-3 p-2 bg-white/90 dark:bg-black/50 backdrop-blur-sm rounded-full text-red-500 shadow-sm hover:scale-110 transition-transform">
+<span class="material-symbols-outlined filled-icon text-xl leading-none">favorite</span>
+</button>
+<div class="absolute bottom-3 left-3 bg-black/70 backdrop-blur-md px-3 py-1 rounded-lg">
+<span class="text-white font-bold text-sm">MAD 3,200,000</span>
+</div>
+</div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="text-gray-900 dark:text-white font-bold text-lg leading-tight">Commercial Plot</h3>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-base">location_on</span>
+                                Selouane, Nador
+                            </p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-gray-600 dark:text-gray-400 text-sm mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">square_foot</span>
+<span>400m²</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-lg">sell</span>
+<span>Commercial</span>
+</div>
+</div>
+<div class="pt-3 border-t border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer select-none group/check">
+<input class="custom-checkbox w-5 h-5 rounded border-gray-300 text-primary focus:ring-primary/20 transition-all" type="checkbox"/>
+<span class="text-sm font-medium text-gray-500 group-hover/check:text-gray-700 dark:group-hover/check:text-gray-300">Compare</span>
+</label>
+<span class="text-xs text-green-600 bg-green-50 dark:bg-green-900/20 px-2 py-1 rounded font-medium">Available</span>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 left-0 right-0 px-6 z-30 max-w-md mx-auto pointer-events-none">
+<div class="pointer-events-auto flex items-center justify-between bg-[#111318] dark:bg-white text-white dark:text-[#111318] rounded-full p-2 pl-6 pr-2 shadow-2xl shadow-black/20 transform translate-y-0 opacity-100 transition-all duration-500">
+<div class="flex flex-col">
+<span class="text-sm font-bold">2 Properties Selected</span>
+<span class="text-xs opacity-70 font-normal">Ready to compare</span>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white rounded-full px-6 py-3 font-bold text-sm transition-colors shadow-lg shadow-primary/30 flex items-center gap-2">
+<span>Compare</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>

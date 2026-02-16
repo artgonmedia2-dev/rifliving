@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Referral History &amp; Rewards</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#111318] dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-800">
+<div class="flex items-center justify-between p-4">
+<div class="flex items-center gap-3">
+<button class="p-1 -ml-1 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[#111318] dark:text-white">arrow_back</span>
+</button>
+<h2 class="text-[#111318] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Referral History</h2>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-black/5 dark:hover:bg-white/10 text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0, 'wght' 500;">ios_share</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 p-4 flex flex-col gap-6">
+<!-- Reward Progress Card -->
+<div class="bg-white dark:bg-[#1c2333] rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex justify-between items-start mb-2">
+<div class="flex flex-col">
+<span class="text-xs font-bold uppercase tracking-wider text-primary mb-1">Current Goal</span>
+<h2 class="text-[#111318] dark:text-white text-xl font-bold leading-tight">3 Months Free Premium</h2>
+</div>
+<div class="h-10 w-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">redeem</span>
+</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal mb-5">
+                    Invite fellow brokers in Nador to upgrade your workspace.
+                </p>
+<!-- Progress Bar Component -->
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<p class="text-[#111318] dark:text-white text-sm font-bold">2/5 Invites</p>
+<p class="text-xs font-medium text-gray-400 dark:text-gray-500">40% Complete</p>
+</div>
+<div class="h-3 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000 ease-out" style="width: 40%"></div>
+</div>
+<p class="text-[#616f89] dark:text-gray-400 text-xs mt-1">
+<span class="font-bold text-primary">3 more</span> to unlock your reward.
+                    </p>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full flex items-center justify-center gap-2 rounded-xl h-12 px-5 bg-primary hover:bg-blue-700 active:scale-[0.98] transition-all text-white text-base font-bold shadow-lg shadow-blue-500/20">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Invite Contacts</span>
+</button>
+<!-- Referral List Section -->
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="text-[#111318] dark:text-white text-lg font-bold">Invited Friends</h3>
+<button class="text-primary text-sm font-semibold hover:text-blue-400">View All</button>
+</div>
+<!-- Filter Pills -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+<button class="px-4 py-1.5 rounded-full bg-[#111318] dark:bg-white text-white dark:text-black text-xs font-bold whitespace-nowrap">All Status</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-[#1c2333] border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-300 text-xs font-bold whitespace-nowrap">Joined</button>
+<button class="px-4 py-1.5 rounded-full bg-white dark:bg-[#1c2333] border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-300 text-xs font-bold whitespace-nowrap">Pending</button>
+</div>
+<!-- List Items -->
+<div class="flex flex-col bg-white dark:bg-[#1c2333] rounded-xl border border-gray-100 dark:border-gray-800 divide-y divide-gray-100 dark:divide-gray-800">
+<!-- Item 1: Pro Active -->
+<div class="flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-600 dark:text-purple-400 font-bold text-sm">
+                                ST
+                            </div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white text-sm font-bold">Salma Tazi</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Joined Oct 24</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded bg-purple-50 dark:bg-purple-900/20 border border-purple-100 dark:border-purple-800/50">
+<span class="text-purple-600 dark:text-purple-300 text-[10px] font-bold uppercase tracking-wide">Pro Active</span>
+</div>
+</div>
+<!-- Item 2: Joined -->
+<div class="flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600 dark:text-green-400 font-bold text-sm">
+                                KB
+                            </div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white text-sm font-bold">Karim Benali</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Joined Nov 02</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded bg-green-50 dark:bg-green-900/20 border border-green-100 dark:border-green-800/50">
+<span class="text-green-600 dark:text-green-400 text-[10px] font-bold uppercase tracking-wide">Joined</span>
+</div>
+</div>
+<!-- Item 3: Pending -->
+<div class="flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 dark:text-orange-400 font-bold text-sm">
+                                YA
+                            </div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white text-sm font-bold">Youssef Amrani</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Invited 2 days ago</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded bg-orange-50 dark:bg-orange-900/20 border border-orange-100 dark:border-orange-800/50">
+<span class="text-orange-600 dark:text-orange-400 text-[10px] font-bold uppercase tracking-wide">Pending</span>
+</div>
+</div>
+<!-- Item 4: Pending -->
+<div class="flex items-center justify-between p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors cursor-pointer">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-full bg-gray-100 dark:bg-gray-700 flex items-center justify-center text-gray-500 dark:text-gray-300 font-bold text-sm">
+                                OM
+                            </div>
+<div class="flex flex-col">
+<span class="text-[#111318] dark:text-white text-sm font-bold">Omar M.</span>
+<span class="text-gray-500 dark:text-gray-400 text-xs">Invited 5 days ago</span>
+</div>
+</div>
+<div class="px-2.5 py-1 rounded bg-orange-50 dark:bg-orange-900/20 border border-orange-100 dark:border-orange-800/50">
+<span class="text-orange-600 dark:text-orange-400 text-[10px] font-bold uppercase tracking-wide">Pending</span>
+</div>
+</div>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="mt-4 p-4 bg-primary/5 dark:bg-primary/10 rounded-xl border border-primary/10 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">help</span>
+<div class="flex flex-col gap-1">
+<h4 class="text-sm font-bold text-[#111318] dark:text-white">How do rewards work?</h4>
+<p class="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
+                        Referrals must verify their broker license to count. <a class="text-primary font-bold hover:underline" href="#">Read full rules</a>
+</p>
+</div>
+</div>
+<!-- Bottom Spacer -->
+<div class="h-8"></div>
+</main>
+</div>
+</body></html>

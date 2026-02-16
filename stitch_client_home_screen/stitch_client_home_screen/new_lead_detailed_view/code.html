@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Lead Detailed View</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "primary-dark": "#0f4bc4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for cleaner UI */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Header -->
+<div class="sticky top-0 z-20 flex items-center bg-white/90 dark:bg-background-dark/90 backdrop-blur-md p-4 border-b border-gray-100 dark:border-gray-800">
+<button class="text-gray-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-gray-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">
+                New Lead Details
+            </h2>
+</div>
+<!-- Meta Urgency -->
+<div class="w-full bg-blue-50 dark:bg-blue-900/10 py-2 px-4 flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<p class="text-primary text-xs font-semibold leading-normal">Lead received 15 mins ago</p>
+</div>
+<div class="flex flex-col gap-4 p-4">
+<!-- Profile Card -->
+<div class="bg-white dark:bg-gray-900 rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex gap-4 items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-16 w-16 border-2 border-white dark:border-gray-700 shadow-sm" data-alt="Portrait of a professional man looking confident" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDE_Tie2gBGNAZNv1Wny_6dRWSpzWkroVjUrBSp3aHZ32b1IdmRS7vr6ytr4VMkAFnMHt_TiquxOkZl0VQQkK_Jqq-MdvzG4dK9KILlcHASfYJePZBnODcHA9Vj2RjpBZGeSM8NDA6vTss3sbYUzehfpNefE-TpbBr9tOBxClTFOatn62kH1g-p2q5Ul2ZBQKQ0t8Mg-9WchexJLvsTpLrKYhJVt4cTVIElfiWKhRzxHBJj5oDEhoWiDLAb_0qRu_CtDMoC3O766aF9");'>
+</div>
+<div class="absolute bottom-0 right-0 bg-green-500 w-4 h-4 rounded-full border-2 border-white dark:border-gray-900"></div>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<div class="flex justify-between items-start">
+<h3 class="text-gray-900 dark:text-white text-xl font-bold leading-tight">Karim E.</h3>
+<span class="bg-primary/10 text-primary text-xs font-bold px-2 py-1 rounded-full uppercase tracking-wider">New</span>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-medium mt-1">Source: Website Form</p>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">bolt</span>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase tracking-wide">Responsiveness</p>
+</div>
+<div class="flex items-end gap-2">
+<p class="text-gray-900 dark:text-white text-2xl font-bold leading-none">90%</p>
+<span class="text-green-600 text-xs font-bold mb-1">High</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-gray-100 dark:bg-gray-800 rounded-full h-1.5 mt-1">
+<div class="bg-primary h-1.5 rounded-full" style="width: 90%"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">phonelink_ring</span>
+<p class="text-gray-500 dark:text-gray-400 text-xs font-medium uppercase tracking-wide">Phone Status</p>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-green-500 filled text-[20px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="text-gray-900 dark:text-white text-lg font-bold leading-none">Verified</p>
+</div>
+</div>
+</div>
+<!-- Inquiry Message -->
+<div class="bg-white dark:bg-gray-900 rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-800">
+<h4 class="text-gray-900 dark:text-white text-base font-bold mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-gray-400">chat</span>
+                    Client Message
+                </h4>
+<div class="relative pl-4 border-l-2 border-primary/30">
+<p class="text-gray-600 dark:text-gray-300 text-base leading-relaxed italic">
+                        "Salam, I am interested in the 3-bedroom apartment in Al Matar district. Is the price negotiable? I am available for a visit this weekend."
+                    </p>
+</div>
+</div>
+<!-- Interested Property -->
+<h3 class="text-gray-900 dark:text-white text-lg font-bold px-1 mt-2">Interested Listing</h3>
+<div class="bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800 group">
+<div class="flex flex-row h-28">
+<div class="w-1/3 relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Modern apartment building facade in Nador with blue sky" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBetGxW77bB5Wm1rMPFesyfqoyA_fx1gnaC305UgPByMtYg0XrG3qC-Gz9isxTWExz16pLV9mmLTyKeEeOHT2FiypzPWrr7jW-3fOSdBTMG8Kk-cwhOUBMHShSvOGd0IKNiZo2IB6FNEu3cGFK4jKGPdMlO671QoZxaimOpJ1mytECSj9OUHCNwLvN_qVqSeCLJ9Uxyg0onqZ4WJVRN3XwSS6rxSbBGmKZ-Xha6_mtcJeFaeRT5WTP8Xef0AZ1ezFCkkfHLG8mYpqsd");'>
+</div>
+</div>
+<div class="w-2/3 p-3 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="text-gray-900 dark:text-white font-bold text-sm line-clamp-2">Luxury Apt in Nador Al Jadid</h4>
+</div>
+<p class="text-primary font-bold text-base">1,200,000 MAD</p>
+</div>
+<div class="flex items-center gap-1 text-gray-500 dark:text-gray-400 text-xs mt-2">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                            Nador, Al Jadid
+                        </div>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-gray-800/50 px-3 py-2 flex justify-between items-center border-t border-gray-100 dark:border-gray-800">
+<span class="text-xs text-gray-500 dark:text-gray-400 font-medium">Ref: #NDR-4421</span>
+<button class="text-primary text-xs font-bold hover:underline">View Listing</button>
+</div>
+</div>
+<!-- Search History Timeline -->
+<h3 class="text-gray-900 dark:text-white text-lg font-bold px-1 mt-2">Search History</h3>
+<div class="bg-white dark:bg-gray-900 rounded-xl p-5 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="relative flex flex-col gap-6 pl-2">
+<!-- Vertical Line -->
+<div class="absolute left-[7px] top-2 bottom-2 w-[2px] bg-gray-100 dark:bg-gray-800"></div>
+<!-- Item 1 -->
+<div class="relative flex gap-4 items-start z-10">
+<div class="size-4 rounded-full bg-blue-100 dark:bg-blue-900 border-2 border-white dark:border-gray-900 shrink-0 mt-1 flex items-center justify-center">
+<div class="size-1.5 rounded-full bg-primary"></div>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-900 dark:text-white text-sm font-semibold">Saved Search: "2 Bed, &lt; 800k"</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Today, 10:23 AM</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex gap-4 items-start z-10">
+<div class="size-4 rounded-full bg-gray-100 dark:bg-gray-800 border-2 border-white dark:border-gray-900 shrink-0 mt-1"></div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-700 dark:text-gray-300 text-sm">Viewed "Villa in Arekmane"</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Yesterday, 4:45 PM</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex gap-4 items-start z-10">
+<div class="size-4 rounded-full bg-gray-100 dark:bg-gray-800 border-2 border-white dark:border-gray-900 shrink-0 mt-1"></div>
+<div class="flex flex-col gap-1">
+<p class="text-gray-700 dark:text-gray-300 text-sm">Visited Website Homepage</p>
+<p class="text-gray-500 dark:text-gray-400 text-xs">Yesterday, 4:30 PM</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom spacing for sticky footer -->
+<div class="h-8"></div>
+</div>
+<!-- Sticky Footer Action Bar -->
+<div class="fixed bottom-0 left-0 right-0 bg-white dark:bg-background-dark border-t border-gray-200 dark:border-gray-800 p-4 z-30 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<div class="flex gap-3 w-full max-w-lg mx-auto">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white rounded-lg py-3.5 px-4 font-bold text-base transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">check</span>
+                    Accept
+                </button>
+<button class="flex items-center justify-center gap-2 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-white rounded-lg py-3.5 px-4 font-bold text-base hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</button>
+<button class="flex items-center justify-center gap-2 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-red-600 rounded-lg py-3.5 px-4 font-bold text-base hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
